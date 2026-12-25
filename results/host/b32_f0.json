@@ -1,0 +1,42 @@
+{
+ "bits": 32,
+ "fold": 0,
+ "seed": 0,
+ "hidden": [
+  64,
+  32
+ ],
+ "classes": [
+  "human",
+  "mammal",
+  "bird",
+  "other"
+ ],
+ "train_reads": 12161498,
+ "test_reads": 6008866,
+ "test_specimens": 1503,
+ "test_species": 59,
+ "validation_accuracy": 0.3803800046443939,
+ "per_read": 0.41033050417900085,
+ "per_read_mean_recall": 0.3498586565256119,
+ "per_specimen": 0.5442448436460412,
+ "per_specimen_mean_recall": 0.48634774830374294,
+ "reference_most_frequent": 0.45109780439121755,
+ "reference_family_lookup": 0.5508982035928144,
+ "reference_family_lookup_mean_recall": 0.5243831040193274,
+ "cg_attribution": {
+  "reads": 363,
+  "mean_difference": {
+   "human": -0.04096171632409096,
+   "mammal": -0.007223878521472216,
+   "bird": 0.10271768271923065,
+   "other": 0.01325113233178854
+  },
+  "share_of_reads_positive": {
+   "human": 0.0881542699724518,
+   "mammal": 0.41597796143250687,
+   "bird": 0.9696969696969697,
+   "other": 0.5344352617079889
+  }
+ }
+}

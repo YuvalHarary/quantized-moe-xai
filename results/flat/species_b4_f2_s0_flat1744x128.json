@@ -1,0 +1,53 @@
+{
+ "levels": [
+  "species"
+ ],
+ "bits": 4,
+ "fold": 2,
+ "seed": 0,
+ "hidden": [
+  1744,
+  128
+ ],
+ "stacked": true,
+ "stack_agreement": 1.0,
+ "stack_agreement_up_to_ties": 1.0,
+ "stack_agreement_double": 1.0,
+ "steps": 9000,
+ "batch_size": 4096,
+ "lr": 0.002,
+ "test_reads": 5360436,
+ "test_specimens": 1341,
+ "leaf_classes": 234,
+ "classifiers": 1,
+ "weight_bits": 8156160,
+ "trunk": 0,
+ "per_read": {
+  "oracle_by_level": {
+   "species": 0.8221940994262695
+  },
+  "hard_by_level": {
+   "species": 0.8221940994262695
+  },
+  "hard_leaf": 0.8221940994262695,
+  "soft_leaf": 0.8221940994262695
+ },
+ "per_specimen": {
+  "hard_by_level": {
+   "species": 0.9783743023872375
+  },
+  "hard_leaf": 0.9783743023872375,
+  "soft_leaf": 0.9783743023872375
+ },
+ "nodes": [
+  {
+   "node": "root",
+   "depth": 0,
+   "classes": 234,
+   "train_reads": 16238936,
+   "val_accuracy": 0.7955099940299988
+  }
+ ],
+ "train_seconds": 78.28706121444702,
+ "total_seconds": 79.74348378181458
+}

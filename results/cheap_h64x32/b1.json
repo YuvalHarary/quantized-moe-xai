@@ -1,0 +1,46 @@
+{
+ "checkpoint": "checkpoints/gtype-family-species_b1_f0_s0_h64x32.pt",
+ "bits": 1,
+ "hidden": [
+  64,
+  32
+ ],
+ "reads": 468,
+ "reference": {
+  "permutations": 512,
+  "evaluations": 66560,
+  "deletion_gain": 2.9243114076001997
+ },
+ "methods": {
+  "leave-one-out": {
+   "agreement_with_reference": 0.1893601249754697,
+   "top10_shared_with_reference": 0.1450854700854701,
+   "deletion_gain": 0.984775658907505,
+   "evaluations": 131.28846153846155
+  },
+  "shapley-2": {
+   "agreement_with_reference": 0.1943400448405374,
+   "top10_shared_with_reference": 0.13482905982905985,
+   "deletion_gain": 1.4333356119563854,
+   "evaluations": 260.5769230769231
+  },
+  "shapley-8": {
+   "agreement_with_reference": 0.37074476285059627,
+   "top10_shared_with_reference": 0.22094017094017096,
+   "deletion_gain": 1.8072840942326447,
+   "evaluations": 1042.3076923076924
+  },
+  "shapley-32": {
+   "agreement_with_reference": 0.6105873637145535,
+   "top10_shared_with_reference": 0.3688034188034188,
+   "deletion_gain": 2.2344935133466475,
+   "evaluations": 4169.2307692307695
+  },
+  "gradient": {
+   "agreement_with_reference": 0.4348835998061097,
+   "top10_shared_with_reference": 0.2777777777777778,
+   "deletion_gain": 1.8115392923984144,
+   "evaluations": 3.0
+  }
+ }
+}

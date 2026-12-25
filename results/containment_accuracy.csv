@@ -1,0 +1,5 @@
+run,bits,fold,containment,specimens,reads,reads_correct,specimens_correct,specimens_wrong,forwarded,kept_correct,wrong_kept
+eval_h128x64/b4_f3_s0,4,3,below 0.5,360,1439372,0.4329,0.9583,15,,,
+eval_h128x64/b4_f3_s0,4,3,0.5 and above,975,3897244,0.859,1.0,0,,,
+eval_h128x64/b4_f4_s0,4,4,below 0.5,309,1233892,0.4565,0.9806,6,,,
+eval_h128x64/b4_f4_s0,4,4,0.5 and above,1002,4006326,0.8527,0.997,3,,,

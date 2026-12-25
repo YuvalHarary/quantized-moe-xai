@@ -1,0 +1,59 @@
+{
+ "checkpoint": "checkpoints/gtype-family-species_b4_f0_s0_hlinear.pt",
+ "bits": 4,
+ "hidden": [],
+ "trunk": 0,
+ "fold": 0,
+ "reads": 20000,
+ "agreement_with_float": {
+  "gtype": 1.0,
+  "family": 1.0,
+  "species": 1.0
+ },
+ "accuracy_integer": {
+  "gtype": 0.55595,
+  "family": 0.38365,
+  "species": 0.2822
+ },
+ "accuracy_float": {
+  "gtype": 0.55595,
+  "family": 0.38365,
+  "species": 0.2822
+ },
+ "present_kmers": {
+  "mean": 130.2685,
+  "min": 21,
+  "max": 145
+ },
+ "operations_per_read": {
+  "first_add": {
+   "mean": 2699.49225,
+   "max": 3744.0
+  },
+  "first_word": {
+   "mean": 0.0,
+   "max": 0.0
+  },
+  "mac": {
+   "mean": 0.0,
+   "max": 0.0
+  },
+  "word": {
+   "mean": 0.0,
+   "max": 0.0
+  },
+  "neuron": {
+   "mean": 0.0,
+   "max": 0.0
+  },
+  "class": {
+   "mean": 20.72445,
+   "max": 26.0
+  }
+ },
+ "memory_kb": {
+  "weights": 134.656,
+  "neuron_constants": 0.0,
+  "total": 134.656
+ }
+}

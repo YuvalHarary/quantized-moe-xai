@@ -1,0 +1,46 @@
+{
+ "checkpoint": "checkpoints/gtype-family-species_b2_f0_s0.pt",
+ "bits": 2,
+ "hidden": [
+  1024,
+  128
+ ],
+ "pairs": "results/error_pairs/fold0.tsv",
+ "reads": 468,
+ "permutations": 128,
+ "reference_permutations": 512,
+ "errors": {
+  "errfree": {
+   "substitution_rate": 0.0,
+   "accuracy": 0.8611111111111112,
+   "decision_kept": 1.0,
+   "kmers_shared": 1.0,
+   "agreement": 0.8905366273357533,
+   "top10_shared": 0.6452991452991453
+  },
+  "0": {
+   "substitution_rate": 0.002136752136752137,
+   "accuracy": 0.8482905982905983,
+   "decision_kept": 0.9636752136752137,
+   "kmers_shared": 0.9807508917840468,
+   "agreement": 0.8850346989383356,
+   "top10_shared": 0.637179487179487
+  },
+  "-7": {
+   "substitution_rate": 0.0100997150997151,
+   "accuracy": 0.8141025641025641,
+   "decision_kept": 0.8632478632478633,
+   "kmers_shared": 0.9155467466416765,
+   "agreement": 0.8693936851401276,
+   "top10_shared": 0.6029914529914528
+  },
+  "-19": {
+   "substitution_rate": 0.05237891737891738,
+   "accuracy": 0.5235042735042735,
+   "decision_kept": 0.5341880341880342,
+   "kmers_shared": 0.6605636119267736,
+   "agreement": 0.7908025464258116,
+   "top10_shared": 0.4412393162393162
+  }
+ }
+}

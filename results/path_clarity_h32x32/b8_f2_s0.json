@@ -1,0 +1,55 @@
+{
+ "checkpoint": "checkpoints/gtype-family-species_b8_f2_s0_h32x32.pt",
+ "bits": 8,
+ "fold": 2,
+ "seed": 0,
+ "hidden": [
+  32,
+  32
+ ],
+ "reads": 1000000,
+ "classifiers": 30,
+ "hard_accuracy": 0.573728,
+ "all": {
+  "path_entropy_bits": 1.6796166508853534,
+  "effective_paths": 4.079900392802629,
+  "mass_on_hard_path": 0.6345654439319602,
+  "hard_path_holds_half": 0.652448,
+  "hard_path_holds_90": 0.230427,
+  "leaves_for_90": 4.162844,
+  "networks_for_90": 6.359532,
+  "top2_mass": 0.849401305481514,
+  "top2_entropy_bits": 0.9647486036896911,
+  "gate1_entropy_bits": 0.8322398553187671,
+  "gate2_entropy_bits": 0.4242997303318523,
+  "gate3_entropy_bits": 0.3605061148885115
+ },
+ "hard_right": {
+  "path_entropy_bits": 1.181445980499841,
+  "effective_paths": 2.7903159640329767,
+  "mass_on_hard_path": 0.7663994132871652,
+  "hard_path_holds_half": 0.8576450861732389,
+  "hard_path_holds_90": 0.3793400356963579,
+  "leaves_for_90": 2.936849866138658,
+  "networks_for_90": 5.3600016035473255,
+  "top2_mass": 0.9001935417290111,
+  "top2_entropy_bits": 0.631177833894654,
+  "gate1_entropy_bits": 0.666127889730456,
+  "gate2_entropy_bits": 0.23636190539859958,
+  "gate3_entropy_bits": 0.11053976686108559
+ },
+ "hard_wrong": {
+  "path_entropy_bits": 2.3501145076034557,
+  "effective_paths": 5.815577836193598,
+  "mass_on_hard_path": 0.45712747106434765,
+  "hard_path_holds_half": 0.37626914270700396,
+  "hard_path_holds_90": 0.030001970572779823,
+  "leaves_for_90": 5.812933995195556,
+  "networks_for_90": 7.704819927182644,
+  "top2_mass": 0.7810390200914259,
+  "top2_entropy_bits": 1.4137081661591162,
+  "gate1_entropy_bits": 1.0558132680530083,
+  "gate2_entropy_bits": 0.6772490031513319,
+  "gate3_entropy_bits": 0.6969408160208375
+ }
+}

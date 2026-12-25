@@ -1,0 +1,45 @@
+# Large or regenerable artefacts stay out of git
+data/genomes/
+data/reads/
+data/encoded/
+data/background/
+data/sra/
+checkpoints/
+envs/
+logs/
+*.sif
+__pycache__/
+*.pyc
+# LaTeX build products
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+data/encoded_full/
+data/reads_full/
+data/survey/
+paper/*.spl
+results/attribution/*.npz
+results/eval/*.npz
+refs/*.pdf
+results/eval*/*.npz
+results/attribution*/*.npz
+results/scaling/eval/
+# Results set aside by the 8-bit repair: keep the reports and run records, not the bulk
+results/stepbug/*
+!results/stepbug/report.txt
+!results/stepbug/report2.txt
+!results/stepbug/runs/
+*.csv.old
+# Public records that a script fetches again
+data/annotation/
+# Pictures reproduced from Kra et al. (IEEE TCAS-I 2024); scripts/extract_hamsa_figures.sh cuts them from your copy
+paper/figs/hamsa/
+# Output of scripts/replicate_main_model.sh
+replication/
+# Author photographs for the manuscript (biographies); the paper builds without them (a placeholder box is drawn)
+paper/bio/

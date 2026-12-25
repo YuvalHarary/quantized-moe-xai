@@ -1,0 +1,83 @@
+{
+ "checkpoint": "checkpoints/gtype-family-species_b2_f0_s0.pt",
+ "bits": 2,
+ "hidden": [
+  1024,
+  128
+ ],
+ "reads": 468,
+ "permutations": 128,
+ "errors": {
+  "0.0": {
+   "accuracy": 0.8311965811965812,
+   "decision_kept": 1.0,
+   "kmers_shared": 1.0,
+   "agreement": 0.891196344923163,
+   "top10_shared": 0.6529914529914529
+  },
+  "0.005": {
+   "accuracy": 0.8226495726495726,
+   "decision_kept": 0.9188034188034188,
+   "kmers_shared": 0.9572633706282412,
+   "agreement": 0.8817612112947151,
+   "top10_shared": 0.6264957264957264
+  },
+  "0.01": {
+   "accuracy": 0.7927350427350427,
+   "decision_kept": 0.8525641025641025,
+   "kmers_shared": 0.9162013467099037,
+   "agreement": 0.8700098718273012,
+   "top10_shared": 0.6023504273504273
+  },
+  "0.02": {
+   "accuracy": 0.7371794871794872,
+   "decision_kept": 0.7564102564102564,
+   "kmers_shared": 0.840267036542148,
+   "agreement": 0.849531252151511,
+   "top10_shared": 0.5564102564102563
+  },
+  "0.05": {
+   "accuracy": 0.5085470085470085,
+   "decision_kept": 0.5106837606837606,
+   "kmers_shared": 0.6596477180837773,
+   "agreement": 0.7852876412315676,
+   "top10_shared": 0.44166666666666665
+  }
+ },
+ "fragility": {
+  "reads": 389,
+  "median_kmers": 132.0,
+  "removed_by_attribution": {
+   "median": 11.0,
+   "median_share_of_read": 0.08148148148148149,
+   "quartiles": [
+    6.0,
+    16.0
+   ]
+  },
+  "removed_at_random": {
+   "median": 36.0,
+   "median_share_of_read": 0.2805755395683453,
+   "quartiles": [
+    21.0,
+    51.0
+   ]
+  },
+  "sufficient_by_attribution": {
+   "median": 29.0,
+   "median_share_of_read": 0.2222222222222222,
+   "quartiles": [
+    22.0,
+    40.0
+   ]
+  },
+  "sufficient_at_random": {
+   "median": 73.0,
+   "median_share_of_read": 0.5634920634920635,
+   "quartiles": [
+    62.0,
+    87.0
+   ]
+  }
+ }
+}

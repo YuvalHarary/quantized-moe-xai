@@ -1,0 +1,76 @@
+{
+ "reads": 198627,
+ "threads": 1,
+ "watts_per_core": 8.4375,
+ "processor": "INTEL(R) XEON(R) GOLD 6530",
+ "kraken2": {
+  "seconds": 1.906,
+  "microseconds_per_read": 9.59587568658843,
+  "reads_per_second": 104211.43756558238,
+  "all_runs_seconds": [
+   1.906,
+   1.922,
+   1.91
+  ],
+  "microjoule_per_read": 80.96520110558988
+ },
+ "trees": [
+  {
+   "checkpoint": "checkpoints/gtype-family-species_b4_f0_s0_h64x32.pt",
+   "bits": 4,
+   "hidden": [
+    64,
+    32
+   ],
+   "network_seconds": 1.347567013988737,
+   "encode_seconds": 0.766269417013973,
+   "microseconds_per_read": 10.642241140442689,
+   "microseconds_per_read_networks": 6.784410044901937,
+   "reads_per_second": 93965.17019331538,
+   "microjoule_per_read": 89.79390962248519,
+   "microjoule_per_read_networks": 57.243459753860094
+  },
+  {
+   "checkpoint": "checkpoints/gtype-family-species_b4_f0_s0_h128x64.pt",
+   "bits": 4,
+   "hidden": [
+    128,
+    64
+   ],
+   "network_seconds": 1.8579667539452203,
+   "encode_seconds": 0.766269417013973,
+   "microseconds_per_read": 13.211880413836957,
+   "microseconds_per_read_networks": 9.354049318296205,
+   "reads_per_second": 75689.45287702486,
+   "microjoule_per_read": 111.47524099174932,
+   "microjoule_per_read_networks": 78.92479112312424
+  },
+  {
+   "checkpoint": "checkpoints/gtype-family-species_b4_f0_s0_hlinear.pt",
+   "bits": 4,
+   "hidden": [],
+   "network_seconds": 2.700784257031046,
+   "encode_seconds": 0.766269417013973,
+   "microseconds_per_read": 17.455097615354504,
+   "microseconds_per_read_networks": 13.59726651981375,
+   "reads_per_second": 57289.85434721046,
+   "microjoule_per_read": 147.27738612955363,
+   "microjoule_per_read_networks": 114.72693626092853
+  },
+  {
+   "checkpoint": "checkpoints/gtype-family-species_b4_f0_s0.pt",
+   "bits": 4,
+   "hidden": [
+    1024,
+    128
+   ],
+   "network_seconds": 9.856944489001762,
+   "encode_seconds": 0.766269417013973,
+   "microseconds_per_read": 53.48323191719019,
+   "microseconds_per_read_networks": 49.625400821649436,
+   "reads_per_second": 18697.448978931046,
+   "microjoule_per_read": 451.26476930129223,
+   "microjoule_per_read_networks": 418.71431943266714
+  }
+ ]
+}

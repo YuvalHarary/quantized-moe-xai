@@ -1,0 +1,33 @@
+label,stratum,baseline,reads,genomes,species,agreement_first_precision,agreement_second_precision,agreement_cross,baseline_value,difference,low,high
+"fold 0, 512 permutations",all reads,retraining,1872,461,234,0.3853,,0.3874,0.3853,0.0021,-0.0038,0.0076
+"fold 0, 512 permutations",all reads,matched,1872,461,234,0.3853,0.4102,0.3874,0.3976,-0.0102,-0.0142,-0.0063
+"fold 0, 512 permutations",below 0.5,retraining,498,128,89,0.3945,,0.3935,0.3945,-0.001,-0.0083,0.0066
+"fold 0, 512 permutations",below 0.5,matched,498,128,89,0.3945,0.4183,0.3935,0.4062,-0.0127,-0.0183,-0.0072
+"fold 0, 512 permutations",0.5 to below 0.99,retraining,1192,287,181,0.388,,0.3908,0.388,0.0028,-0.0043,0.0094
+"fold 0, 512 permutations",0.5 to below 0.99,matched,1192,287,181,0.388,0.4122,0.3908,0.3999,-0.0091,-0.0137,-0.0048
+"fold 0, 512 permutations",0.99 and above,retraining,182,46,37,0.3419,,0.3482,0.3419,0.0063,-0.0053,0.0176
+"fold 0, 512 permutations",0.99 and above,matched,182,46,37,0.3419,0.3757,0.3482,0.3584,-0.0102,-0.018,-0.0033
+"fold 0, 128 permutations",all reads,retraining,1872,461,234,0.3806,,0.379,0.3806,-0.0016,-0.0076,0.0038
+"fold 0, 128 permutations",all reads,matched,1872,461,234,0.3806,0.3974,0.379,0.3889,-0.0099,-0.014,-0.006
+"fold 0, 128 permutations",below 0.5,retraining,498,128,89,0.3901,,0.3863,0.3901,-0.0038,-0.0112,0.0038
+"fold 0, 128 permutations",below 0.5,matched,498,128,89,0.3901,0.4069,0.3863,0.3984,-0.0121,-0.0178,-0.0065
+"fold 0, 128 permutations",0.5 to below 0.99,retraining,1192,287,181,0.3834,,0.3819,0.3834,-0.0015,-0.0086,0.0051
+"fold 0, 128 permutations",0.5 to below 0.99,matched,1192,287,181,0.3834,0.3985,0.3819,0.3909,-0.009,-0.0136,-0.0046
+"fold 0, 128 permutations",0.99 and above,retraining,182,46,37,0.3367,,0.34,0.3367,0.0034,-0.0083,0.0147
+"fold 0, 128 permutations",0.99 and above,matched,182,46,37,0.3367,0.364,0.34,0.3501,-0.01,-0.0175,-0.0034
+"fold 1, 512 permutations",all reads,retraining,1872,452,234,0.3921,,0.3896,0.3921,-0.0024,-0.0095,0.0036
+"fold 1, 512 permutations",all reads,matched,1872,452,234,0.3921,0.4129,0.3896,0.4023,-0.0127,-0.0176,-0.0086
+"fold 1, 512 permutations",below 0.5,retraining,509,121,84,0.4072,,0.4004,0.4072,-0.0068,-0.0186,0.0039
+"fold 1, 512 permutations",below 0.5,matched,509,121,84,0.4072,0.431,0.4004,0.4189,-0.0185,-0.0267,-0.0112
+"fold 1, 512 permutations",0.5 to below 0.99,retraining,1153,281,176,0.3948,,0.3932,0.3948,-0.0016,-0.0098,0.0052
+"fold 1, 512 permutations",0.5 to below 0.99,matched,1153,281,176,0.3948,0.4132,0.3932,0.4039,-0.0107,-0.0157,-0.0062
+"fold 1, 512 permutations",0.99 and above,retraining,210,50,38,0.3404,,0.3439,0.3404,0.0035,-0.0062,0.0131
+"fold 1, 512 permutations",0.99 and above,matched,210,50,38,0.3404,0.3674,0.3439,0.3536,-0.0098,-0.0164,-0.0035
+"fold 1, 128 permutations",all reads,retraining,1872,452,234,0.3872,,0.381,0.3872,-0.0062,-0.0131,-0.0002
+"fold 1, 128 permutations",all reads,matched,1872,452,234,0.3872,0.4005,0.381,0.3938,-0.0128,-0.0176,-0.0086
+"fold 1, 128 permutations",below 0.5,retraining,509,121,84,0.4032,,0.3928,0.4032,-0.0104,-0.022,0.0002
+"fold 1, 128 permutations",below 0.5,matched,509,121,84,0.4032,0.4197,0.3928,0.4114,-0.0186,-0.0263,-0.0114
+"fold 1, 128 permutations",0.5 to below 0.99,retraining,1153,281,176,0.3898,,0.3844,0.3898,-0.0054,-0.0135,0.0014
+"fold 1, 128 permutations",0.5 to below 0.99,matched,1153,281,176,0.3898,0.4002,0.3844,0.395,-0.0106,-0.0156,-0.0061
+"fold 1, 128 permutations",0.99 and above,retraining,210,50,38,0.3341,,0.3339,0.3341,-0.0002,-0.01,0.0093
+"fold 1, 128 permutations",0.99 and above,matched,210,50,38,0.3341,0.355,0.3339,0.3444,-0.0105,-0.017,-0.0042

@@ -1,0 +1,81 @@
+{
+ "checkpoint": "checkpoints/gtype-family-species_b2_f0_s0_h64x32.pt",
+ "bits": 2,
+ "seed": 0,
+ "reads": 1872,
+ "b32_f0_s0": {
+  "gain_median": 0.3848659312984301,
+  "gain_mean": 2.6812968785576357,
+  "share_of_reads_better_than_random": 0.9471153846153846
+ },
+ "b32_f0_s1": {
+  "gain_median": 0.3609233304536546,
+  "gain_mean": 2.2938593226855897,
+  "share_of_reads_better_than_random": 0.9503205128205128
+ },
+ "b32_f0_s2": {
+  "gain_median": 0.3878928246734965,
+  "gain_mean": 1.3489087405808349,
+  "share_of_reads_better_than_random": 0.9503205128205128
+ },
+ "b8_f0_s0": {
+  "gain_median": 0.4013619391578167,
+  "gain_mean": 2.6119910006977123,
+  "share_of_reads_better_than_random": 0.9540598290598291
+ },
+ "b8_f0_s1": {
+  "gain_median": 0.37787694617404,
+  "gain_mean": 2.3484487574918913,
+  "share_of_reads_better_than_random": 0.9492521367521367
+ },
+ "b8_f0_s2": {
+  "gain_median": 0.393509064047209,
+  "gain_mean": 1.6452992913468845,
+  "share_of_reads_better_than_random": 0.9545940170940171
+ },
+ "b4_f0_s0": {
+  "gain_median": 0.45805152359363294,
+  "gain_mean": 4.887661350876476,
+  "share_of_reads_better_than_random": 0.9583333333333334
+ },
+ "b4_f0_s1": {
+  "gain_median": 0.4359023586520654,
+  "gain_mean": 3.6088565713928458,
+  "share_of_reads_better_than_random": 0.9594017094017094
+ },
+ "b4_f0_s2": {
+  "gain_median": 0.42407970061430533,
+  "gain_mean": 3.999740255191794,
+  "share_of_reads_better_than_random": 0.9556623931623932
+ },
+ "own": {
+  "gain_median": 0.9227990021117061,
+  "gain_mean": 6.734533569303379,
+  "share_of_reads_better_than_random": 0.9642094017094017
+ },
+ "b2_f0_s1": {
+  "gain_median": 0.5831828584678274,
+  "gain_mean": 3.9350432191139384,
+  "share_of_reads_better_than_random": 0.9631410256410257
+ },
+ "b2_f0_s2": {
+  "gain_median": 0.5875508499529005,
+  "gain_mean": 3.57957063062497,
+  "share_of_reads_better_than_random": 0.9636752136752137
+ },
+ "b1_f0_s0": {
+  "gain_median": 0.5871322870689247,
+  "gain_mean": 4.709318184562937,
+  "share_of_reads_better_than_random": 0.9636752136752137
+ },
+ "b1_f0_s1": {
+  "gain_median": 0.5782993300820714,
+  "gain_mean": 4.444984672908051,
+  "share_of_reads_better_than_random": 0.9636752136752137
+ },
+ "b1_f0_s2": {
+  "gain_median": 0.5703760331608452,
+  "gain_mean": 4.011590664315544,
+  "share_of_reads_better_than_random": 0.9636752136752137
+ }
+}

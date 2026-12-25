@@ -1,0 +1,45 @@
+family,species,species_tax_id,run,bioproject,strategy,source,model,spots,avg_length,size_mb,organism
+Adenoviridae,Mastadenovirus adami,3241402,ERR14952030,PRJEB89261,WGS,METAGENOMIC,Illumina MiSeq,1040559,465,250,Human adenovirus 31
+Adenoviridae,Mastadenovirus blackbeardi,3241406,ERR14952025,PRJEB89261,WGS,METAGENOMIC,Illumina MiSeq,2070149,413,449,Human mastadenovirus B114
+Adenoviridae,Mastadenovirus blackbeardi,3241406,SRR10402294,PRJNA587860,WGS,GENOMIC,Illumina HiSeq 4000,66667,300,6,Human adenovirus 21a
+Adenoviridae,Mastadenovirus caesari,3241411,ERR14952000,PRJEB89261,WGS,METAGENOMIC,Illumina MiSeq,1284397,423,268,Human adenovirus 89
+Adenoviridae,Mastadenovirus caesari,3241411,SRR26968987,PRJNA1046048,WGS,GENOMIC,Illumina MiSeq,381413,451,97,Human mastadenovirus C
+Astroviridae,Mamastrovirus hominis,3430629,SRR1570805,PRJNA257543,RNA-Seq,METAGENOMIC,Illumina HiSeq 2500,489835,300,87,Mamastrovirus 1
+Caliciviridae,Norovirus norwalkense,3431196,ERR16747858,PRJEB108856,AMPLICON,VIRAL RNA,Illumina MiSeq,25767,500,7,Norovirus GI
+Caliciviridae,Norovirus norwalkense,3431196,SRR42305442,PRJNA1577281,Targeted-Capture,VIRAL RNA,Illumina NovaSeq 6000,1000000,300,86,Norovirus GII
+Caliciviridae,Sapovirus sapporoense,3432266,SRR4159599,PRJNA341810,AMPLICON,METAGENOMIC,Illumina MiSeq,61739,602,21,Sapporo virus
+Filoviridae,Orthoebolavirus bundibugyoense,3052458,SRR7167619,PRJNA231221,WGS,VIRAL RNA,Illumina MiSeq,4147116,602,1201,Bundibugyo virus
+Filoviridae,Orthoebolavirus sudanense,3052460,SRR17429276,PRJNA231221,WGS,VIRAL RNA,Illumina MiSeq,381544,602,108,Sudan ebolavirus
+Filoviridae,Orthoebolavirus sudanense,3052460,SRR30752807,PRJNA1163425,Targeted-Capture,VIRAL RNA,Illumina MiSeq,557971,601,174,Orthoebolavirus sudanense
+Flaviviridae,Orthoflavivirus denguei,3052464,SRR41170011,PRJNA973096,WGS,METAGENOMIC,NextSeq 1000,1111321,378,140,Dengue virus
+Flaviviridae,Orthoflavivirus denguei,3052464,SRR40488097,PRJNA1519079,WGS,VIRAL RNA,Illumina MiSeq,969627,577,413,dengue virus type 4
+Flaviviridae,Orthoflavivirus zikaense,3048459,SRR40629915,PRJNA1398359,AMPLICON,SYNTHETIC,Illumina MiSeq,933458,500,211,Zika virus
+Flaviviridae,Orthoflavivirus zikaense,3048459,SRR39628756,PRJNA1374194,RNA-Seq,TRANSCRIPTOMIC,Illumina NovaSeq X,881103,482,144,Zika virus
+Hepadnaviridae,Orthohepadnavirus hominoidei,3431302,SRR36117009,PRJNA1364201,AMPLICON,GENOMIC,Illumina NovaSeq X Plus,10990789,300,1088,Hepatitis B virus
+Orthoherpesviridae,Cytomegalovirus humanbeta5,3050295,ERR14114011,PRJEB84051,WGS,OTHER,Illumina MiSeq,2558136,302,395,Human betaherpesvirus 5
+Orthoherpesviridae,Cytomegalovirus humanbeta5,3050295,ERR14661179,PRJEB85447,RNA-Seq,TRANSCRIPTOMIC,NextSeq 2000,13343291,302,1318,Human herpesvirus 5 strain AD169
+Orthoherpesviridae,Lymphocryptovirus humangamma4,3050299,SRR39681487,PRJNA1496631,WGS,GENOMIC,Illumina NovaSeq 6000,18085870,300,1632,human gammaherpesvirus 4
+Orthoherpesviridae,Rhadinovirus humangamma8,3050300,SRR29731751,PRJNA1132903,WGS,OTHER,Illumina MiSeq,33142,500,10,Human gammaherpesvirus 8
+Orthoherpesviridae,Rhadinovirus humangamma8,3050300,SRR8385615,PRJNA510939,FAIRE-seq,GENOMIC,Illumina HiSeq 4000,22135343,300,2806,Human gammaherpesvirus 8
+Paramyxoviridae,Orthorubulavirus hominis,3052556,SRR13710312,PRJNA701861,WGS,VIRAL RNA,Illumina MiSeq,722562,382,150,Human parainfluenza virus 4a
+Paramyxoviridae,Orthorubulavirus laryngotracheitidis,3052557,SRR30714440,PRJNA1144955,RNA-Seq,METAGENOMIC,NextSeq 2000,595889,302,54,Human orthorubulavirus 2
+Parvoviridae,Erythroparvovirus primate1,3052189,SRR24819246,PRJNA979336,OTHER,METAGENOMIC,Illumina NovaSeq 6000,30992018,302,2089,Erythroparvovirus primate1
+Parvoviridae,Erythroparvovirus primate1,3052189,SRR27135485,PRJNA1048868,WGS,METAGENOMIC,NextSeq 500,2321950,383,603,Human parvovirus B19
+Picornaviridae,Enterovirus alphacoxsackie,3428500,SRR40573518,PRJNA1525794,WGS,METAGENOMIC,Illumina MiSeq,2270335,300,438,Enterovirus A71
+Picornaviridae,Enterovirus alphacoxsackie,3428500,SRR30936296,PRJNA1066851,AMPLICON,GENOMIC,NextSeq 2000,26941596,340,2732,Enterovirus A
+Picornaviridae,Enterovirus betacoxsackie,3428502,SRR33209277,PRJNA1251823,RNA-Seq,VIRAL RNA,Illumina NovaSeq 6000,12765744,302,1160,Coxsackievirus B1
+Picornaviridae,Enterovirus betacoxsackie,3428502,SRR34863401,PRJNA1301549,RNA-Seq,VIRAL RNA,Illumina NovaSeq 6000,193287,390,43,Coxsackievirus B4
+Pneumoviridae,Metapneumovirus hominis,3048148,SRR34962868,PRJNA1304962,WGS,VIRAL RNA,Illumina HiSeq 2000,92613,376,9,human metapneumovirus
+Pneumoviridae,Metapneumovirus hominis,3048148,SRR36992303,PRJNA1413375,AMPLICON,VIRAL RNA,Illumina NovaSeq X Plus,18792547,300,1670,human metapneumovirus
+Poxviridae,Molluscipoxvirus molluscum,3430922,SRR10342365,PRJNA579182,WGS,GENOMIC,Illumina MiSeq,612011,501,178,Molluscum contagiosum virus
+Poxviridae,Molluscipoxvirus molluscum,3430922,SRR12569148,PRJNA660887,WGS,METAGENOMIC,Illumina MiSeq,2347984,348,531,Molluscum contagiosum virus
+Poxviridae,Orthopoxvirus monkeypox,3431483,SRR41793788,PRJNA868697,AMPLICON,GENOMIC,Illumina MiniSeq,582773,300,54,Monkeypox virus
+Poxviridae,Orthopoxvirus monkeypox,3431483,ERR18090991,PRJNA900277,OTHER,OTHER,Illumina iSeq 100,3668394,318,324,Monkeypox virus
+Retroviridae,Deltaretrovirus priTlym1,3428212,SRR32706017,PRJNA1236037,ChIP-Seq,GENOMIC,Illumina MiSeq,275599,302,49,Human T-cell leukemia virus type I
+Retroviridae,Lentivirus humimdef1,3418650,SRR40778436,PRJNA1532950,AMPLICON,SYNTHETIC,Illumina MiSeq,365857,378,44,Human immunodeficiency virus 1
+Retroviridae,Lentivirus humimdef1,3418650,SRR41859281,PRJNA1564618,Bisulfite-Seq,GENOMIC,Illumina MiSeq,337545,500,85,Human immunodeficiency virus 1
+Retroviridae,Lentivirus humimdef2,3418651,SRR5629650,PRJNA387132,AMPLICON,GENOMIC,Illumina HiSeq 2500,993789,502,313,Human immunodeficiency virus 2
+Retroviridae,Lentivirus humimdef2,3418651,SRR35276950,PRJNA1320943,AMPLICON,GENOMIC,Illumina MiSeq,492464,322,83,Human immunodeficiency virus 2
+Togaviridae,Alphavirus chikungunya,3426298,SRR37344619,PRJNA1427418,AMPLICON,VIRAL RNA,NextSeq 2000,2988990,302,302,Chikungunya virus
+Togaviridae,Alphavirus chikungunya,3426298,SRR42305444,PRJNA1577281,Targeted-Capture,VIRAL RNA,Illumina NovaSeq 6000,1000000,300,79,Chikungunya virus
+Togaviridae,Alphavirus mayaro,3426306,SRR8690441,PRJNA525867,WGS,VIRAL RNA,Illumina MiSeq,289338,450,75,Mayaro virus

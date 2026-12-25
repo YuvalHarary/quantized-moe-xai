@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper below."
+title: "Code and results for: Explainable Quantized Mixture-of-Experts Classification of Viral Sequencing Reads for a Silicon-Proven RISC-V Edge Processor"
+type: software
+license: MIT
+repository-code: "https://github.com/YuvalHarary/quantized-moe-xai"
+authors:
+  - family-names: Harary
+    given-names: Yuval
+    affiliation: "EnICS Labs, Faculty of Engineering, Bar-Ilan University"
+  - family-names: Kra
+    given-names: Yehuda
+    affiliation: "EnICS Labs, Faculty of Engineering, Bar-Ilan University"
+  - family-names: Teman
+    given-names: Adam
+    affiliation: "EnICS Labs, Faculty of Engineering, Bar-Ilan University"
+  - family-names: Yavits
+    given-names: Leonid
+    affiliation: "EnICS Labs, Faculty of Engineering, Bar-Ilan University"
+preferred-citation:
+  type: unpublished
+  title: "Explainable Quantized Mixture-of-Experts Classification of Viral Sequencing Reads for a Silicon-Proven RISC-V Edge Processor"
+  year: 2026
+  notes: "Manuscript"
+  authors:
+    - family-names: Harary
+      given-names: Yuval
+    - family-names: Kra
+      given-names: Yehuda
+    - family-names: Teman
+      given-names: Adam
+    - family-names: Yavits
+      given-names: Leonid

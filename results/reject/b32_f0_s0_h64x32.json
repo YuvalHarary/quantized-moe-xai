@@ -1,0 +1,33 @@
+{
+ "checkpoint": "checkpoints/gtype-family-species_b32_f0_s0_h64x32.pt",
+ "bits": 32,
+ "hidden": [
+  64,
+  32
+ ],
+ "fold": 0,
+ "seed": 0,
+ "validation_score": 0.7606000006198883,
+ "viral_test_reads": 5554118,
+ "viral_rejected": 0.06687758524395773,
+ "genome_type_accuracy": {
+  "old_root": 0.7955392737424736,
+  "new_root": 0.746870520215811
+ },
+ "species_per_read": {
+  "old_root": 0.6686334355877926,
+  "new_root": 0.6305110910499201
+ },
+ "species_per_specimen": {
+  "old_root": 0.9834412932395935,
+  "new_root": 0.9834412932395935
+ },
+ "background_rejected": {
+  "bacteria": 0.6325506040483239,
+  "human": 0.687782050039312
+ },
+ "background_test_reads": {
+  "bacteria": 199984,
+  "human": 185694
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "checkpoint": "checkpoints/gtype-family-species_b4_f0_s0_h64x32.pt",
+ "bits": 4,
+ "fold": 0,
+ "seed": 0,
+ "unseen_species": 219,
+ "unseen_specimens": 5571,
+ "unseen_reads": 1114200,
+ "placement_per_read": {
+  "genome_type": 0.5154613175372464,
+  "family": 0.27231915275534013
+ },
+ "placement_per_specimen": {
+  "genome_type": 0.7932148626817448,
+  "family": 0.672231197271585
+ },
+ "known_species_per_read": {
+  "genome_type": 0.78774,
+  "family": 0.70969,
+  "species": 0.65481
+ },
+ "novelty_auroc": {
+  "species_gate_margin": 0.7411352441482678,
+  "smallest_gate_margin": 0.6724839647504937,
+  "family_gate_margin": 0.6611900448528092
+ },
+ "median_species_gate_margin": {
+  "known": 8.187326695343597,
+  "unseen": 2.6048565266854
+ }
+}

@@ -1,0 +1,7 @@
+accession,record,feature_table
+U69588.1,https://www.ncbi.nlm.nih.gov/nuccore/U69588.1,https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=U69588.1&rettype=ft&retmode=text
+OQ297701.1,https://www.ncbi.nlm.nih.gov/nuccore/OQ297701.1,https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=OQ297701.1&rettype=ft&retmode=text
+NC_035889.1,https://www.ncbi.nlm.nih.gov/nuccore/NC_035889.1,https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_035889.1&rettype=ft&retmode=text
+PV051166.1,https://www.ncbi.nlm.nih.gov/nuccore/PV051166.1,https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=PV051166.1&rettype=ft&retmode=text
+MT583339.1,https://www.ncbi.nlm.nih.gov/nuccore/MT583339.1,https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=MT583339.1&rettype=ft&retmode=text
+PZ894901.1,https://www.ncbi.nlm.nih.gov/nuccore/PZ894901.1,https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=PZ894901.1&rettype=ft&retmode=text

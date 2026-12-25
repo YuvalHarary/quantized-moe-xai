@@ -1,0 +1,37 @@
+{
+ "checkpoint": "checkpoints/gtype-family-species_b32_f0_s0_c192.pt",
+ "attribution": "results/attribution_c192/b32_f0_s0_p0.npz",
+ "bits": 32,
+ "node_args_species": {
+  "hidden": [],
+  "bits": 32
+ },
+ "reads": 1872,
+ "permutations": 512,
+ "largest_error_of_the_exact_value": 1.7186025161208818e-05,
+ "weight_vs_species": {
+  "spearman_mean": 0.8893410340431261,
+  "spearman_median": 0.9030975897077672,
+  "top10_overlap_mean": 0.5760149572649572
+ },
+ "centred_vs_species": {
+  "spearman_mean": 0.8558996553472472,
+  "spearman_median": 0.8851776660103446,
+  "top10_overlap_mean": 0.5667200854700856
+ },
+ "weight_vs_path": {
+  "spearman_mean": 0.5268830244920236,
+  "spearman_median": 0.5512048737574613,
+  "top10_overlap_mean": 0.2597222222222222
+ },
+ "centred_vs_path": {
+  "spearman_mean": 0.5051925468580233,
+  "spearman_median": 0.5189738863287249,
+  "top10_overlap_mean": 0.2449786324786325
+ },
+ "species_vs_path": {
+  "spearman_mean": 0.5931809938117028,
+  "spearman_median": 0.6302018112701253,
+  "top10_overlap_mean": 0.32104700854700857
+ }
+}

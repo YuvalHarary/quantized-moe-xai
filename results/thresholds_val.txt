@@ -1,0 +1,24 @@
+forwarding bits=32 q=0.02 from validation forwarded=2.39±1.33  accuracy_kept=99.28±0.47  errors_forwarded=67.18±18.10
+forwarding bits=32 q=0.02 from test       forwarded=2.02±0.03  accuracy_kept=99.20±0.66  errors_forwarded=66.95±23.59
+forwarding bits=32 q=0.05 from validation forwarded=5.04±1.09  accuracy_kept=99.58±0.26  errors_forwarded=82.22±10.56
+forwarding bits=32 q=0.05 from test       forwarded=5.00±0.03  accuracy_kept=99.58±0.31  errors_forwarded=82.48±11.88
+forwarding bits= 4 q=0.02 from validation forwarded=2.26±1.38  accuracy_kept=99.13±0.44  errors_forwarded=60.01±17.12
+forwarding bits= 4 q=0.02 from test       forwarded=2.00±0.02  accuracy_kept=99.16±0.62  errors_forwarded=63.39±19.22
+forwarding bits= 4 q=0.05 from validation forwarded=4.93±1.49  accuracy_kept=99.58±0.26  errors_forwarded=81.97±10.51
+forwarding bits= 4 q=0.05 from test       forwarded=5.02±0.06  accuracy_kept=99.58±0.31  errors_forwarded=82.24±12.05
+forwarding bits= 1 q=0.02 from validation forwarded=2.40±0.99  accuracy_kept=95.20±0.58  errors_forwarded=22.63±6.63
+forwarding bits= 1 q=0.02 from test       forwarded=2.02±0.03  accuracy_kept=95.02±0.62  errors_forwarded=19.65±3.06
+forwarding bits= 1 q=0.05 from validation forwarded=5.04±1.56  accuracy_kept=96.13±0.61  errors_forwarded=39.09±9.63
+forwarding bits= 1 q=0.05 from test       forwarded=5.02±0.05  accuracy_kept=96.18±0.50  errors_forwarded=40.21±3.25
+adaptive   bits=32 q=0.07 from validation widened=10.82±0.18  networks=3.216  read_accuracy=68.88±0.94  specimen_accuracy=97.97±0.70
+adaptive   bits=32 q=0.07 from test       widened=10.79±0.02  networks=3.216  read_accuracy=68.88±0.95  specimen_accuracy=97.97±0.70
+adaptive   bits=32 q=0.23 from validation widened=35.71±0.55  networks=3.714  read_accuracy=69.30±0.94  specimen_accuracy=97.93±0.66
+adaptive   bits=32 q=0.23 from test       widened=35.70±0.07  networks=3.714  read_accuracy=69.30±0.94  specimen_accuracy=97.93±0.66
+adaptive   bits= 4 q=0.07 from validation widened=10.36±0.23  networks=3.207  read_accuracy=67.58±0.87  specimen_accuracy=97.93±0.61
+adaptive   bits= 4 q=0.07 from test       widened=10.35±0.12  networks=3.207  read_accuracy=67.58±0.89  specimen_accuracy=97.93±0.61
+adaptive   bits= 4 q=0.23 from validation widened=34.88±0.41  networks=3.698  read_accuracy=68.09±0.88  specimen_accuracy=97.94±0.58
+adaptive   bits= 4 q=0.23 from test       widened=34.84±0.15  networks=3.697  read_accuracy=68.09±0.88  specimen_accuracy=97.94±0.58
+adaptive   bits= 1 q=0.07 from validation widened=5.80±1.33  networks=3.116  read_accuracy=39.95±0.53  specimen_accuracy=94.34±0.59
+adaptive   bits= 1 q=0.07 from test       widened=5.80±1.33  networks=3.116  read_accuracy=39.95±0.53  specimen_accuracy=94.34±0.59
+adaptive   bits= 1 q=0.23 from validation widened=27.88±1.08  networks=3.558  read_accuracy=41.30±0.55  specimen_accuracy=94.05±0.66
+adaptive   bits= 1 q=0.23 from test       widened=27.88±1.08  networks=3.558  read_accuracy=41.30±0.55  specimen_accuracy=94.05±0.66

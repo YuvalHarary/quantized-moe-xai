@@ -1,0 +1,245 @@
+{
+ "levels": [
+  "family",
+  "species"
+ ],
+ "bits": 32,
+ "fold": 0,
+ "seed": 0,
+ "hidden": [
+  1024,
+  128
+ ],
+ "steps": 3000,
+ "batch_size": 4096,
+ "lr": 0.002,
+ "test_reads": 5554118,
+ "test_specimens": 1389,
+ "leaf_classes": 234,
+ "classifiers": 25,
+ "weight_bits": 944775168,
+ "per_read": {
+  "oracle_by_level": {
+   "family": 0.8725066184997559,
+   "species": 0.9506607055664062
+  },
+  "hard_by_level": {
+   "family": 0.8725066184997559,
+   "species": 0.8497255444526672
+  },
+  "hard_leaf": 0.8497255444526672,
+  "soft_leaf": 0.8602242469787598
+ },
+ "per_specimen": {
+  "hard_by_level": {
+   "family": 0.9870409965515137,
+   "species": 0.9892008304595947
+  },
+  "hard_leaf": 0.9892008304595947,
+  "soft_leaf": 0.9892008304595947
+ },
+ "nodes": [
+  {
+   "node": "root",
+   "depth": 0,
+   "classes": 24,
+   "train_reads": 15937270,
+   "val_accuracy": 0.85539,
+   "seconds": 17.423571586608887
+  },
+  {
+   "node": "Adenoviridae",
+   "depth": 1,
+   "classes": 12,
+   "train_reads": 863492,
+   "val_accuracy": 0.95788,
+   "seconds": 17.28041434288025
+  },
+  {
+   "node": "Anelloviridae",
+   "depth": 1,
+   "classes": 12,
+   "train_reads": 828000,
+   "val_accuracy": 0.90695,
+   "seconds": 17.228054761886597
+  },
+  {
+   "node": "Arteriviridae",
+   "depth": 1,
+   "classes": 7,
+   "train_reads": 454958,
+   "val_accuracy": 0.93364,
+   "seconds": 17.40962266921997
+  },
+  {
+   "node": "Astroviridae",
+   "depth": 1,
+   "classes": 9,
+   "train_reads": 564000,
+   "val_accuracy": 0.7131,
+   "seconds": 17.32256245613098
+  },
+  {
+   "node": "Bornaviridae",
+   "depth": 1,
+   "classes": 5,
+   "train_reads": 288000,
+   "val_accuracy": 0.99998,
+   "seconds": 17.453812837600708
+  },
+  {
+   "node": "Caliciviridae",
+   "depth": 1,
+   "classes": 6,
+   "train_reads": 359532,
+   "val_accuracy": 0.91958,
+   "seconds": 17.416038513183594
+  },
+  {
+   "node": "Circoviridae",
+   "depth": 1,
+   "classes": 12,
+   "train_reads": 864000,
+   "val_accuracy": 0.99557,
+   "seconds": 17.398967266082764
+  },
+  {
+   "node": "Coronaviridae",
+   "depth": 1,
+   "classes": 12,
+   "train_reads": 863754,
+   "val_accuracy": 0.95748,
+   "seconds": 17.388076543807983
+  },
+  {
+   "node": "Filoviridae",
+   "depth": 1,
+   "classes": 6,
+   "train_reads": 419780,
+   "val_accuracy": 1.0,
+   "seconds": 17.28613829612732
+  },
+  {
+   "node": "Flaviviridae",
+   "depth": 1,
+   "classes": 12,
+   "train_reads": 849822,
+   "val_accuracy": 0.94437,
+   "seconds": 17.23282814025879
+  },
+  {
+   "node": "Hepadnaviridae",
+   "depth": 1,
+   "classes": 9,
+   "train_reads": 540000,
+   "val_accuracy": 0.85168,
+   "seconds": 17.040648460388184
+  },
+  {
+   "node": "Hepeviridae",
+   "depth": 1,
+   "classes": 5,
+   "train_reads": 312000,
+   "val_accuracy": 0.82851,
+   "seconds": 16.897924184799194
+  },
+  {
+   "node": "Matonaviridae",
+   "depth": 1,
+   "classes": 2,
+   "train_reads": 144000,
+   "val_accuracy": 0.97741,
+   "seconds": 17.393340587615967
+  },
+  {
+   "node": "Orthoherpesviridae",
+   "depth": 1,
+   "classes": 12,
+   "train_reads": 779298,
+   "val_accuracy": 0.99465,
+   "seconds": 17.280832529067993
+  },
+  {
+   "node": "Papillomaviridae",
+   "depth": 1,
+   "classes": 12,
+   "train_reads": 863498,
+   "val_accuracy": 0.96101,
+   "seconds": 17.279640674591064
+  },
+  {
+   "node": "Paramyxoviridae",
+   "depth": 1,
+   "classes": 12,
+   "train_reads": 863784,
+   "val_accuracy": 0.96203,
+   "seconds": 17.337754487991333
+  },
+  {
+   "node": "Parvoviridae",
+   "depth": 1,
+   "classes": 12,
+   "train_reads": 828000,
+   "val_accuracy": 0.99427,
+   "seconds": 17.285649299621582
+  },
+  {
+   "node": "Picornaviridae",
+   "depth": 1,
+   "classes": 12,
+   "train_reads": 837970,
+   "val_accuracy": 0.82138,
+   "seconds": 17.252833604812622
+  },
+  {
+   "node": "Pneumoviridae",
+   "depth": 1,
+   "classes": 5,
+   "train_reads": 323114,
+   "val_accuracy": 0.99334,
+   "seconds": 17.412508249282837
+  },
+  {
+   "node": "Polyomaviridae",
+   "depth": 1,
+   "classes": 12,
+   "train_reads": 816000,
+   "val_accuracy": 1.0,
+   "seconds": 16.512288570404053
+  },
+  {
+   "node": "Poxviridae",
+   "depth": 1,
+   "classes": 12,
+   "train_reads": 791426,
+   "val_accuracy": 0.89496,
+   "seconds": 16.46610140800476
+  },
+  {
+   "node": "Retroviridae",
+   "depth": 1,
+   "classes": 12,
+   "train_reads": 840000,
+   "val_accuracy": 0.96438,
+   "seconds": 16.235642910003662
+  },
+  {
+   "node": "Rhabdoviridae",
+   "depth": 1,
+   "classes": 12,
+   "train_reads": 826842,
+   "val_accuracy": 0.94602,
+   "seconds": 16.964643239974976
+  },
+  {
+   "node": "Togaviridae",
+   "depth": 1,
+   "classes": 12,
+   "train_reads": 816000,
+   "val_accuracy": 0.99987,
+   "seconds": 17.30298399925232
+  }
+ ],
+ "train_seconds": 431.26904296875,
+ "total_seconds": 444.68202090263367
+}
