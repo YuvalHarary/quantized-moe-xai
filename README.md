@@ -7,7 +7,8 @@
 **Yuval Harary, Yehuda Kra, Adam Teman, Leonid Yavits**  
 EnICS Labs, Faculty of Engineering, Bar-Ilan University
 
-Official code, dataset manifests, and result tables of the paper: everything
+Official code, dataset manifests, and result tables of the paper
+([manuscript](paper/main.pdf), [supplement](paper/supplement.pdf)): everything
 needed to replicate the study. The chip is not needed; it enters the study
 through one measured number, the energy per clock cycle.
 
@@ -114,7 +115,7 @@ src/         Model, training, evaluation, attribution and all analyses
 tests/       Checks of the quantizers, the stacked trainer and the integer-only inference
 scripts/     Batch jobs as they were run on the authors' two GPU servers, and helper scripts
 results/     Result tables and records, one folder per experiment
-paper/       Figure scripts
+paper/       The manuscript (main.pdf), its supplement, and the figure scripts
 docs/        Images shown on this page
 ```
 

@@ -1,4 +1,6 @@
-# Figures
+# Paper and figures
+
+`main.pdf` is the manuscript and `supplement.pdf` its supplementary material.
 
 `make_figures.py` and `make_concept_figures.py` draw the figures of the paper
 from the tables in `results/` and write them to `paper/figs/`:
