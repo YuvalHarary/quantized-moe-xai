@@ -236,12 +236,12 @@ on different GPU models differ slightly.
 | Single networks matched to a tree; specimen accuracy against the number of reads (Section 8.3, Tables S14 and S15, Fig. S6) | `results/flat/`, `results/flat_summary.csv`, `results/flat_long/`, `results/reads_per_specimen_h64x32.csv`, `results/tree_size_paired.csv` |
 | Gating regimes (Section 8.5, Table S19) | `results/eval*/analysis_folds/gating.csv`, `adaptive.csv` |
 | Edge node in a pipeline; thresholds fixed on validation reads | `results/triage_h64x32.csv`, `results/thresholds_val.csv` |
-| Forwarding curve of the edge node (Fig. 7) | `results/forwarding/specimens.csv`, `results/forwarding/curve.csv` (`src/forwarding_curve.py`) |
+| Forwarding curve of the edge node (Fig. 7) | `results/forwarding/specimens.csv`, `results/forwarding/curve.csv` (`src/forwarding_curve.py`); the 96 kB tree voted over all 4,000 reads (`margins --bits 4 --every 1`): `results/forwarding/specimens_all_reads.csv`, `results/forwarding/curve_all_reads.csv` |
 | Trees with separately sized levels; best tree within a memory budget | `results/compose/`, `results/compose_budgets.csv`, `results/compose_budgets_min4.csv`, `results/attribution_c192/`, `results/exact_linear/`; the 96 kB tree explained: `results/eval_c96/`, `results/attribution_c96/` |
 | Genome maps | `results/genome_map_h64x32/` |
 | Sequenced reads (Table 8; per run: Table S22), rejection, mixed samples, unseen species | `results/real_reads.json`, `results/real_matched_simulated.csv`, `results/reject/`, `results/mixed*.csv` |
 | 453 species | `results/scaling/` |
-| Kraken2 | `results/kraken2_fold*.json`, `results/same_machine.json` |
+| Kraken2 | `results/kraken2_fold*.json`, `results/same_machine.json`; with the database capped at 1 MB and at 96 kB (`src/kraken2_baseline.py --max_db_kb 1000` or `96`): `results/kraken2_cap1000kB_fold*.json`, `results/kraken2_cap96kB_fold*.json` |
 | Host prediction (supplement) | `results/host/` |
 
 ## A note on 8-bit training

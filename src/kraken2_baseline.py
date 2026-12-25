@@ -63,8 +63,12 @@ def main():
                         help="build the database from the training folds alone (without the validation fold), "
                              "the genomes whose reads the tree's weights were fitted to, and stop; used for "
                              "the external test on sequenced reads")
+    parser.add_argument("--max_db_kb", type=int, default=0,
+                        help="cap the hash table of the database at this many kB (kraken2-build --max-db-size), "
+                             "for a comparison at the memory of the tree; 0: no cap")
     args = parser.parse_args()
-    out_path = args.out or f"results/kraken2_fold{args.fold}.json"
+    cap = f"_cap{args.max_db_kb}kB" if args.max_db_kb else ""
+    out_path = args.out or f"results/kraken2{cap}_fold{args.fold}.json"
 
     with open(args.genome_manifest) as handle:
         genomes = list(csv.DictReader(handle))
@@ -78,7 +82,7 @@ def main():
 
     # ---- database from the genomes outside the test fold ----
     left_out = {args.fold, (args.fold + 1) % 5} if args.train_only else {args.fold}
-    db = os.path.join(args.work, f"db_train_fold{args.fold}" if args.train_only else f"db_fold{args.fold}")
+    db = os.path.join(args.work, (f"db_train_fold{args.fold}" if args.train_only else f"db_fold{args.fold}") + cap)
     timings = {}
     if not os.path.exists(os.path.join(db, "hash.k2d")):
         os.makedirs(os.path.join(db, "taxonomy"), exist_ok=True)
@@ -97,8 +101,11 @@ def main():
         t0 = time.time()
         subprocess.run(["kraken2-build", "--add-to-library", library, "--db", db, "--no-masking"], check=True,
                        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        subprocess.run(["kraken2-build", "--build", "--db", db, "--threads", str(args.threads)], check=True,
-                       stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        limit = ["--max-db-size", str(args.max_db_kb * 1000)] if args.max_db_kb else []
+        built = subprocess.run(["kraken2-build", "--build", "--db", db, "--threads", str(args.threads)] + limit,
+                               stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+        if built.returncode:
+            raise SystemExit(f"kraken2-build failed:\n{built.stdout[-2000:]}")
         timings["build_seconds"] = time.time() - t0
     db_bytes = sum(os.path.getsize(os.path.join(db, f)) for f in ("hash.k2d", "opts.k2d", "taxo.k2d"))
     if args.train_only:
@@ -117,7 +124,7 @@ def main():
                         for line_number, line in enumerate(fastq):
                             # The specimen's index goes in front of the read name.
                             out.write(f"@s{index}_{mate}_{line[1:]}" if line_number % 4 == 0 else line)
-    assigned = os.path.join(args.work, f"assigned_fold{args.fold}.tsv")
+    assigned = os.path.join(args.work, f"assigned_fold{args.fold}{cap}.tsv")
     t0 = time.time()
     subprocess.run(["kraken2", "--db", db, "--threads", str(args.threads), "--output", assigned, reads_file],
                    check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
@@ -170,7 +177,7 @@ def main():
                 spec[f"{level}_strict"] += best == truth and count > reads_per_specimen - sum(counter.values())
     n = totals["reads"]
     result = {
-        "fold": args.fold, "reads": n, "specimens": len(specimens), "database_megabytes": db_bytes / 1e6,
+        "fold": args.fold, "max_db_kb": args.max_db_kb, "reads": n, "specimens": len(specimens), "database_megabytes": db_bytes / 1e6,
         "training_genomes": sum(int(g["fold"]) != args.fold for g in genomes), **timings,
         "unclassified": 1 - totals["classified"] / n,
         "per_read": {"species_strict": totals["correct_species"] / n,

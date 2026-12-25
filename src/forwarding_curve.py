@@ -104,11 +104,14 @@ def mixed_tree(fold, budget, data, args, device):
         margin = ((top[:, 0] - top[:, 1]) / votes.sum(1)).cpu().numpy()
         right = (votes.argmax(1) == spec_truth[members]).cpu().numpy()
         recorded = float(pick[f"{split}_specimen"])
-        assert abs(right.mean() - recorded) < 1e-4, (fold, split, right.mean(), recorded)
+        if args.every == 4:                           # the sampling of src/compose_tree.py, whose result is on record
+            assert abs(right.mean() - recorded) < 1e-4, (fold, split, right.mean(), recorded)
+        elif split == "test":
+            measured = right.mean()
         out += [{"model": f"mixed{budget:g}kB", "fold": fold, "split": split, "margin": round(float(m), 6), "correct": int(r)}
                 for m, r in zip(margin, right)]
     print(f"fold {fold}: {pick['root']} / {pick['family']} / {pick['species']}, {float(pick['storage_kb']):.0f} kB, "
-          f"test specimens {100 * float(pick['test_specimen']):.2f}%", flush=True)
+          f"test specimens {100 * float(pick['test_specimen']):.2f}%" + ("" if args.every == 4 else f" (every {args.every}. read: {100 * measured:.2f}%)"), flush=True)
     return out
 
 

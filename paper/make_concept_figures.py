@@ -527,7 +527,7 @@ def fig_platform():
     h, w = layout.shape[:2]
     # the second ("exploratory") core holds the weights in its data memory and classifies; the first explains
     for (x, y), text in (((0.36, 0.905), "explanation"), ((0.71, 0.475), "classification, weights")):
-        ax.text(x * w, y * h, text, fontsize=6.3, color="#8a4b12", ha="center", va="center", fontweight="bold",
+        ax.text(x * w, y * h, text, fontsize=7.0, color="#8a4b12", ha="center", va="center", fontweight="bold",
                 bbox=dict(fc=ours, ec="#e3b98f", lw=0.6, boxstyle="round,pad=0.22"))
     ax.set_title("(a) Sansa test chip: annotated layout", loc="left", fontsize=8, fontweight="bold", pad=4)
 
@@ -541,9 +541,9 @@ def fig_platform():
     inset.axis("off")
     ax.set_title("(b) Packaged die", loc="left", fontsize=8, fontweight="bold", pad=4)
     ax.text(0.3, 4.1, "Measured on silicon", fontsize=7.3, fontweight="bold", va="top")
-    ax.text(0.3, 3.3, "16 nm, 2 mm $\\times$ 2 mm die, two cores\n1.05 GHz at 0.8 V; runs from 0.65 V\n"
+    ax.text(0.3, 3.3, "16 nm, 2 mm $\\times$ 2 mm die, two cores\n1 GHz at 0.8 V; runs from 0.65 V\n"
                       "48.3 pJ per clock cycle (CoreMark;\ncore with 64 kB + 32 kB memories);\nclock of about 300 MHz from the\npublished curve",
-            fontsize=6.6, color=INK2, va="top", linespacing=1.42)
+            fontsize=7.0, color=INK2, va="top", linespacing=1.32)
 
     # (c) one read, step by step
     ax = fig.add_subplot(grid[2])
@@ -555,13 +555,13 @@ def fig_platform():
              ("2", "First layer  (22,500)", "add the weight columns of the\nset bits, four bytes per instruction"),
              ("3", "Requantize  (720)", "multiply, shift and clip per neuron\n(one comparison at 1 bit)"),
              ("4", "Next layers  (5,100)", "byte dot products, four per instruction\n(XNOR and bit count at 1 bit)"),
-             ("5", "Decide  (20)", "largest score picks the branch;\nsteps 2 to 5 run at each of the 3 levels")]
+             ("5", "Decide  (20)", "largest score picks the branch;\ncycle counts are totals over the 3 levels")]
     for i, (number, name, detail) in enumerate(steps):
         y = 37.5 - i * 8.3
         ax.add_patch(plt.Circle((3.2, y), 1.7, fc=core, ec=core))
         ax.text(3.2, y, number, ha="center", va="center", fontsize=7, color="white", fontweight="bold")
         ax.text(6.6, y + 1.2, name, fontsize=7.3, fontweight="bold", va="center")
-        ax.text(6.6, y - 2.5, detail, fontsize=6.4, color=INK2, va="center", linespacing=1.25)
+        ax.text(6.6, y - 2.6, detail, fontsize=7.0, color=INK2, va="center", linespacing=1.2)
         if i < len(steps) - 1:
             ax.plot([3.2, 3.2], [y - 2.0, y - 6.3], color=AXIS, lw=0.9)
     save(fig, "fig-platform.pdf")
@@ -593,35 +593,35 @@ def fig_system():
                                     fc="white", ec=AXIS, lw=0.7))
     ax.add_patch(FancyBboxPatch((0.5, 3), 52, 30, boxstyle="round,pad=0.02,rounding_size=1.2", fc=pale, ec=AXIS, lw=0.9))
     ax.text(2, 31.9, "Edge node, one of many", fontsize=8, fontweight="bold", va="top")
-    ax.text(2, 28.9, "isolate or enriched sample", fontsize=6.6, color=INK2, va="top")
-    box(2, 12.5, 10.5, 9, "Sequencer", "white", INK2)
-    arrow(12.5, 17, 16.5, 17)
-    ax.text(14.5, 18.4, "reads", fontsize=6.3, color=INK2, ha="center")
-    box(16.5, 5.2, 34, 22.0, "", "white")
-    ax.text(17.6, 26.2, "Sansa RISC-V SoC, 16 nm, silicon-proven", fontsize=7, color=INK2, va="top")
-    box(17.5, 12.0, 16.3, 12.3, "Second core: classify\n96 kB tree\n0.5 µJ per read\n31,000 reads per second", core, "white", ec=core, size=5.9, spacing=1.3)
-    box(34.6, 12.0, 15, 12.3, "First core: explain\nselected reads\n0.07 to 1.2 mJ per read", core, "white", ec=core, size=5.9, spacing=1.25)
-    box(17, 5.5, 33, 6.1, "Data memory of the second core: 96 kB\n96 kB tree: 95.5% of specimens correct", mem, "white", ec=mem, size=5.7, spacing=1.25)
-    ax.text(33.5, 3.75, "1 MB tree, larger data memory: 97.9% correct, 1.4 µJ per read", fontsize=5.5, color=INK2, ha="center", va="center")
-    ax.text(26.5, 1.2, "95 of 100 specimens stay on the node", fontsize=6.4, color="#8a4b12", ha="center",
+    ax.text(2, 28.9, "isolate or enriched sample", fontsize=6.9, color=INK2, va="top")
+    box(1.6, 12.5, 8.9, 9, "Sequencer", "white", INK2)
+    arrow(10.5, 17, 14.3, 17)
+    ax.text(12.4, 18.4, "reads", fontsize=6.8, color=INK2, ha="center")
+    box(14.3, 5.2, 37.0, 22.0, "", "white")
+    ax.text(15.4, 26.2, "Sansa RISC-V SoC, 16 nm, silicon-proven", fontsize=7, color=INK2, va="top")
+    box(15.2, 12.0, 18.3, 12.3, "Second core: classify\n96 kB tree\n0.5 µJ per read\n31,000 reads per second", core, "white", ec=core, size=6.8, spacing=1.25)
+    box(34.2, 12.0, 16.2, 12.3, "First core: explain\nselected reads\n0.07 to 1.2 mJ per read", core, "white", ec=core, size=6.8, spacing=1.25)
+    box(14.8, 5.5, 36, 6.1, "Data memory of the second core: 96 kB\n96 kB tree: 95.5% of specimens correct", mem, "white", ec=mem, size=6.8, spacing=1.2)
+    ax.text(26.5, 4.15, "1 MB tree, larger data memory: 97.9% correct, 1.4 µJ per read", fontsize=6.8, color=INK2, ha="center", va="center")
+    ax.text(26.5, 1.0, "95 of 100 specimens stay on the node", fontsize=6.9, color="#8a4b12", ha="center",
             va="center", fontweight="bold", bbox=dict(fc=ours, ec="#e3b98f", lw=0.6, boxstyle="round,pad=0.25"))
 
     # ---- the server ----
     ax.add_patch(FancyBboxPatch((75, 3), 24.5, 30, boxstyle="round,pad=0.02,rounding_size=1.2", fc=pale, ec=AXIS, lw=0.9))
     ax.text(76.5, 31.9, "Server or data center", fontsize=8, fontweight="bold", va="top")
-    box(76.5, 21.3, 21.5, 6.2, "Classification against an\nindex of reference genomes", "white", INK2, size=6.4)
-    box(76.5, 12.7, 21.5, 7.2, "Audit of predictions and\nexplanations of forwarded\nspecimens", "white", INK2, size=6.4)
-    box(76.5, 5.1, 21.5, 6.2, "Retraining\non new genomes", "white", INK2, size=6.4)
+    box(76.5, 21.3, 21.5, 6.2, "Classification against an\nindex of reference genomes", "white", INK2, size=6.8)
+    box(76.5, 12.7, 21.5, 7.2, "Audit of predictions and\nexplanations of forwarded\nspecimens", "white", INK2, size=6.8)
+    box(76.5, 5.1, 21.5, 6.2, "Retraining\non new genomes", "white", INK2, size=6.8)
 
     # ---- what travels ----
     arrow(54.5, 25.5, 75, 25.5)
-    ax.text(64.6, 28.6, "5 of 100 specimens, the least\nconfident: reads forwarded", fontsize=6.4, color=INK, ha="center", va="center",
+    ax.text(64.6, 28.6, "5 of 100 specimens, the least\nconfident: reads forwarded", fontsize=6.7, color=INK, ha="center", va="center",
             linespacing=1.25)
     arrow(54.5, 16.3, 75, 16.3)
-    ax.text(64.6, 21.0, "report of each specimen:\nspecies, vote share,\nhighest-ranked 5-mers,\n< 1 kB", fontsize=6.4, color=INK,
+    ax.text(64.6, 21.0, "report of each specimen:\nspecies, vote share,\nhighest-ranked 5-mers,\n< 1 kB", fontsize=6.7, color=INK,
             ha="center", va="center", linespacing=1.25)
     arrow(75, 8.2, 54.5, 8.2)
-    ax.text(64.6, 10.6, "new weights, up to 1 MB", fontsize=6.4, color=INK, ha="center", va="center")
+    ax.text(64.6, 10.6, "new weights, up to 1 MB", fontsize=6.7, color=INK, ha="center", va="center")
     save(fig, "fig-system.pdf")
 
 
