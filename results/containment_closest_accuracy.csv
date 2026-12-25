@@ -1,0 +1,61 @@
+model,bits,stratum,group,genomes,specimens,species,reads,reads_correct_pooled,reads_correct_fold_mean,specimens_correct_pooled,specimens_correct_fold_mean,specimens_wrong,folds
+eval_h64x32,1,below 0.5,all,579,1737,136,6941308,0.2242,0.2242,0.8849,0.8855,200,5
+eval_h64x32,1,below 0.5,other species below 0.5,578,1734,136,6929308,0.2244,0.2244,0.8864,0.8869,197,5
+eval_h64x32,1,below 0.5,other species at least 0.5,1,3,1,12000,0.0843,0.0843,0.0,0.0,3,1
+eval_h64x32,1,below 0.5,closest genome of the same species,559,1677,135,6701308,0.2307,0.2308,0.9094,0.9103,152,5
+eval_h64x32,1,below 0.5,closest genome of another species or tie,20,60,13,240000,0.0435,0.0421,0.2,0.1952,48,5
+eval_h64x32,1,0.5 to below 0.99,all,1430,4290,212,17153982,0.4663,0.4664,0.9753,0.9754,106,5
+eval_h64x32,1,0.5 to below 0.99,other species below 0.5,1399,4197,206,16782100,0.4703,0.4704,0.9874,0.9874,53,5
+eval_h64x32,1,0.5 to below 0.99,other species at least 0.5,31,93,8,371882,0.2854,0.2926,0.4301,0.441,53,5
+eval_h64x32,1,0.5 to below 0.99,closest genome of the same species,1426,4278,212,17105982,0.4654,0.4655,0.9752,0.9753,106,5
+eval_h64x32,1,0.5 to below 0.99,closest genome of another species or tie,4,12,1,48000,0.7671,0.7846,1.0,1.0,0,3
+eval_h64x32,1,0.99 and above,all,237,711,66,2840698,0.3524,0.3534,0.8551,0.8549,103,5
+eval_h64x32,1,0.99 and above,other species below 0.5,188,564,58,2253370,0.3914,0.3932,0.9823,0.9837,10,5
+eval_h64x32,1,0.99 and above,other species at least 0.5,49,147,9,587328,0.2025,0.2048,0.3673,0.3789,93,5
+eval_h64x32,1,0.99 and above,closest genome of the same species,237,711,66,2840698,0.3524,0.3534,0.8551,0.8549,103,5
+eval_h64x32,1,0.99 and above,closest genome of another species or tie,0,0,,,,,,,,
+eval_h64x32,32,below 0.5,all,579,1737,136,6941308,0.3912,0.3912,0.9453,0.9462,95,5
+eval_h64x32,32,below 0.5,other species below 0.5,578,1734,136,6929308,0.3919,0.3919,0.9469,0.9478,92,5
+eval_h64x32,32,below 0.5,other species at least 0.5,1,3,1,12000,0.0024,0.0024,0.0,0.0,3,1
+eval_h64x32,32,below 0.5,closest genome of the same species,559,1677,135,6701308,0.4034,0.4037,0.9738,0.9752,44,5
+eval_h64x32,32,below 0.5,closest genome of another species or tie,20,60,13,240000,0.0504,0.056,0.15,0.1286,51,5
+eval_h64x32,32,0.5 to below 0.99,all,1430,4290,212,17153982,0.7864,0.7865,0.9935,0.9935,28,5
+eval_h64x32,32,0.5 to below 0.99,other species below 0.5,1399,4197,206,16782100,0.7922,0.7922,0.9971,0.9971,12,5
+eval_h64x32,32,0.5 to below 0.99,other species at least 0.5,31,93,8,371882,0.5254,0.5316,0.828,0.8298,16,5
+eval_h64x32,32,0.5 to below 0.99,closest genome of the same species,1426,4278,212,17105982,0.786,0.7861,0.9935,0.9935,28,5
+eval_h64x32,32,0.5 to below 0.99,closest genome of another species or tie,4,12,1,48000,0.9432,0.9571,1.0,1.0,0,3
+eval_h64x32,32,0.99 and above,all,237,711,66,2840698,0.6801,0.6808,0.9831,0.9835,12,5
+eval_h64x32,32,0.99 and above,other species below 0.5,188,564,58,2253370,0.7345,0.7356,1.0,1.0,0,5
+eval_h64x32,32,0.99 and above,other species at least 0.5,49,147,9,587328,0.4712,0.4728,0.9184,0.9189,12,5
+eval_h64x32,32,0.99 and above,closest genome of the same species,237,711,66,2840698,0.6801,0.6808,0.9831,0.9835,12,5
+eval_h64x32,32,0.99 and above,closest genome of another species or tie,0,0,,,,,,,,
+eval_h64x32,4,below 0.5,all,579,1737,136,6941308,0.3847,0.3845,0.9476,0.9486,91,5
+eval_h64x32,4,below 0.5,other species below 0.5,578,1734,136,6929308,0.3854,0.3851,0.9493,0.9501,88,5
+eval_h64x32,4,below 0.5,other species at least 0.5,1,3,1,12000,0.0027,0.0027,0.0,0.0,3,1
+eval_h64x32,4,below 0.5,closest genome of the same species,559,1677,135,6701308,0.3966,0.3967,0.9744,0.9759,43,5
+eval_h64x32,4,below 0.5,closest genome of another species or tie,20,60,13,240000,0.0526,0.0597,0.2,0.1952,48,5
+eval_h64x32,4,0.5 to below 0.99,all,1430,4290,212,17153982,0.7731,0.7732,0.9918,0.9919,35,5
+eval_h64x32,4,0.5 to below 0.99,other species below 0.5,1399,4197,206,16782100,0.779,0.7791,0.9971,0.9971,12,5
+eval_h64x32,4,0.5 to below 0.99,other species at least 0.5,31,93,8,371882,0.5053,0.5127,0.7527,0.7594,23,5
+eval_h64x32,4,0.5 to below 0.99,closest genome of the same species,1426,4278,212,17105982,0.7726,0.7727,0.9918,0.9919,35,5
+eval_h64x32,4,0.5 to below 0.99,closest genome of another species or tie,4,12,1,48000,0.9426,0.9558,1.0,1.0,0,3
+eval_h64x32,4,0.99 and above,all,237,711,66,2840698,0.6577,0.6584,0.9817,0.9822,13,5
+eval_h64x32,4,0.99 and above,other species below 0.5,188,564,58,2253370,0.7166,0.7177,0.9982,0.9984,1,5
+eval_h64x32,4,0.99 and above,other species at least 0.5,49,147,9,587328,0.4316,0.4339,0.9184,0.9189,12,5
+eval_h64x32,4,0.99 and above,closest genome of the same species,237,711,66,2840698,0.6577,0.6584,0.9817,0.9822,13,5
+eval_h64x32,4,0.99 and above,closest genome of another species or tie,0,0,,,,,,,,
+kraken2,,below 0.5,all,579,1737,136,6941308,0.5862,0.5865,0.9614,0.9616,67,5
+kraken2,,below 0.5,other species below 0.5,578,1734,136,6929308,0.5872,0.5874,0.9631,0.9632,64,5
+kraken2,,below 0.5,other species at least 0.5,1,3,1,12000,0.0,0.0,0.0,0.0,3,1
+kraken2,,below 0.5,closest genome of the same species,559,1677,135,6701308,0.605,0.6057,0.9881,0.989,20,5
+kraken2,,below 0.5,closest genome of another species or tie,20,60,13,240000,0.0594,0.0681,0.2167,0.3586,47,5
+kraken2,,0.5 to below 0.99,all,1430,4290,212,17153982,0.9855,0.9855,0.9986,0.9986,6,5
+kraken2,,0.5 to below 0.99,other species below 0.5,1399,4197,206,16782100,0.9972,0.9972,1.0,1.0,0,5
+kraken2,,0.5 to below 0.99,other species at least 0.5,31,93,8,371882,0.4599,0.4542,0.9355,0.9314,6,5
+kraken2,,0.5 to below 0.99,closest genome of the same species,1426,4278,212,17105982,0.9882,0.9882,0.9993,0.9993,3,5
+kraken2,,0.5 to below 0.99,closest genome of another species or tie,4,12,1,48000,0.0207,0.0178,0.75,0.6667,3,3
+kraken2,,0.99 and above,all,237,711,66,2840698,0.9458,0.9453,1.0,1.0,0,5
+kraken2,,0.99 and above,other species below 0.5,188,564,58,2253370,0.9978,0.9978,1.0,1.0,0,5
+kraken2,,0.99 and above,other species at least 0.5,49,147,9,587328,0.7464,0.7463,1.0,1.0,0,5
+kraken2,,0.99 and above,closest genome of the same species,237,711,66,2840698,0.9458,0.9453,1.0,1.0,0,5
+kraken2,,0.99 and above,closest genome of another species or tie,0,0,,,,,,,,

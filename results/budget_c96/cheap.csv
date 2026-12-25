@@ -1,0 +1,236 @@
+tree,source,reads,attribution,evaluations,agreement_with_reference,top10_with_reference,agreement_with_reference_low,agreement_with_reference_high,agreement_with_reference_q05,agreement_two_estimates,agreement_two_estimates_low,agreement_two_estimates_high,top10_two_estimates
+"main model, 32 bit",cheap_explain.py,468,gradient x input,3,0.3288,0.223,,,,,,,
+"main model, 32 bit",cheap_explain.py,468,leave-one-out,131,0.3425,0.233,,,,,,,
+"main model, 32 bit",cheap_explain.py,468,2 permutations,261,0.7014,0.433,,,,,,,
+"main model, 32 bit",cheap_explain.py,468,8 permutations,1042,0.8801,0.635,,,,,,,
+"main model, 32 bit",cheap_explain.py,468,32 permutations,4169,0.9615,0.787,,,,,,,
+"main model, 32 bit",permutation_budget.py,468,2 permutations,261,0.6919,0.431,0.6813,0.7024,0.5089,0.493,0.4789,0.5073,0.288
+"main model, 32 bit",permutation_budget.py,468,8 permutations,1042,0.8801,0.633,0.8745,0.8857,0.7939,0.7859,0.776,0.7951,0.516
+"main model, 32 bit",permutation_budget.py,468,32 permutations,4169,0.961,0.782,0.9587,0.9631,0.9252,0.931,0.9272,0.9347,0.718
+"main model, 32 bit",permutation_budget.py,468,128 permutations,16677,0.9871,0.875,0.9863,0.9878,0.9744,0.9802,0.9789,0.9814,0.846
+"main model, 32 bit",permutation_budget.py,468,512 permutations,66708,0.9943,0.917,0.994,0.9947,0.9891,0.9944,0.9941,0.9947,0.915
+"main model, 32 bit",permutation_budget.py,1872,2 permutations,261,0.6908,0.427,0.6821,0.6997,0.5124,0.4944,0.4829,0.5056,0.291
+"main model, 32 bit",permutation_budget.py,1872,8 permutations,1043,0.88,0.63,0.8753,0.8848,0.7833,0.7831,0.7753,0.7911,0.515
+"main model, 32 bit",permutation_budget.py,1872,32 permutations,4171,0.962,0.787,0.9603,0.9637,0.9268,0.9316,0.9285,0.9347,0.718
+"main model, 32 bit",permutation_budget.py,1872,128 permutations,16684,0.9874,0.874,0.9868,0.988,0.9765,0.9805,0.9796,0.9814,0.844
+"main model, 32 bit",permutation_budget.py,1872,512 permutations,66734,0.9945,0.917,0.9942,0.9947,0.9895,0.9944,0.9942,0.9947,0.915
+"main model, 8 bit",cheap_explain.py,468,gradient x input,3,0.3173,0.215,,,,,,,
+"main model, 8 bit",cheap_explain.py,468,leave-one-out,131,0.3348,0.218,,,,,,,
+"main model, 8 bit",cheap_explain.py,468,2 permutations,261,0.6902,0.429,,,,,,,
+"main model, 8 bit",cheap_explain.py,468,8 permutations,1042,0.8761,0.626,,,,,,,
+"main model, 8 bit",cheap_explain.py,468,32 permutations,4169,0.9608,0.788,,,,,,,
+"main model, 4 bit",cheap_explain.py,468,gradient x input,3,0.3231,0.211,,,,,,,
+"main model, 4 bit",cheap_explain.py,468,leave-one-out,131,0.2786,0.19,,,,,,,
+"main model, 4 bit",cheap_explain.py,468,2 permutations,261,0.5101,0.295,,,,,,,
+"main model, 4 bit",cheap_explain.py,468,8 permutations,1042,0.7616,0.487,,,,,,,
+"main model, 4 bit",cheap_explain.py,468,32 permutations,4169,0.9134,0.683,,,,,,,
+"main model, 4 bit",permutation_budget.py,468,2 permutations,261,0.5086,0.299,0.5001,0.5176,0.3588,0.2691,0.2591,0.2796,0.179
+"main model, 4 bit",permutation_budget.py,468,8 permutations,1042,0.7582,0.489,0.7517,0.7644,0.648,0.5931,0.5838,0.6026,0.351
+"main model, 4 bit",permutation_budget.py,468,32 permutations,4169,0.912,0.684,0.909,0.9151,0.8613,0.845,0.8399,0.85,0.581
+"main model, 4 bit",permutation_budget.py,468,128 permutations,16677,0.9706,0.812,0.9695,0.9716,0.9496,0.954,0.9523,0.9557,0.768
+"main model, 4 bit",permutation_budget.py,468,512 permutations,66708,0.9871,0.878,0.9866,0.9876,0.9783,0.9871,0.9867,0.9876,0.877
+"main model, 4 bit",permutation_budget.py,1872,2 permutations,261,0.5109,0.298,0.5051,0.5166,0.3619,0.273,0.2663,0.2797,0.178
+"main model, 4 bit",permutation_budget.py,1872,8 permutations,1043,0.7582,0.492,0.7534,0.7631,0.6458,0.5901,0.5829,0.5976,0.35
+"main model, 4 bit",permutation_budget.py,1872,32 permutations,4171,0.9121,0.686,0.9097,0.9143,0.8591,0.8447,0.8409,0.8486,0.586
+"main model, 4 bit",permutation_budget.py,1872,128 permutations,16684,0.9703,0.812,0.9694,0.9711,0.9515,0.9541,0.9528,0.9554,0.769
+"main model, 4 bit",permutation_budget.py,1872,512 permutations,66734,0.9871,0.875,0.9867,0.9875,0.9788,0.9871,0.9867,0.9875,0.877
+"main model, 2 bit",cheap_explain.py,468,gradient x input,3,0.313,0.206,,,,,,,
+"main model, 2 bit",cheap_explain.py,468,leave-one-out,131,0.1657,0.133,,,,,,,
+"main model, 2 bit",cheap_explain.py,468,2 permutations,261,0.2671,0.164,,,,,,,
+"main model, 2 bit",cheap_explain.py,468,8 permutations,1042,0.4763,0.271,,,,,,,
+"main model, 2 bit",cheap_explain.py,468,32 permutations,4169,0.7239,0.452,,,,,,,
+"main model, 2 bit",permutation_budget.py,468,2 permutations,261,0.2687,0.178,0.2603,0.2772,0.121,0.0773,0.0689,0.0854,0.104
+"main model, 2 bit",permutation_budget.py,468,8 permutations,1042,0.4775,0.268,0.4689,0.4862,0.339,0.2428,0.2327,0.2523,0.151
+"main model, 2 bit",permutation_budget.py,468,32 permutations,4169,0.7211,0.466,0.7138,0.7282,0.5954,0.5548,0.5445,0.5652,0.331
+"main model, 2 bit",permutation_budget.py,468,128 permutations,16677,0.8849,0.644,0.8812,0.8886,0.8207,0.8272,0.8221,0.8323,0.564
+"main model, 2 bit",permutation_budget.py,468,512 permutations,66708,0.9482,0.759,0.9464,0.9501,0.9139,0.9477,0.9459,0.9494,0.754
+"main model, 2 bit",permutation_budget.py,1872,2 permutations,261,0.2657,0.175,0.2604,0.2709,0.1103,0.0791,0.0748,0.0834,0.101
+"main model, 2 bit",permutation_budget.py,1872,8 permutations,1043,0.4766,0.274,0.4704,0.4829,0.3368,0.2466,0.2403,0.2533,0.158
+"main model, 2 bit",permutation_budget.py,1872,32 permutations,4171,0.7228,0.46,0.7171,0.7284,0.6019,0.5573,0.5495,0.5646,0.325
+"main model, 2 bit",permutation_budget.py,1872,128 permutations,16684,0.885,0.64,0.882,0.8878,0.8205,0.8274,0.8231,0.8315,0.57
+"main model, 2 bit",permutation_budget.py,1872,512 permutations,66734,0.9482,0.757,0.9468,0.9497,0.9171,0.9478,0.9463,0.9492,0.754
+"main model, 1 bit",cheap_explain.py,468,gradient x input,3,0.4349,0.278,,,,,,,
+"main model, 1 bit",cheap_explain.py,468,leave-one-out,131,0.1894,0.145,,,,,,,
+"main model, 1 bit",cheap_explain.py,468,2 permutations,261,0.1943,0.135,,,,,,,
+"main model, 1 bit",cheap_explain.py,468,8 permutations,1042,0.3707,0.221,,,,,,,
+"main model, 1 bit",cheap_explain.py,468,32 permutations,4169,0.6106,0.369,,,,,,,
+"wide tree, 32 bit",cheap_explain.py,468,gradient x input,3,0.263,0.196,,,,,,,
+"wide tree, 32 bit",cheap_explain.py,468,leave-one-out,131,0.2721,0.211,,,,,,,
+"wide tree, 32 bit",cheap_explain.py,468,2 permutations,261,0.6563,0.412,,,,,,,
+"wide tree, 32 bit",cheap_explain.py,468,8 permutations,1042,0.8627,0.608,,,,,,,
+"wide tree, 32 bit",cheap_explain.py,468,32 permutations,4169,0.9558,0.771,,,,,,,
+"wide tree, 8 bit",cheap_explain.py,468,gradient x input,3,0.2455,0.189,,,,,,,
+"wide tree, 8 bit",cheap_explain.py,468,leave-one-out,131,0.2548,0.2,,,,,,,
+"wide tree, 8 bit",cheap_explain.py,468,2 permutations,261,0.6543,0.394,,,,,,,
+"wide tree, 8 bit",cheap_explain.py,468,8 permutations,1042,0.8598,0.603,,,,,,,
+"wide tree, 8 bit",cheap_explain.py,468,32 permutations,4169,0.9547,0.765,,,,,,,
+"wide tree, 4 bit",cheap_explain.py,468,gradient x input,3,0.2582,0.202,,,,,,,
+"wide tree, 4 bit",cheap_explain.py,468,leave-one-out,131,0.2392,0.194,,,,,,,
+"wide tree, 4 bit",cheap_explain.py,468,2 permutations,261,0.5493,0.317,,,,,,,
+"wide tree, 4 bit",cheap_explain.py,468,8 permutations,1042,0.7905,0.52,,,,,,,
+"wide tree, 4 bit",cheap_explain.py,468,32 permutations,4169,0.9269,0.699,,,,,,,
+"wide tree, 4 bit",permutation_budget.py,468,2 permutations,261,0.5467,0.31,0.5385,0.5549,0.4024,0.3191,0.3089,0.3287,0.191
+"wide tree, 4 bit",permutation_budget.py,468,8 permutations,1042,0.7875,0.505,0.7809,0.7937,0.6779,0.6315,0.6224,0.6404,0.368
+"wide tree, 4 bit",permutation_budget.py,468,32 permutations,4169,0.927,0.708,0.9246,0.9294,0.8816,0.8692,0.8646,0.8734,0.609
+"wide tree, 4 bit",permutation_budget.py,468,128 permutations,16677,0.9752,0.825,0.9742,0.9761,0.9597,0.9616,0.96,0.963,0.785
+"wide tree, 4 bit",permutation_budget.py,468,512 permutations,66708,0.9892,0.882,0.9888,0.9896,0.9824,0.9892,0.9888,0.9897,0.882
+"wide tree, 4 bit",permutation_budget.py,1872,2 permutations,261,0.5469,0.309,0.5408,0.5533,0.3865,0.3158,0.3085,0.323,0.189
+"wide tree, 4 bit",permutation_budget.py,1872,8 permutations,1043,0.788,0.507,0.7832,0.7926,0.6784,0.6333,0.6263,0.6404,0.373
+"wide tree, 4 bit",permutation_budget.py,1872,32 permutations,4171,0.9264,0.701,0.9245,0.9283,0.8834,0.8687,0.8654,0.872,0.607
+"wide tree, 4 bit",permutation_budget.py,1872,128 permutations,16684,0.975,0.822,0.9743,0.9757,0.9593,0.9616,0.9605,0.9626,0.783
+"wide tree, 4 bit",permutation_budget.py,1872,512 permutations,66734,0.9892,0.883,0.9889,0.9895,0.9825,0.9892,0.9889,0.9895,0.882
+"wide tree, 2 bit",cheap_explain.py,468,gradient x input,3,0.3219,0.208,,,,,,,
+"wide tree, 2 bit",cheap_explain.py,468,leave-one-out,131,0.1892,0.153,,,,,,,
+"wide tree, 2 bit",cheap_explain.py,468,2 permutations,261,0.2733,0.174,,,,,,,
+"wide tree, 2 bit",cheap_explain.py,468,8 permutations,1042,0.491,0.287,,,,,,,
+"wide tree, 2 bit",cheap_explain.py,468,32 permutations,4169,0.7302,0.467,,,,,,,
+"wide tree, 1 bit",cheap_explain.py,468,gradient x input,3,0.2927,0.195,,,,,,,
+"wide tree, 1 bit",cheap_explain.py,468,leave-one-out,131,0.1352,0.123,,,,,,,
+"wide tree, 1 bit",cheap_explain.py,468,2 permutations,261,0.2245,0.157,,,,,,,
+"wide tree, 1 bit",cheap_explain.py,468,8 permutations,1042,0.4056,0.238,,,,,,,
+"wide tree, 1 bit",cheap_explain.py,468,32 permutations,4169,0.6557,0.402,,,,,,,
+"179 kB tree, 4/2/4 bit",cheap_explain.py,468,gradient x input,3,0.562,0.361,,,,,,,
+"179 kB tree, 4/2/4 bit",cheap_explain.py,468,leave-one-out,131,0.4297,0.268,,,,,,,
+"179 kB tree, 4/2/4 bit",cheap_explain.py,468,2 permutations,261,0.5386,0.298,,,,,,,
+"179 kB tree, 4/2/4 bit",cheap_explain.py,468,8 permutations,1042,0.7553,0.478,,,,,,,
+"179 kB tree, 4/2/4 bit",cheap_explain.py,468,32 permutations,4169,0.9035,0.673,,,,,,,
+"179 kB tree, 4/2/4 bit",permutation_budget.py,468,2 permutations,261,0.5356,0.3,0.5189,0.5522,0.2955,0.3132,0.2946,0.3337,0.175
+"179 kB tree, 4/2/4 bit",permutation_budget.py,468,8 permutations,1042,0.7525,0.477,0.7377,0.7665,0.5278,0.5955,0.5753,0.6147,0.334
+"179 kB tree, 4/2/4 bit",permutation_budget.py,468,32 permutations,4169,0.9051,0.668,0.8981,0.9119,0.7937,0.8362,0.8249,0.8473,0.575
+"179 kB tree, 4/2/4 bit",permutation_budget.py,468,128 permutations,16677,0.9665,0.807,0.9638,0.9691,0.9223,0.9487,0.9448,0.9527,0.755
+"179 kB tree, 4/2/4 bit",permutation_budget.py,468,512 permutations,66708,0.9854,0.874,0.9842,0.9865,0.9663,0.9854,0.9842,0.9865,0.867
+"179 kB tree, 4/2/4 bit",permutation_budget.py,1872,2 permutations,261,0.5386,0.298,0.5236,0.5531,0.2985,0.3159,0.2996,0.3327,0.173
+"179 kB tree, 4/2/4 bit",permutation_budget.py,1872,8 permutations,1043,0.753,0.48,0.7402,0.7657,0.5411,0.5919,0.5731,0.6103,0.34
+"179 kB tree, 4/2/4 bit",permutation_budget.py,1872,32 permutations,4171,0.9037,0.67,0.8973,0.9101,0.793,0.8339,0.8242,0.8438,0.572
+"179 kB tree, 4/2/4 bit",permutation_budget.py,1872,128 permutations,16684,0.9663,0.807,0.9639,0.9686,0.9237,0.9482,0.9447,0.9518,0.759
+"179 kB tree, 4/2/4 bit",permutation_budget.py,1872,512 permutations,66734,0.9853,0.872,0.9843,0.9864,0.9674,0.9853,0.9842,0.9862,0.868
+"32-bit counterpart of the 96 kB tree, fold 0, seed 0",permutation_budget.py,468,2 permutations,261,0.8741,0.616,0.8659,0.8818,0.7343,0.774,0.7607,0.7878,0.494
+"32-bit counterpart of the 96 kB tree, fold 0, seed 0",permutation_budget.py,468,8 permutations,1042,0.958,0.768,0.9551,0.9608,0.9067,0.9235,0.9188,0.9284,0.697
+"32-bit counterpart of the 96 kB tree, fold 0, seed 0",permutation_budget.py,468,32 permutations,4169,0.9871,0.879,0.9862,0.988,0.972,0.9769,0.9753,0.9784,0.831
+"32-bit counterpart of the 96 kB tree, fold 0, seed 0",permutation_budget.py,468,128 permutations,16677,0.9957,0.929,0.9954,0.996,0.9903,0.9935,0.9931,0.9939,0.911
+"32-bit counterpart of the 96 kB tree, fold 0, seed 0",permutation_budget.py,468,512 permutations,66708,0.998,0.954,0.9979,0.9981,0.9959,0.998,0.9979,0.9981,0.955
+"32-bit counterpart of the 96 kB tree, fold 0, seed 0",permutation_budget.py,1872,2 permutations,261,0.8731,0.614,0.866,0.8799,0.735,0.7725,0.7606,0.7836,0.496
+"32-bit counterpart of the 96 kB tree, fold 0, seed 0",permutation_budget.py,1872,8 permutations,1043,0.9563,0.774,0.9539,0.9587,0.902,0.9194,0.915,0.9237,0.694
+"32-bit counterpart of the 96 kB tree, fold 0, seed 0",permutation_budget.py,1872,32 permutations,4171,0.9869,0.877,0.9862,0.9876,0.9709,0.9766,0.9752,0.9779,0.834
+"32-bit counterpart of the 96 kB tree, fold 0, seed 0",permutation_budget.py,1872,128 permutations,16684,0.9955,0.928,0.9953,0.9958,0.9902,0.9932,0.9929,0.9936,0.911
+"32-bit counterpart of the 96 kB tree, fold 0, seed 0",permutation_budget.py,1872,512 permutations,66734,0.998,0.951,0.9979,0.9981,0.9957,0.998,0.9979,0.9981,0.953
+"96 kB tree, fold 0, seed 0",cheap_explain.py,468,gradient x input,3,0.6658,0.427,,,,,,,
+"96 kB tree, fold 0, seed 0",cheap_explain.py,468,leave-one-out,131,0.5199,0.298,,,,,,,
+"96 kB tree, fold 0, seed 0",cheap_explain.py,468,2 permutations,261,0.6131,0.333,,,,,,,
+"96 kB tree, fold 0, seed 0",cheap_explain.py,468,8 permutations,1042,0.8003,0.497,,,,,,,
+"96 kB tree, fold 0, seed 0",cheap_explain.py,468,32 permutations,4169,0.9247,0.681,,,,,,,
+"96 kB tree, fold 0, seed 0",permutation_budget.py,468,2 permutations,261,0.608,0.322,0.5902,0.6264,0.3344,0.4079,0.3858,0.431,0.2
+"96 kB tree, fold 0, seed 0",permutation_budget.py,468,8 permutations,1042,0.8,0.503,0.7889,0.8106,0.6007,0.6614,0.6449,0.6777,0.369
+"96 kB tree, fold 0, seed 0",permutation_budget.py,468,32 permutations,4169,0.9247,0.687,0.9197,0.9296,0.8255,0.8689,0.8608,0.8773,0.585
+"96 kB tree, fold 0, seed 0",permutation_budget.py,468,128 permutations,16677,0.9741,0.815,0.9721,0.9759,0.9375,0.9604,0.9576,0.9632,0.766
+"96 kB tree, fold 0, seed 0",permutation_budget.py,468,512 permutations,66708,0.9885,0.879,0.9877,0.9893,0.972,0.9885,0.9877,0.9894,0.876
+"96 kB tree, fold 0, seed 0",permutation_budget.py,1872,2 permutations,261,0.6137,0.324,0.5975,0.6296,0.34,0.4128,0.3926,0.4328,0.203
+"96 kB tree, fold 0, seed 0",permutation_budget.py,1872,8 permutations,1043,0.798,0.507,0.7876,0.8081,0.5975,0.6598,0.6441,0.6757,0.372
+"96 kB tree, fold 0, seed 0",permutation_budget.py,1872,32 permutations,4171,0.9239,0.69,0.9192,0.9285,0.8253,0.867,0.8594,0.8747,0.589
+"96 kB tree, fold 0, seed 0",permutation_budget.py,1872,128 permutations,16684,0.9734,0.814,0.9716,0.9751,0.9323,0.959,0.9563,0.9618,0.768
+"96 kB tree, fold 0, seed 0",permutation_budget.py,1872,512 permutations,66734,0.9884,0.875,0.9877,0.9892,0.9718,0.9884,0.9876,0.9891,0.875
+"96 kB tree, fold 0, seed 1",cheap_explain.py,468,gradient x input,3,0.664,0.422,,,,,,,
+"96 kB tree, fold 0, seed 1",cheap_explain.py,468,leave-one-out,131,0.5164,0.305,,,,,,,
+"96 kB tree, fold 0, seed 1",cheap_explain.py,468,2 permutations,261,0.6166,0.329,,,,,,,
+"96 kB tree, fold 0, seed 1",cheap_explain.py,468,8 permutations,1042,0.8036,0.506,,,,,,,
+"96 kB tree, fold 0, seed 1",cheap_explain.py,468,32 permutations,4169,0.927,0.699,,,,,,,
+"96 kB tree, fold 0, seed 1",permutation_budget.py,468,2 permutations,261,0.615,0.341,0.5962,0.6346,0.3637,0.4138,0.3898,0.4386,0.222
+"96 kB tree, fold 0, seed 1",permutation_budget.py,468,8 permutations,1042,0.8041,0.508,0.7919,0.8161,0.6123,0.6705,0.6533,0.6881,0.378
+"96 kB tree, fold 0, seed 1",permutation_budget.py,468,32 permutations,4169,0.9263,0.687,0.9209,0.9314,0.8313,0.8713,0.8627,0.88,0.591
+"96 kB tree, fold 0, seed 1",permutation_budget.py,468,128 permutations,16677,0.9744,0.818,0.9723,0.9764,0.9369,0.9607,0.9577,0.9637,0.775
+"96 kB tree, fold 0, seed 1",permutation_budget.py,468,512 permutations,66708,0.9888,0.877,0.988,0.9897,0.9722,0.9889,0.9881,0.9898,0.879
+"96 kB tree, fold 0, seed 1",permutation_budget.py,1872,2 permutations,261,0.6167,0.336,0.5986,0.6354,0.3477,0.4155,0.3928,0.4385,0.22
+"96 kB tree, fold 0, seed 1",permutation_budget.py,1872,8 permutations,1043,0.8021,0.511,0.791,0.8131,0.5987,0.6673,0.6499,0.6852,0.379
+"96 kB tree, fold 0, seed 1",permutation_budget.py,1872,32 permutations,4171,0.9246,0.689,0.9195,0.9298,0.8224,0.8692,0.8607,0.8776,0.597
+"96 kB tree, fold 0, seed 1",permutation_budget.py,1872,128 permutations,16684,0.974,0.817,0.972,0.9758,0.9364,0.9598,0.9569,0.9627,0.771
+"96 kB tree, fold 0, seed 1",permutation_budget.py,1872,512 permutations,66734,0.9885,0.876,0.9877,0.9893,0.9715,0.9886,0.9878,0.9893,0.876
+"96 kB tree, fold 0, seed 2",cheap_explain.py,468,gradient x input,3,0.6863,0.425,,,,,,,
+"96 kB tree, fold 0, seed 2",cheap_explain.py,468,leave-one-out,131,0.5437,0.318,,,,,,,
+"96 kB tree, fold 0, seed 2",cheap_explain.py,468,2 permutations,261,0.6376,0.358,,,,,,,
+"96 kB tree, fold 0, seed 2",cheap_explain.py,468,8 permutations,1042,0.8123,0.522,,,,,,,
+"96 kB tree, fold 0, seed 2",cheap_explain.py,468,32 permutations,4169,0.9328,0.707,,,,,,,
+"96 kB tree, fold 0, seed 2",permutation_budget.py,468,2 permutations,261,0.6445,0.338,0.6262,0.6632,0.3692,0.4427,0.4187,0.4675,0.223
+"96 kB tree, fold 0, seed 2",permutation_budget.py,468,8 permutations,1042,0.8131,0.525,0.8012,0.825,0.6168,0.6833,0.6659,0.7014,0.393
+"96 kB tree, fold 0, seed 2",permutation_budget.py,468,32 permutations,4169,0.9318,0.708,0.9267,0.9369,0.8306,0.8807,0.8724,0.8892,0.618
+"96 kB tree, fold 0, seed 2",permutation_budget.py,468,128 permutations,16677,0.9765,0.822,0.9745,0.9783,0.9426,0.964,0.9612,0.9668,0.78
+"96 kB tree, fold 0, seed 2",permutation_budget.py,468,512 permutations,66708,0.9897,0.883,0.9889,0.9905,0.9754,0.9895,0.9886,0.9904,0.876
+"96 kB tree, fold 0, seed 2",permutation_budget.py,1872,2 permutations,261,0.6383,0.341,0.6212,0.6556,0.3661,0.4384,0.4161,0.4601,0.222
+"96 kB tree, fold 0, seed 2",permutation_budget.py,1872,8 permutations,1043,0.8126,0.523,0.802,0.8231,0.6053,0.6818,0.6648,0.699,0.396
+"96 kB tree, fold 0, seed 2",permutation_budget.py,1872,32 permutations,4171,0.9303,0.704,0.9258,0.9349,0.8306,0.8776,0.8698,0.8854,0.611
+"96 kB tree, fold 0, seed 2",permutation_budget.py,1872,128 permutations,16684,0.9758,0.823,0.974,0.9774,0.9387,0.963,0.9604,0.9656,0.781
+"96 kB tree, fold 0, seed 2",permutation_budget.py,1872,512 permutations,66734,0.9895,0.881,0.9887,0.9902,0.9741,0.9894,0.9887,0.9901,0.878
+"96 kB tree, fold 1, seed 0",cheap_explain.py,468,gradient x input,3,0.6815,0.435,,,,,,,
+"96 kB tree, fold 1, seed 0",cheap_explain.py,468,leave-one-out,131,0.5225,0.31,,,,,,,
+"96 kB tree, fold 1, seed 0",cheap_explain.py,468,2 permutations,260,0.5901,0.315,,,,,,,
+"96 kB tree, fold 1, seed 0",cheap_explain.py,468,8 permutations,1042,0.7804,0.494,,,,,,,
+"96 kB tree, fold 1, seed 0",cheap_explain.py,468,32 permutations,4167,0.9136,0.679,,,,,,,
+"96 kB tree, fold 1, seed 0",permutation_budget.py,468,2 permutations,260,0.5903,0.316,0.5708,0.6101,0.3257,0.3824,0.3573,0.408,0.201
+"96 kB tree, fold 1, seed 0",permutation_budget.py,468,8 permutations,1042,0.7801,0.498,0.766,0.7945,0.5571,0.6341,0.6142,0.655,0.357
+"96 kB tree, fold 1, seed 0",permutation_budget.py,468,32 permutations,4167,0.9143,0.675,0.9078,0.9207,0.8089,0.8527,0.8422,0.8626,0.571
+"96 kB tree, fold 1, seed 0",permutation_budget.py,468,128 permutations,16670,0.9692,0.808,0.9667,0.9716,0.923,0.9531,0.9492,0.9568,0.764
+"96 kB tree, fold 1, seed 0",permutation_budget.py,468,512 permutations,66678,0.9866,0.872,0.9855,0.9877,0.9656,0.9867,0.9855,0.9877,0.872
+"96 kB tree, fold 1, seed 0",permutation_budget.py,1871,2 permutations,260,0.5981,0.318,0.581,0.6152,0.3292,0.3922,0.3708,0.414,0.2
+"96 kB tree, fold 1, seed 0",permutation_budget.py,1871,8 permutations,1040,0.7842,0.501,0.773,0.7956,0.5751,0.6391,0.6218,0.6569,0.36
+"96 kB tree, fold 1, seed 0",permutation_budget.py,1871,32 permutations,4161,0.916,0.676,0.9104,0.9216,0.81,0.8549,0.8456,0.8639,0.578
+"96 kB tree, fold 1, seed 0",permutation_budget.py,1871,128 permutations,16644,0.9705,0.805,0.9684,0.9725,0.9301,0.9548,0.9515,0.9578,0.761
+"96 kB tree, fold 1, seed 0",permutation_budget.py,1871,512 permutations,66577,0.9871,0.874,0.9862,0.988,0.9688,0.9871,0.9862,0.988,0.874
+"96 kB tree, fold 2, seed 0",cheap_explain.py,468,gradient x input,3,0.6997,0.451,,,,,,,
+"96 kB tree, fold 2, seed 0",cheap_explain.py,468,leave-one-out,131,0.5127,0.321,,,,,,,
+"96 kB tree, fold 2, seed 0",cheap_explain.py,468,2 permutations,261,0.5705,0.27,,,,,,,
+"96 kB tree, fold 2, seed 0",cheap_explain.py,468,8 permutations,1042,0.7631,0.454,,,,,,,
+"96 kB tree, fold 2, seed 0",cheap_explain.py,468,32 permutations,4170,0.9071,0.642,,,,,,,
+"96 kB tree, fold 2, seed 0",permutation_budget.py,468,2 permutations,261,0.5668,0.276,0.5495,0.5849,0.3061,0.3462,0.3258,0.3676,0.158
+"96 kB tree, fold 2, seed 0",permutation_budget.py,468,8 permutations,1042,0.7633,0.456,0.7496,0.7771,0.5448,0.6084,0.5889,0.6277,0.31
+"96 kB tree, fold 2, seed 0",permutation_budget.py,468,32 permutations,4170,0.9066,0.643,0.8996,0.9132,0.7868,0.8376,0.8267,0.8487,0.532
+"96 kB tree, fold 2, seed 0",permutation_budget.py,468,128 permutations,16679,0.9666,0.784,0.9638,0.9691,0.9192,0.9489,0.9449,0.9526,0.732
+"96 kB tree, fold 2, seed 0",permutation_budget.py,468,512 permutations,66718,0.9855,0.844,0.9843,0.9866,0.9618,0.9855,0.9844,0.9866,0.846
+"96 kB tree, fold 2, seed 0",permutation_budget.py,1872,2 permutations,260,0.5683,0.271,0.554,0.5833,0.3172,0.3487,0.3312,0.3667,0.162
+"96 kB tree, fold 2, seed 0",permutation_budget.py,1872,8 permutations,1042,0.7671,0.454,0.7555,0.7781,0.5541,0.6129,0.5961,0.6301,0.317
+"96 kB tree, fold 2, seed 0",permutation_budget.py,1872,32 permutations,4166,0.9098,0.641,0.9043,0.9152,0.8025,0.8431,0.834,0.8524,0.535
+"96 kB tree, fold 2, seed 0",permutation_budget.py,1872,128 permutations,16665,0.9684,0.787,0.9661,0.9705,0.925,0.951,0.9476,0.9543,0.733
+"96 kB tree, fold 2, seed 0",permutation_budget.py,1872,512 permutations,66659,0.986,0.851,0.985,0.9869,0.9657,0.986,0.985,0.9869,0.852
+"96 kB tree, fold 3, seed 0",cheap_explain.py,468,gradient x input,3,0.6716,0.43,,,,,,,
+"96 kB tree, fold 3, seed 0",cheap_explain.py,468,leave-one-out,131,0.5241,0.314,,,,,,,
+"96 kB tree, fold 3, seed 0",cheap_explain.py,468,2 permutations,260,0.5815,0.309,,,,,,,
+"96 kB tree, fold 3, seed 0",cheap_explain.py,468,8 permutations,1041,0.7673,0.486,,,,,,,
+"96 kB tree, fold 3, seed 0",cheap_explain.py,468,32 permutations,4164,0.9102,0.675,,,,,,,
+"96 kB tree, fold 3, seed 0",permutation_budget.py,468,2 permutations,260,0.5784,0.312,0.558,0.6001,0.297,0.3722,0.3457,0.3995,0.2
+"96 kB tree, fold 3, seed 0",permutation_budget.py,468,8 permutations,1041,0.7722,0.484,0.7579,0.7868,0.5482,0.6178,0.5961,0.64,0.349
+"96 kB tree, fold 3, seed 0",permutation_budget.py,468,32 permutations,4164,0.9091,0.669,0.9024,0.916,0.7864,0.8451,0.8341,0.8559,0.563
+"96 kB tree, fold 3, seed 0",permutation_budget.py,468,128 permutations,16657,0.968,0.805,0.9653,0.9706,0.9219,0.9511,0.9473,0.9549,0.754
+"96 kB tree, fold 3, seed 0",permutation_budget.py,468,512 permutations,66629,0.986,0.867,0.9848,0.9871,0.9656,0.9858,0.9846,0.9869,0.864
+"96 kB tree, fold 3, seed 0",permutation_budget.py,1872,2 permutations,260,0.5729,0.312,0.5545,0.5912,0.3042,0.3651,0.3423,0.3879,0.193
+"96 kB tree, fold 3, seed 0",permutation_budget.py,1872,8 permutations,1041,0.7673,0.477,0.755,0.7799,0.547,0.6145,0.5957,0.634,0.343
+"96 kB tree, fold 3, seed 0",permutation_budget.py,1872,32 permutations,4165,0.9077,0.665,0.9018,0.9137,0.7911,0.8403,0.8305,0.8504,0.557
+"96 kB tree, fold 3, seed 0",permutation_budget.py,1872,128 permutations,16658,0.9674,0.794,0.9651,0.9696,0.9218,0.95,0.9465,0.9534,0.743
+"96 kB tree, fold 3, seed 0",permutation_budget.py,1872,512 permutations,66632,0.9858,0.864,0.9848,0.9867,0.9656,0.9857,0.9847,0.9867,0.863
+"96 kB tree, fold 4, seed 0",cheap_explain.py,468,gradient x input,3,0.6567,0.409,,,,,,,
+"96 kB tree, fold 4, seed 0",cheap_explain.py,468,leave-one-out,131,0.606,0.368,,,,,,,
+"96 kB tree, fold 4, seed 0",cheap_explain.py,468,2 permutations,261,0.7459,0.462,,,,,,,
+"96 kB tree, fold 4, seed 0",cheap_explain.py,468,8 permutations,1043,0.9001,0.643,,,,,,,
+"96 kB tree, fold 4, seed 0",cheap_explain.py,468,32 permutations,4170,0.9677,0.79,,,,,,,
+"96 kB tree, fold 4, seed 0",permutation_budget.py,468,2 permutations,261,0.751,0.454,0.7383,0.7643,0.5536,0.5841,0.5654,0.6037,0.32
+"96 kB tree, fold 4, seed 0",permutation_budget.py,468,8 permutations,1043,0.8986,0.635,0.8928,0.9045,0.7982,0.8179,0.8081,0.828,0.52
+"96 kB tree, fold 4, seed 0",permutation_budget.py,468,32 permutations,4170,0.9671,0.792,0.965,0.969,0.9298,0.9417,0.9381,0.9452,0.724
+"96 kB tree, fold 4, seed 0",permutation_budget.py,468,128 permutations,16681,0.9892,0.881,0.9886,0.9899,0.9778,0.9834,0.9824,0.9844,0.852
+"96 kB tree, fold 4, seed 0",permutation_budget.py,468,512 permutations,66725,0.9953,0.919,0.995,0.9955,0.9903,0.9953,0.995,0.9956,0.918
+"96 kB tree, fold 4, seed 0",permutation_budget.py,1872,2 permutations,260,0.7519,0.455,0.7404,0.7633,0.5519,0.5867,0.5688,0.6045,0.324
+"96 kB tree, fold 4, seed 0",permutation_budget.py,1872,8 permutations,1042,0.8991,0.642,0.894,0.9044,0.7963,0.8181,0.8092,0.8274,0.528
+"96 kB tree, fold 4, seed 0",permutation_budget.py,1872,32 permutations,4168,0.9676,0.791,0.9659,0.9694,0.9317,0.9423,0.9392,0.9455,0.728
+"96 kB tree, fold 4, seed 0",permutation_budget.py,1872,128 permutations,16671,0.9893,0.882,0.9887,0.9899,0.978,0.9835,0.9826,0.9844,0.851
+"96 kB tree, fold 4, seed 0",permutation_budget.py,1872,512 permutations,66685,0.9953,0.919,0.995,0.9955,0.9903,0.9952,0.995,0.9955,0.919
+"96 kB tree, mean of 5 folds, seed 0",cheap_explain.py,468.0,gradient x input,3.0,0.6751,0.4304,,,,,,,
+"96 kB tree, mean of 5 folds, seed 0",cheap_explain.py,468.0,leave-one-out,131.0,0.537,0.3222,,,,,,,
+"96 kB tree, mean of 5 folds, seed 0",cheap_explain.py,468.0,2 permutations,260.6,0.6202,0.3378,,,,,,,
+"96 kB tree, mean of 5 folds, seed 0",cheap_explain.py,468.0,8 permutations,1042.0,0.8022,0.5148,,,,,,,
+"96 kB tree, mean of 5 folds, seed 0",cheap_explain.py,468.0,32 permutations,4168.0,0.9247,0.6934,,,,,,,
+"96 kB tree, mean of 5 folds, seed 0",permutation_budget.py,468.0,2 permutations,260.6,0.6189,0.336,0.6014,0.6372,0.3634,0.4186,0.396,0.442,0.2158
+"96 kB tree, mean of 5 folds, seed 0",permutation_budget.py,468.0,8 permutations,1042.0,0.8028,0.5152,0.791,0.8147,0.6098,0.6679,0.6504,0.6857,0.381
+"96 kB tree, mean of 5 folds, seed 0",permutation_budget.py,468.0,32 permutations,4168.0,0.9244,0.6932,0.9189,0.9297,0.8275,0.8692,0.8604,0.8779,0.595
+"96 kB tree, mean of 5 folds, seed 0",permutation_budget.py,468.0,128 permutations,16672.8,0.9734,0.8186,0.9713,0.9754,0.9359,0.9594,0.9563,0.9624,0.7736
+"96 kB tree, mean of 5 folds, seed 0",permutation_budget.py,468.0,512 permutations,66691.6,0.9884,0.8762,0.9875,0.9892,0.9711,0.9884,0.9874,0.9892,0.8752
+"96 kB tree, mean of 5 folds, seed 0",permutation_budget.py,1871.8,2 permutations,260.2,0.621,0.336,0.6055,0.6365,0.3685,0.4211,0.4011,0.4412,0.2164
+"96 kB tree, mean of 5 folds, seed 0",permutation_budget.py,1871.8,8 permutations,1041.6,0.8031,0.5162,0.793,0.8132,0.614,0.6689,0.6534,0.6848,0.384
+"96 kB tree, mean of 5 folds, seed 0",permutation_budget.py,1871.8,32 permutations,4166.2,0.925,0.6926,0.9203,0.9297,0.8321,0.8695,0.8617,0.8774,0.5974
+"96 kB tree, mean of 5 folds, seed 0",permutation_budget.py,1871.8,128 permutations,16664.4,0.9738,0.8164,0.972,0.9755,0.9374,0.9597,0.9569,0.9623,0.7712
+"96 kB tree, mean of 5 folds, seed 0",permutation_budget.py,1871.8,512 permutations,66657.4,0.9885,0.8766,0.9877,0.9893,0.9724,0.9885,0.9877,0.9892,0.8766

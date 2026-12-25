@@ -1,0 +1,37 @@
+design,classes_counted,classes_root,classes_family,classes_species,classes_per_evaluation,cycles_per_class,cycles_per_read,cycles_per_evaluation_table2,added_cycles_per_evaluation,cycles_per_evaluation,increase_percent,millijoule_explanation_128,classifications_per_explanation_128
+"main model, 4 bit",explained reads,5,5.739,10.778,21.517,0.0,29234.4,6030.8,0.0,6030.8,0.0,4.8608,3441.0
+"main model, 4 bit",explained reads,5,5.739,10.778,21.517,5.0,29234.4,6030.8,107.6,6138.4,1.78,4.9475,3502.4
+"main model, 4 bit",explained reads,5,5.739,10.778,21.517,10.0,29234.4,6030.8,215.2,6246.0,3.57,5.0342,3563.8
+"main model, 4 bit",explained reads,5,5.739,10.778,21.517,20.0,29234.4,6030.8,430.3,6461.1,7.14,5.2077,3686.6
+"main model, 4 bit",energy model,5,5.6,10.6,21.2,0.0,29234.4,6030.8,0.0,6030.8,0.0,4.8608,3441.0
+"main model, 4 bit",energy model,5,5.6,10.6,21.2,5.0,29234.4,6030.8,106.0,6136.8,1.76,4.9462,3501.5
+"main model, 4 bit",energy model,5,5.6,10.6,21.2,10.0,29234.4,6030.8,212.0,6242.8,3.52,5.0317,3562.0
+"main model, 4 bit",energy model,5,5.6,10.6,21.2,20.0,29234.4,6030.8,424.0,6454.8,7.03,5.2025,3682.9
+"main model, 4 bit",largest path,5,9,12,26,0.0,29234.4,6030.8,0.0,6030.8,0.0,4.8608,3441.0
+"main model, 4 bit",largest path,5,9,12,26,5.0,29234.4,6030.8,130.0,6160.8,2.16,4.9656,3515.2
+"main model, 4 bit",largest path,5,9,12,26,10.0,29234.4,6030.8,260.0,6290.8,4.31,5.0704,3589.4
+"main model, 4 bit",largest path,5,9,12,26,20.0,29234.4,6030.8,520.0,6550.8,8.62,5.2799,3737.7
+"on-chip tree, mean of 5 folds",explained reads,5,5.739,10.778,21.517,0.0,9750.5,1428.1,0.0,1428.1,0.0,1.1511,2443.2
+"on-chip tree, mean of 5 folds",explained reads,5,5.739,10.778,21.517,5.0,9750.5,1428.1,107.6,1535.7,7.53,1.2378,2627.2
+"on-chip tree, mean of 5 folds",explained reads,5,5.739,10.778,21.517,10.0,9750.5,1428.1,215.2,1643.3,15.07,1.3245,2811.3
+"on-chip tree, mean of 5 folds",explained reads,5,5.739,10.778,21.517,20.0,9750.5,1428.1,430.3,1858.5,30.13,1.4979,3179.4
+"on-chip tree, mean of 5 folds",energy model,5,5.6,10.6,21.2,0.0,9750.5,1428.1,0.0,1428.1,0.0,1.1511,2443.2
+"on-chip tree, mean of 5 folds",energy model,5,5.6,10.6,21.2,5.0,9750.5,1428.1,106.0,1534.1,7.42,1.2365,2624.5
+"on-chip tree, mean of 5 folds",energy model,5,5.6,10.6,21.2,10.0,9750.5,1428.1,212.0,1640.1,14.84,1.322,2805.8
+"on-chip tree, mean of 5 folds",energy model,5,5.6,10.6,21.2,20.0,9750.5,1428.1,424.0,1852.1,29.69,1.4928,3168.5
+"on-chip tree, mean of 5 folds",largest path,5,9,12,26,0.0,9750.5,1428.1,0.0,1428.1,0.0,1.1511,2443.2
+"on-chip tree, mean of 5 folds",largest path,5,9,12,26,5.0,9750.5,1428.1,130.0,1558.1,9.1,1.2559,2665.6
+"on-chip tree, mean of 5 folds",largest path,5,9,12,26,10.0,9750.5,1428.1,260.0,1688.1,18.21,1.3606,2888.0
+"on-chip tree, mean of 5 folds",largest path,5,9,12,26,20.0,9750.5,1428.1,520.0,1948.1,36.41,1.5702,3332.8
+"on-chip tree, composition of fold 0 (64x32@2 / linear@4 / linear@2)",explained reads,5,5.739,10.778,21.517,0.0,11100.4,1871.5,0.0,1871.5,0.0,1.5084,2812.3
+"on-chip tree, composition of fold 0 (64x32@2 / linear@4 / linear@2)",explained reads,5,5.739,10.778,21.517,5.0,11100.4,1871.5,107.6,1979.1,5.75,1.5952,2974.0
+"on-chip tree, composition of fold 0 (64x32@2 / linear@4 / linear@2)",explained reads,5,5.739,10.778,21.517,10.0,11100.4,1871.5,215.2,2086.7,11.5,1.6819,3135.6
+"on-chip tree, composition of fold 0 (64x32@2 / linear@4 / linear@2)",explained reads,5,5.739,10.778,21.517,20.0,11100.4,1871.5,430.3,2301.9,22.99,1.8553,3459.0
+"on-chip tree, composition of fold 0 (64x32@2 / linear@4 / linear@2)",energy model,5,5.6,10.6,21.2,0.0,11100.4,1871.5,0.0,1871.5,0.0,1.5084,2812.3
+"on-chip tree, composition of fold 0 (64x32@2 / linear@4 / linear@2)",energy model,5,5.6,10.6,21.2,5.0,11100.4,1871.5,106.0,1977.5,5.66,1.5939,2971.6
+"on-chip tree, composition of fold 0 (64x32@2 / linear@4 / linear@2)",energy model,5,5.6,10.6,21.2,10.0,11100.4,1871.5,212.0,2083.5,11.33,1.6793,3130.9
+"on-chip tree, composition of fold 0 (64x32@2 / linear@4 / linear@2)",energy model,5,5.6,10.6,21.2,20.0,11100.4,1871.5,424.0,2295.5,22.66,1.8502,3449.4
+"on-chip tree, composition of fold 0 (64x32@2 / linear@4 / linear@2)",largest path,5,9,12,26,0.0,11100.4,1871.5,0.0,1871.5,0.0,1.5084,2812.3
+"on-chip tree, composition of fold 0 (64x32@2 / linear@4 / linear@2)",largest path,5,9,12,26,5.0,11100.4,1871.5,130.0,2001.5,6.95,1.6132,3007.6
+"on-chip tree, composition of fold 0 (64x32@2 / linear@4 / linear@2)",largest path,5,9,12,26,10.0,11100.4,1871.5,260.0,2131.5,13.89,1.718,3203.0
+"on-chip tree, composition of fold 0 (64x32@2 / linear@4 / linear@2)",largest path,5,9,12,26,20.0,11100.4,1871.5,520.0,2391.5,27.78,1.9276,3593.7

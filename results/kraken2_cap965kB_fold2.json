@@ -1,0 +1,26 @@
+{
+ "fold": 2,
+ "max_db_kb": 965,
+ "reads": 5360436,
+ "specimens": 1341,
+ "database_megabytes": 0.999759,
+ "training_genomes": 1799,
+ "build_seconds": 8.756439208984375,
+ "classify_seconds": 3.430027723312378,
+ "unclassified": 0.6917306726542394,
+ "per_read": {
+  "species_strict": 0.2969750968018273,
+  "species_lenient": 0.9987402159701466,
+  "assigned_at_species": 0.2973496931965982,
+  "family_strict": 0.30656013801862386,
+  "family_lenient": 1.0
+ },
+ "per_specimen": {
+  "species_lenient": 0.9507829977628636,
+  "species_strict": 0.03206562266964952,
+  "family_lenient": 0.9537658463832961,
+  "family_strict": 0.03206562266964952
+ },
+ "reads_per_second": 1562796.6979880345,
+ "threads": 32
+}

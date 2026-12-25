@@ -1,0 +1,67 @@
+model,bits,family,stratum,genomes,share_of_stratum,specimens,reads_correct,specimens_correct,specimens_wrong,mean_genome_length
+eval_h64x32,4,Poxviridae,below 0.5,3,0.0052,9,0.5571,1.0,0,220846
+eval_h64x32,4,Poxviridae,0.5 to below 0.99,47,0.0329,141,0.4719,0.7518,35,189608
+eval_h64x32,4,Poxviridae,0.99 and above,62,0.2616,186,0.4704,0.9355,12,189287
+eval_h64x32,4,Adenoviridae,below 0.5,3,0.0052,9,0.1675,0.6667,3,40349
+eval_h64x32,4,Adenoviridae,0.5 to below 0.99,75,0.0524,225,0.5616,1.0,0,38052
+eval_h64x32,4,Adenoviridae,0.99 and above,42,0.1772,126,0.5657,1.0,0,38838
+eval_h64x32,4,Filoviridae,below 0.5,1,0.0017,3,0.6037,1.0,0,19113
+eval_h64x32,4,Filoviridae,0.5 to below 0.99,32,0.0224,96,0.7838,1.0,0,18954
+eval_h64x32,4,Filoviridae,0.99 and above,26,0.1097,78,0.83,1.0,0,18870
+eval_h64x32,4,Orthoherpesviridae,0.5 to below 0.99,84,0.0587,252,0.5189,1.0,0,161703
+eval_h64x32,4,Orthoherpesviridae,0.99 and above,25,0.1055,75,0.5436,1.0,0,151269
+eval_h64x32,4,Polyomaviridae,below 0.5,2,0.0035,6,0.7571,1.0,0,5022
+eval_h64x32,4,Polyomaviridae,0.5 to below 0.99,100,0.0699,300,0.9274,1.0,0,5057
+eval_h64x32,4,Polyomaviridae,0.99 and above,14,0.0591,42,0.9414,1.0,0,5105
+eval_h64x32,4,Papillomaviridae,below 0.5,30,0.0518,90,0.1826,0.9,9,7731
+eval_h64x32,4,Papillomaviridae,0.5 to below 0.99,80,0.0559,240,0.799,1.0,0,7872
+eval_h64x32,4,Papillomaviridae,0.99 and above,10,0.0422,30,0.8873,1.0,0,7947
+eval_h64x32,4,Togaviridae,below 0.5,14,0.0242,42,0.3789,1.0,0,11594
+eval_h64x32,4,Togaviridae,0.5 to below 0.99,93,0.065,279,0.7362,1.0,0,11579
+eval_h64x32,4,Togaviridae,0.99 and above,9,0.038,27,0.7627,1.0,0,11636
+eval_h64x32,4,Arteriviridae,below 0.5,37,0.0639,111,0.3703,1.0,0,14587
+eval_h64x32,4,Arteriviridae,0.5 to below 0.99,20,0.014,60,0.6385,1.0,0,14060
+eval_h64x32,4,Arteriviridae,0.99 and above,9,0.038,27,0.7673,1.0,0,15703
+eval_h64x32,4,Coronaviridae,below 0.5,33,0.057,99,0.3496,1.0,0,29096
+eval_h64x32,4,Coronaviridae,0.5 to below 0.99,80,0.0559,240,0.6026,1.0,0,28422
+eval_h64x32,4,Coronaviridae,0.99 and above,7,0.0295,21,0.5568,1.0,0,30314
+eval_h64x32,4,Retroviridae,below 0.5,39,0.0674,117,0.6162,1.0,0,9083
+eval_h64x32,4,Retroviridae,0.5 to below 0.99,73,0.051,219,0.9221,1.0,0,9102
+eval_h64x32,4,Retroviridae,0.99 and above,6,0.0253,18,0.9826,1.0,0,8964
+eval_h64x32,4,Parvoviridae,below 0.5,24,0.0415,72,0.6173,0.9861,1,4613
+eval_h64x32,4,Parvoviridae,0.5 to below 0.99,88,0.0615,264,0.9086,1.0,0,5037
+eval_h64x32,4,Parvoviridae,0.99 and above,5,0.0211,15,0.9726,1.0,0,4976
+eval_h64x32,4,Bornaviridae,below 0.5,4,0.0069,12,0.4203,0.75,3,8874
+eval_h64x32,4,Bornaviridae,0.5 to below 0.99,34,0.0238,102,0.823,1.0,0,8872
+eval_h64x32,4,Bornaviridae,0.99 and above,4,0.0169,12,0.8796,1.0,0,8845
+eval_h64x32,4,Paramyxoviridae,below 0.5,17,0.0294,51,0.4895,1.0,0,15998
+eval_h64x32,4,Paramyxoviridae,0.5 to below 0.99,99,0.0692,297,0.7973,1.0,0,16366
+eval_h64x32,4,Paramyxoviridae,0.99 and above,4,0.0169,12,0.8862,1.0,0,15880
+eval_h64x32,4,Hepadnaviridae,below 0.5,16,0.0276,48,0.5469,0.9167,4,3139
+eval_h64x32,4,Hepadnaviridae,0.5 to below 0.99,59,0.0413,177,0.9569,1.0,0,3206
+eval_h64x32,4,Hepadnaviridae,0.99 and above,3,0.0127,9,0.9933,1.0,0,3542
+eval_h64x32,4,Rhabdoviridae,below 0.5,26,0.0449,78,0.5328,0.9615,3,12146
+eval_h64x32,4,Rhabdoviridae,0.5 to below 0.99,87,0.0608,261,0.8438,1.0,0,11835
+eval_h64x32,4,Rhabdoviridae,0.99 and above,3,0.0127,9,0.8886,1.0,0,11119
+eval_h64x32,4,Flaviviridae,below 0.5,17,0.0294,51,0.4147,0.9412,3,10781
+eval_h64x32,4,Flaviviridae,0.5 to below 0.99,100,0.0699,300,0.7812,1.0,0,10767
+eval_h64x32,4,Flaviviridae,0.99 and above,2,0.0084,6,0.8156,1.0,0,10376
+eval_h64x32,4,Pneumoviridae,below 0.5,6,0.0104,18,0.475,1.0,0,14538
+eval_h64x32,4,Pneumoviridae,0.5 to below 0.99,37,0.0259,111,0.7286,1.0,0,14365
+eval_h64x32,4,Pneumoviridae,0.99 and above,2,0.0084,6,0.705,1.0,0,14257
+eval_h64x32,4,Caliciviridae,below 0.5,39,0.0674,117,0.2907,0.9744,3,7778
+eval_h64x32,4,Caliciviridae,0.5 to below 0.99,12,0.0084,36,0.6145,1.0,0,7463
+eval_h64x32,4,Caliciviridae,0.99 and above,2,0.0084,6,0.3107,0.8333,1,7662
+eval_h64x32,4,Astroviridae,below 0.5,48,0.0829,144,0.2798,0.8125,27,6634
+eval_h64x32,4,Astroviridae,0.5 to below 0.99,31,0.0217,93,0.6996,1.0,0,6677
+eval_h64x32,4,Astroviridae,0.99 and above,2,0.0084,6,0.4633,1.0,0,6454
+eval_h64x32,4,Circoviridae,below 0.5,24,0.0415,72,0.6867,1.0,0,1989
+eval_h64x32,4,Circoviridae,0.5 to below 0.99,96,0.0671,288,0.933,1.0,0,1921
+eval_h64x32,4,Hepeviridae,below 0.5,42,0.0725,126,0.3258,0.8968,13,6942
+eval_h64x32,4,Hepeviridae,0.5 to below 0.99,4,0.0028,12,0.6529,1.0,0,7269
+eval_h64x32,4,Matonaviridae,below 0.5,13,0.0225,39,0.59,1.0,0,9686
+eval_h64x32,4,Matonaviridae,0.5 to below 0.99,7,0.0049,21,0.5627,1.0,0,9640
+eval_h64x32,4,Picornaviridae,below 0.5,88,0.152,264,0.2197,0.9545,12,7458
+eval_h64x32,4,Picornaviridae,0.5 to below 0.99,30,0.021,90,0.4816,1.0,0,7513
+eval_h64x32,4,Anelloviridae,below 0.5,53,0.0915,159,0.3611,0.9371,10,2515
+eval_h64x32,4,Anelloviridae,0.5 to below 0.99,62,0.0434,186,0.9294,1.0,0,2546

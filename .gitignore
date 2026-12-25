@@ -45,3 +45,4 @@ replication/
 paper/bio/
 # Zip of the manuscript for Overleaf (contains the authors' photographs)
 paper/*.zip
+/HAMSA-DI_*.pdf

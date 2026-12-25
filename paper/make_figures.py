@@ -38,6 +38,8 @@ COLOR = {32: "#0d366b", 8: "#1c5cab", 4: "#2a78d6", 2: "#5598e7", 1: "#86b6ef"}
 LS = {32: "-", 8: (0, (5, 1.6)), 4: (0, (3, 1.4)), 2: (0, (1.2, 1.2)), 1: "-"}     # line styles, so the precisions differ in grey too
 INK, INK2, MUTED, GRID, AXIS = "#0b0b0b", "#52514e", "#898781", "#e1e0d9", "#c3c2b7"
 SINGLE, DOUBLE = 3.45, 7.1               # column and page width of the journal, inches
+COLUMN, TEXT = 252 / 72.27, 522 / 72.27  # \columnwidth and \textwidth of the manuscript class (252 and 522 TeX points), inches
+SMALL = 7.2                              # smallest text of a figure drawn at its printed size; the journal asks for 7 pt
 
 plt.rcParams.update({
     "font.family": "STIXGeneral", "mathtext.fontset": "stix", "font.size": 8,
@@ -56,11 +58,14 @@ def rows(path):
         return list(csv.DictReader(handle))
 
 
-def save(fig, name):
+def save(fig, name, exact=False):
+    """exact: the page keeps the size of the figure, without the tight crop. A figure drawn at the width it is
+    included at then prints its text at the size it is set."""
     os.makedirs(OUT, exist_ok=True)
-    fig.savefig(os.path.join(OUT, name))
-    if os.environ.get("QX_PNG"):                        # a raster copy for a quick look
-        fig.savefig(os.path.join(os.environ["QX_PNG"], name.replace(".pdf", ".png")), dpi=140)
+    with plt.rc_context({"savefig.bbox": None} if exact else {}):
+        fig.savefig(os.path.join(OUT, name))
+        if os.environ.get("QX_PNG"):                    # a raster copy for a quick look
+            fig.savefig(os.path.join(os.environ["QX_PNG"], name.replace(".pdf", ".png")), dpi=140)
     plt.close(fig)
     print("wrote", os.path.join("paper", "figs", name))
 
@@ -121,10 +126,9 @@ def fig_agreement():
         same = short(r["run_a"])[1] == short(r["run_b"])[1]
         groups[(pair[1], same)].append((float(r["spearman_mean"]), float(r["top10_overlap_mean"])))
     floor = [v[0] for v in groups[(32, False)]]
-    fig = plt.figure(figsize=(SINGLE, 2.15))
-    grid = fig.add_gridspec(1, 1)
-
-    ax = fig.add_subplot(grid[0])
+    fig = plt.figure(figsize=(COLUMN, 1.86), layout="constrained")       # drawn at the width of a column
+    fig.get_layout_engine().set(w_pad=0.012, h_pad=0.012)
+    ax = fig.add_subplot()
     entries = []                                           # (label, value, overlap, colour, filled)
     noise = os.path.join(os.path.dirname(ATTR), "estimator_noise.json")
     if os.path.exists(noise):
@@ -148,21 +152,23 @@ def fig_agreement():
         y = n - 1 - i
         ax.plot([0, value], [y, y], color=GRID, lw=0.8, zorder=1)
         ax.plot(value, y, marker="o", ms=4.6, ls="none", mfc=color if filled else "white", mec=color, mew=1.1, zorder=3)
-        ax.text(value + (0.035 if value < 0.9 else -0.035), y, f"{value:.2f}", va="center",
-                ha="left" if value < 0.9 else "right", fontsize=7.0, color=INK,
+        before = value >= 0.9 or 0 < np.mean(floor) - 0.02 - value < 0.14      # on the right it would leave the axes, or lie on the band
+        ax.text(value + (-0.035 if before else 0.035), y, f"{value:.2f}", va="center",
+                ha="right" if before else "left", fontsize=SMALL, color=INK,
                 path_effects=[pe.withStroke(linewidth=2.2, foreground="white")])
-    ax.text(np.mean(floor) + 0.035, 0, "band: baseline \u00b10.02", ha="left", va="center", fontsize=7.0, color=INK2)
+    ax.text(np.mean(floor) + 0.035, 0, "band: baseline \u00b10.02", ha="left", va="center", fontsize=SMALL, color=INK2)
     ax.text(0.99, 0.40, "hollow: same seed\nfilled: different seeds", transform=ax.transAxes, ha="right", va="center",
-            fontsize=7.0, color=INK2, linespacing=1.25)
+            fontsize=SMALL, color=INK2, linespacing=1.25)
     ax.set_yticks(range(n), [e[0] for e in entries][::-1])
-    ax.tick_params(axis="y", length=0)
+    ax.tick_params(axis="both", labelsize=SMALL)
+    ax.tick_params(axis="y", length=0, pad=2.5)
     ax.set_ylim(-0.6, n - 0.1)
     ax.set_xlim(-0.03, 1.04)
     ax.set_xticks([0, 0.2, 0.4, 0.6, 0.8, 1.0])
     ax.grid(axis="y", visible=False)
-    ax.set_xlabel("Agreement of two explanations (rank correlation)")
+    ax.set_xlabel("Agreement of two explanations (rank correlation)", fontsize=7.6, labelpad=2.5)
 
-    save(fig, "fig-agreement.pdf")
+    save(fig, "fig-agreement.pdf", exact=True)
 
 
 # --------------------------------------------------------------------- biology
@@ -264,13 +270,14 @@ def fig_overview():
     gating regimes, precision ladder. Storage figures are those of the tree at
     each precision."""
     from matplotlib.patches import FancyBboxPatch, Rectangle
-    fig, ax = plt.subplots(figsize=(DOUBLE, 2.55))
-    ax.set_xlim(0, 100)
-    ax.set_ylim(0, 39.5)
+    fig = plt.figure(figsize=(0.84 * TEXT, 2.11))            # drawn at the width it is included at
+    ax = fig.add_axes([0, 0, 1, 1])
+    ax.set_xlim(-0.6, 105.8)
+    ax.set_ylim(-0.3, 39.6)
     ax.axis("off")
     dark, mid, light, faint = COLOR[32], COLOR[4], COLOR[1], "#dfe9f7"
 
-    def box(x, y, w, h, text, fc="white", ec=AXIS, color=INK, size=7, lw=0.7, weight="normal"):
+    def box(x, y, w, h, text, fc="white", ec=AXIS, color=INK, size=7.4, lw=0.7, weight="normal"):
         ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.02,rounding_size=0.7",
                                     fc=fc, ec=ec, lw=lw))
         ax.text(x + w / 2, y + h / 2, text, ha="center", va="center", fontsize=size, color=color, fontweight=weight)
@@ -281,12 +288,12 @@ def fig_overview():
                                     mutation_scale=6))
 
     def title(x, text):
-        ax.text(x, 39.3, text, fontsize=8, fontweight="bold", va="top", ha="left")
+        ax.text(x, 39.3, text, fontsize=8.4, fontweight="bold", va="top", ha="left")
 
     # ---- (a) encoding ----
     title(0, "(a) One read")
     box(0, 25.5, 19, 4, "150-base read", fc="white")
-    ax.text(9.5, 23.2, "…ACGTTGCAAC…", fontsize=6.5, ha="center", va="center", color=INK2, family="DejaVu Sans Mono")
+    ax.text(9.5, 23.2, "…ACGTTGCAAC…", fontsize=SMALL, ha="center", va="center", color=INK2, family="DejaVu Sans Mono")
     arrow(9.5, 21.6, 9.5, 18.4)
     rng = np.random.default_rng(3)
     for i in range(16):
@@ -294,19 +301,19 @@ def fig_overview():
             on = rng.random() < 0.13
             ax.add_patch(Rectangle((1.2 + i * 1.04, 13.6 + j * 1.3), 0.9, 1.1, fc=mid if on else "white",
                                    ec=AXIS, lw=0.4))
-    ax.text(9.5, 11.6, "1,024 bits, one per 5-mer", fontsize=7, ha="center", va="center")
-    ax.text(9.5, 9.2, "about 130 set per read", fontsize=6.5, ha="center", va="center", color=INK2)
+    ax.text(9.5, 11.6, "1,024 bits, one per 5-mer", fontsize=7.4, ha="center", va="center")
+    ax.text(9.5, 9.2, "about 130 set per read", fontsize=SMALL, ha="center", va="center", color=INK2)
 
     # ---- (b) tree and gating ----
     title(25, "(b) A tree of 30 networks, one per node of the taxonomy")
     arrow(20.5, 15, 25.5, 24.5)
-    box(26, 22.5, 13, 5, "Genome-type\nnetwork", fc=dark, ec=dark, color="white", weight="bold")
+    box(26, 22.2, 13, 5.6, "Genome-type\nnetwork", fc=dark, ec=dark, color="white", weight="bold")
     fam_y = [29, 22.5, 16, 9.5]
     fam_fc = [faint, dark, light, faint]
     fam_tc = [INK2, "white", INK, INK2]
     for y, fc, tc in zip(fam_y, fam_fc, fam_tc):
-        box(45, y, 12, 4.6, "family network", fc=fc, ec=fc if fc != faint else AXIS, color=tc, size=6.4)
-    ax.text(51, 6.4, "5, one per genome type", fontsize=6.3, ha="center", color=INK2)
+        box(45, y, 12, 4.6, "family network", fc=fc, ec=fc if fc != faint else AXIS, color=tc, size=SMALL)
+    ax.text(50.5, 6.9, "5, one per genome type", fontsize=SMALL, ha="center", color=INK2)
     arrow(39.2, 25, 44.8, 24.8, color=dark, lw=1.3)
     arrow(39.2, 24.2, 44.8, 18.6, color=mid, lw=0.9, ls=(0, (2, 1.5)))
     arrow(39.2, 25.8, 44.8, 31, color=AXIS, lw=0.6)
@@ -315,8 +322,8 @@ def fig_overview():
     sp_fc = [faint, dark, light, faint, faint, faint]
     sp_tc = [INK2, "white", INK, INK2, INK2, INK2]
     for y, fc, tc in zip(sp_y, sp_fc, sp_tc):
-        box(62.5, y, 13, 3.4, "species network", fc=fc, ec=fc if fc != faint else AXIS, color=tc, size=6.3)
-    ax.text(69, 4.6, "24, one per family; 234 species", fontsize=6.3, ha="center", color=INK2)
+        box(62.5, y, 13, 3.4, "species network", fc=fc, ec=fc if fc != faint else AXIS, color=tc, size=SMALL)
+    ax.text(67.3, 4.3, "24, one per family; 234 species", fontsize=SMALL, ha="center", color=INK2)
     arrow(57.2, 24.8, 62.3, 27.2, color=dark, lw=1.3)
     arrow(57.2, 24.2, 62.3, 22.8, color=mid, lw=0.9, ls=(0, (2, 1.5)))
     arrow(57.2, 18.3, 62.3, 18.1, color=AXIS, lw=0.6)
@@ -324,28 +331,28 @@ def fig_overview():
     arrow(57.2, 11.8, 62.3, 13.5, color=AXIS, lw=0.6)
     arrow(57.2, 11.2, 62.3, 8.9, color=AXIS, lw=0.6)
     # gating key: how many networks a read passes through
-    ax.text(25, 1.2, "Networks per read:", fontsize=6.5, va="center", color=INK, fontweight="bold")
-    key = [(dark, "-", 1.3, "hard gating: 3", 42.5),
-           (mid, (0, (2, 1.5)), 0.9, "margin-adaptive: 3 to 5", 57),
-           (AXIS, "-", 0.6, "soft gating: all 30", 77.5)]
+    ax.text(25, 1.2, "Networks per read:", fontsize=SMALL, va="center", color=INK, fontweight="bold")
+    key = [(dark, "-", 1.3, "hard gating: 3", 43),
+           (mid, (0, (2, 1.5)), 0.9, "margin-adaptive: 3 to 5", 60),
+           (AXIS, "-", 0.6, "soft gating: all 30", 83.5)]
     for color, ls, lw, text, x in key:
         ax.plot([x, x + 2.6], [1.2, 1.2], color=color, ls=ls, lw=lw)
-        ax.text(x + 3.2, 1.2, text, fontsize=6.5, va="center", color=INK2)
+        ax.text(x + 3.2, 1.2, text, fontsize=SMALL, va="center", color=INK2)
 
     # ---- (c) from reads to a call, and the precisions studied ----
     title(80, "(c) Prediction and precisions")
-    box(80, 30.2, 20, 4.2, "4,000 reads of a specimen", fc="white", size=6.6)
-    arrow(90, 30, 90, 27.4)
-    box(80, 22.4, 20, 5, "majority vote:\npredicted species", fc=faint, ec=AXIS, size=6.4)
-    ax.text(80, 15.3, "Trained at five precisions", fontsize=6.8, va="center", fontweight="bold")
+    box(80, 30.2, 20, 4.2, "4,000 reads of a specimen", fc="white", size=SMALL)
+    arrow(90, 30, 90, 27.6)
+    box(80, 21.8, 20, 5.6, "majority vote:\npredicted species", fc=faint, ec=AXIS, size=SMALL)
+    ax.text(80, 16.6, "Trained at five precisions", fontsize=7.4, va="center", fontweight="bold")
     sizes = {32: 8.14, 8: 2.04, 4: 1.02, 2: 0.51, 1: 0.25}          # the main model, 64 x 32 units
     for i, bits in enumerate(BITS):
-        y = 11.6 - i * 2.05
+        y = 12.6 - i * 2.3
         width = 11.1 * sizes[bits] / sizes[32]                    # linear in the storage
         ax.add_patch(Rectangle((86.5, y), width, 1.5, fc=COLOR[bits], ec="none"))
-        ax.text(85.8, y + 0.75, f"{bits} bit", fontsize=6.3, ha="right", va="center")
-        ax.text(86.5 + width + 0.6, y + 0.75, f"{sizes[bits]:g} MB", fontsize=6.2, va="center", color=INK2)
-    save(fig, "fig-overview.pdf")
+        ax.text(85.8, y + 0.75, f"{bits} bit", fontsize=SMALL, ha="right", va="center")
+        ax.text(86.5 + width + 0.6, y + 0.75, f"{sizes[bits]:g} MB", fontsize=SMALL, va="center", color=INK2)
+    save(fig, "fig-overview.pdf", exact=True)
 
 
 # ------------------------------------------------------------- composed trees

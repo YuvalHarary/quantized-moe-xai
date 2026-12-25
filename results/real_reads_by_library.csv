@@ -1,0 +1,190 @@
+system,viral_share,library,runs,identified_all_reads,identified_confident_reads
+"1024x128 tree, 32 bit",at least 10% viral,WGS,12,12,12
+"1024x128 tree, 32 bit",at least 10% viral,RNA-Seq,2,2,2
+"1024x128 tree, 32 bit",at least 10% viral,Amplicon,7,5,5
+"1024x128 tree, 32 bit",at least 10% viral,Capture,3,3,3
+"1024x128 tree, 32 bit",at least 10% viral,Other,2,2,2
+"1024x128 tree, 32 bit",at least 10% viral,all,26,24,24
+"1024x128 tree, 32 bit",at least 10% viral,all but Amplicon,19,19,19
+"1024x128 tree, 32 bit",below 10% viral,WGS,6,3,3
+"1024x128 tree, 32 bit",below 10% viral,RNA-Seq,3,1,2
+"1024x128 tree, 32 bit",below 10% viral,Amplicon,2,0,0
+"1024x128 tree, 32 bit",below 10% viral,Capture,0,0,0
+"1024x128 tree, 32 bit",below 10% viral,Other,0,0,0
+"1024x128 tree, 32 bit",below 10% viral,all,11,4,5
+"1024x128 tree, 32 bit",below 10% viral,all but Amplicon,9,4,5
+"1024x128 tree, 32 bit",no detectable virus,WGS,1,0,0
+"1024x128 tree, 32 bit",no detectable virus,RNA-Seq,1,0,0
+"1024x128 tree, 32 bit",no detectable virus,Amplicon,2,0,0
+"1024x128 tree, 32 bit",no detectable virus,Capture,0,0,0
+"1024x128 tree, 32 bit",no detectable virus,Other,0,0,0
+"1024x128 tree, 32 bit",no detectable virus,all,4,0,0
+"1024x128 tree, 32 bit",no detectable virus,all but Amplicon,2,0,0
+"1024x128 tree, 4 bit",at least 10% viral,WGS,12,12,12
+"1024x128 tree, 4 bit",at least 10% viral,RNA-Seq,2,2,2
+"1024x128 tree, 4 bit",at least 10% viral,Amplicon,7,5,5
+"1024x128 tree, 4 bit",at least 10% viral,Capture,3,3,3
+"1024x128 tree, 4 bit",at least 10% viral,Other,2,2,2
+"1024x128 tree, 4 bit",at least 10% viral,all,26,24,24
+"1024x128 tree, 4 bit",at least 10% viral,all but Amplicon,19,19,19
+"1024x128 tree, 4 bit",below 10% viral,WGS,6,3,4
+"1024x128 tree, 4 bit",below 10% viral,RNA-Seq,3,1,2
+"1024x128 tree, 4 bit",below 10% viral,Amplicon,2,0,0
+"1024x128 tree, 4 bit",below 10% viral,Capture,0,0,0
+"1024x128 tree, 4 bit",below 10% viral,Other,0,0,0
+"1024x128 tree, 4 bit",below 10% viral,all,11,4,6
+"1024x128 tree, 4 bit",below 10% viral,all but Amplicon,9,4,6
+"1024x128 tree, 4 bit",no detectable virus,WGS,1,0,0
+"1024x128 tree, 4 bit",no detectable virus,RNA-Seq,1,0,0
+"1024x128 tree, 4 bit",no detectable virus,Amplicon,2,0,0
+"1024x128 tree, 4 bit",no detectable virus,Capture,0,0,0
+"1024x128 tree, 4 bit",no detectable virus,Other,0,0,0
+"1024x128 tree, 4 bit",no detectable virus,all,4,0,0
+"1024x128 tree, 4 bit",no detectable virus,all but Amplicon,2,0,0
+"1024x128 tree, 1 bit",at least 10% viral,WGS,12,12,12
+"1024x128 tree, 1 bit",at least 10% viral,RNA-Seq,2,2,2
+"1024x128 tree, 1 bit",at least 10% viral,Amplicon,7,5,5
+"1024x128 tree, 1 bit",at least 10% viral,Capture,3,3,3
+"1024x128 tree, 1 bit",at least 10% viral,Other,2,2,2
+"1024x128 tree, 1 bit",at least 10% viral,all,26,24,24
+"1024x128 tree, 1 bit",at least 10% viral,all but Amplicon,19,19,19
+"1024x128 tree, 1 bit",below 10% viral,WGS,6,3,4
+"1024x128 tree, 1 bit",below 10% viral,RNA-Seq,3,1,2
+"1024x128 tree, 1 bit",below 10% viral,Amplicon,2,0,1
+"1024x128 tree, 1 bit",below 10% viral,Capture,0,0,0
+"1024x128 tree, 1 bit",below 10% viral,Other,0,0,0
+"1024x128 tree, 1 bit",below 10% viral,all,11,4,7
+"1024x128 tree, 1 bit",below 10% viral,all but Amplicon,9,4,6
+"1024x128 tree, 1 bit",no detectable virus,WGS,1,0,0
+"1024x128 tree, 1 bit",no detectable virus,RNA-Seq,1,0,0
+"1024x128 tree, 1 bit",no detectable virus,Amplicon,2,0,0
+"1024x128 tree, 1 bit",no detectable virus,Capture,0,0,0
+"1024x128 tree, 1 bit",no detectable virus,Other,0,0,0
+"1024x128 tree, 1 bit",no detectable virus,all,4,0,0
+"1024x128 tree, 1 bit",no detectable virus,all but Amplicon,2,0,0
+"64x32 tree, 32 bit",at least 10% viral,WGS,12,12,12
+"64x32 tree, 32 bit",at least 10% viral,RNA-Seq,2,2,1
+"64x32 tree, 32 bit",at least 10% viral,Amplicon,7,5,4
+"64x32 tree, 32 bit",at least 10% viral,Capture,3,3,3
+"64x32 tree, 32 bit",at least 10% viral,Other,2,2,1
+"64x32 tree, 32 bit",at least 10% viral,all,26,24,21
+"64x32 tree, 32 bit",at least 10% viral,all but Amplicon,19,19,17
+"64x32 tree, 32 bit",below 10% viral,WGS,6,3,4
+"64x32 tree, 32 bit",below 10% viral,RNA-Seq,3,1,1
+"64x32 tree, 32 bit",below 10% viral,Amplicon,2,0,1
+"64x32 tree, 32 bit",below 10% viral,Capture,0,0,0
+"64x32 tree, 32 bit",below 10% viral,Other,0,0,0
+"64x32 tree, 32 bit",below 10% viral,all,11,4,6
+"64x32 tree, 32 bit",below 10% viral,all but Amplicon,9,4,5
+"64x32 tree, 32 bit",no detectable virus,WGS,1,0,0
+"64x32 tree, 32 bit",no detectable virus,RNA-Seq,1,0,0
+"64x32 tree, 32 bit",no detectable virus,Amplicon,2,0,0
+"64x32 tree, 32 bit",no detectable virus,Capture,0,0,0
+"64x32 tree, 32 bit",no detectable virus,Other,0,0,0
+"64x32 tree, 32 bit",no detectable virus,all,4,0,0
+"64x32 tree, 32 bit",no detectable virus,all but Amplicon,2,0,0
+"64x32 tree, 8 bit",at least 10% viral,WGS,12,12,12
+"64x32 tree, 8 bit",at least 10% viral,RNA-Seq,2,2,1
+"64x32 tree, 8 bit",at least 10% viral,Amplicon,7,3,3
+"64x32 tree, 8 bit",at least 10% viral,Capture,3,3,3
+"64x32 tree, 8 bit",at least 10% viral,Other,2,2,1
+"64x32 tree, 8 bit",at least 10% viral,all,26,22,20
+"64x32 tree, 8 bit",at least 10% viral,all but Amplicon,19,19,17
+"64x32 tree, 8 bit",below 10% viral,WGS,6,3,4
+"64x32 tree, 8 bit",below 10% viral,RNA-Seq,3,1,2
+"64x32 tree, 8 bit",below 10% viral,Amplicon,2,0,1
+"64x32 tree, 8 bit",below 10% viral,Capture,0,0,0
+"64x32 tree, 8 bit",below 10% viral,Other,0,0,0
+"64x32 tree, 8 bit",below 10% viral,all,11,4,7
+"64x32 tree, 8 bit",below 10% viral,all but Amplicon,9,4,6
+"64x32 tree, 8 bit",no detectable virus,WGS,1,0,0
+"64x32 tree, 8 bit",no detectable virus,RNA-Seq,1,0,0
+"64x32 tree, 8 bit",no detectable virus,Amplicon,2,0,0
+"64x32 tree, 8 bit",no detectable virus,Capture,0,0,0
+"64x32 tree, 8 bit",no detectable virus,Other,0,0,0
+"64x32 tree, 8 bit",no detectable virus,all,4,0,0
+"64x32 tree, 8 bit",no detectable virus,all but Amplicon,2,0,0
+"64x32 tree, 4 bit",at least 10% viral,WGS,12,12,11
+"64x32 tree, 4 bit",at least 10% viral,RNA-Seq,2,2,2
+"64x32 tree, 4 bit",at least 10% viral,Amplicon,7,4,4
+"64x32 tree, 4 bit",at least 10% viral,Capture,3,3,3
+"64x32 tree, 4 bit",at least 10% viral,Other,2,2,1
+"64x32 tree, 4 bit",at least 10% viral,all,26,23,21
+"64x32 tree, 4 bit",at least 10% viral,all but Amplicon,19,19,17
+"64x32 tree, 4 bit",below 10% viral,WGS,6,2,4
+"64x32 tree, 4 bit",below 10% viral,RNA-Seq,3,1,2
+"64x32 tree, 4 bit",below 10% viral,Amplicon,2,0,1
+"64x32 tree, 4 bit",below 10% viral,Capture,0,0,0
+"64x32 tree, 4 bit",below 10% viral,Other,0,0,0
+"64x32 tree, 4 bit",below 10% viral,all,11,3,7
+"64x32 tree, 4 bit",below 10% viral,all but Amplicon,9,3,6
+"64x32 tree, 4 bit",no detectable virus,WGS,1,0,0
+"64x32 tree, 4 bit",no detectable virus,RNA-Seq,1,0,0
+"64x32 tree, 4 bit",no detectable virus,Amplicon,2,0,0
+"64x32 tree, 4 bit",no detectable virus,Capture,0,0,0
+"64x32 tree, 4 bit",no detectable virus,Other,0,0,0
+"64x32 tree, 4 bit",no detectable virus,all,4,0,0
+"64x32 tree, 4 bit",no detectable virus,all but Amplicon,2,0,0
+"64x32 tree, 2 bit",at least 10% viral,WGS,12,11,7
+"64x32 tree, 2 bit",at least 10% viral,RNA-Seq,2,1,0
+"64x32 tree, 2 bit",at least 10% viral,Amplicon,7,3,3
+"64x32 tree, 2 bit",at least 10% viral,Capture,3,3,3
+"64x32 tree, 2 bit",at least 10% viral,Other,2,1,1
+"64x32 tree, 2 bit",at least 10% viral,all,26,19,14
+"64x32 tree, 2 bit",at least 10% viral,all but Amplicon,19,16,11
+"64x32 tree, 2 bit",below 10% viral,WGS,6,3,1
+"64x32 tree, 2 bit",below 10% viral,RNA-Seq,3,1,0
+"64x32 tree, 2 bit",below 10% viral,Amplicon,2,0,1
+"64x32 tree, 2 bit",below 10% viral,Capture,0,0,0
+"64x32 tree, 2 bit",below 10% viral,Other,0,0,0
+"64x32 tree, 2 bit",below 10% viral,all,11,4,2
+"64x32 tree, 2 bit",below 10% viral,all but Amplicon,9,4,1
+"64x32 tree, 2 bit",no detectable virus,WGS,1,0,0
+"64x32 tree, 2 bit",no detectable virus,RNA-Seq,1,0,0
+"64x32 tree, 2 bit",no detectable virus,Amplicon,2,0,0
+"64x32 tree, 2 bit",no detectable virus,Capture,0,0,0
+"64x32 tree, 2 bit",no detectable virus,Other,0,0,0
+"64x32 tree, 2 bit",no detectable virus,all,4,0,0
+"64x32 tree, 2 bit",no detectable virus,all but Amplicon,2,0,0
+"64x32 tree, 1 bit",at least 10% viral,WGS,12,11,1
+"64x32 tree, 1 bit",at least 10% viral,RNA-Seq,2,2,0
+"64x32 tree, 1 bit",at least 10% viral,Amplicon,7,2,1
+"64x32 tree, 1 bit",at least 10% viral,Capture,3,3,0
+"64x32 tree, 1 bit",at least 10% viral,Other,2,1,1
+"64x32 tree, 1 bit",at least 10% viral,all,26,19,3
+"64x32 tree, 1 bit",at least 10% viral,all but Amplicon,19,17,2
+"64x32 tree, 1 bit",below 10% viral,WGS,6,2,0
+"64x32 tree, 1 bit",below 10% viral,RNA-Seq,3,0,0
+"64x32 tree, 1 bit",below 10% viral,Amplicon,2,0,1
+"64x32 tree, 1 bit",below 10% viral,Capture,0,0,0
+"64x32 tree, 1 bit",below 10% viral,Other,0,0,0
+"64x32 tree, 1 bit",below 10% viral,all,11,2,1
+"64x32 tree, 1 bit",below 10% viral,all but Amplicon,9,2,0
+"64x32 tree, 1 bit",no detectable virus,WGS,1,0,0
+"64x32 tree, 1 bit",no detectable virus,RNA-Seq,1,0,0
+"64x32 tree, 1 bit",no detectable virus,Amplicon,2,0,0
+"64x32 tree, 1 bit",no detectable virus,Capture,0,0,0
+"64x32 tree, 1 bit",no detectable virus,Other,0,0,0
+"64x32 tree, 1 bit",no detectable virus,all,4,0,0
+"64x32 tree, 1 bit",no detectable virus,all but Amplicon,2,0,0
+Kraken2,at least 10% viral,WGS,12,12,
+Kraken2,at least 10% viral,RNA-Seq,2,2,
+Kraken2,at least 10% viral,Amplicon,7,7,
+Kraken2,at least 10% viral,Capture,3,3,
+Kraken2,at least 10% viral,Other,2,2,
+Kraken2,at least 10% viral,all,26,26,
+Kraken2,at least 10% viral,all but Amplicon,19,19,
+Kraken2,below 10% viral,WGS,6,6,
+Kraken2,below 10% viral,RNA-Seq,3,2,
+Kraken2,below 10% viral,Amplicon,2,2,
+Kraken2,below 10% viral,Capture,0,0,
+Kraken2,below 10% viral,Other,0,0,
+Kraken2,below 10% viral,all,11,10,
+Kraken2,below 10% viral,all but Amplicon,9,8,
+Kraken2,no detectable virus,WGS,1,0,
+Kraken2,no detectable virus,RNA-Seq,1,0,
+Kraken2,no detectable virus,Amplicon,2,0,
+Kraken2,no detectable virus,Capture,0,0,
+Kraken2,no detectable virus,Other,0,0,
+Kraken2,no detectable virus,all,4,0,
+Kraken2,no detectable virus,all but Amplicon,2,0,

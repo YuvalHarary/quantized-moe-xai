@@ -30,10 +30,11 @@ import matplotlib.pyplot as plt          # noqa: E402
 import numpy as np                       # noqa: E402
 from matplotlib.patches import FancyBboxPatch, Rectangle   # noqa: E402
 
-from make_figures import (AXIS, COLOR, DOUBLE, GRID, INK, INK2, MUTED, ROOT, SINGLE, rows, save)  # noqa: E402
+from make_figures import (AXIS, COLOR, DOUBLE, GRID, INK, INK2, MUTED, ROOT, SINGLE, SMALL, TEXT, rows, save)  # noqa: E402
 
 ATTR_DIR = os.path.join(ROOT, "results", "attribution_h64x32")           # the main model: 64 x 32 units
 POS, NEG = "#2a78d6", "#e34948"            # supports / opposes the true species
+NEG_INK = "#6e1212"                        # outline and hatch of the opposing bars, which set them apart in grey
 
 
 def kmer_name(index):
@@ -94,8 +95,9 @@ def fig_example(species="Lentivirus humimdef1", common="HIV-1", pick=0, top=8):
     order = np.argsort(-np.abs(phis[0]))[:top][::-1]
     ranks = [len(phi[present]) - rank(np.abs(phi[present])) for phi in phis]      # 1 = strongest, among the present 5-mers
     where = {int(k): i for i, k in enumerate(np.nonzero(present)[0])}
-    fig = plt.figure(figsize=(DOUBLE, 2.3))
-    grid = fig.add_gridspec(1, len(runs) + 2, width_ratios=[1] * len(runs) + [0.3, 1.5], wspace=0.12)
+    fig = plt.figure(figsize=(0.94 * TEXT, 2.83))            # drawn at the width it is included at
+    grid = fig.add_gridspec(1, len(runs) + 2, width_ratios=[1] * len(runs) + [0.3, 1.5], wspace=0.12,
+                            left=0.061, right=0.924, top=0.892, bottom=0.214)
     axes = [fig.add_subplot(grid[0, 0])]
     axes += [fig.add_subplot(grid[0, k], sharey=axes[0]) for k in range(1, len(runs))]
     for ax in axes[1:]:
@@ -104,21 +106,22 @@ def fig_example(species="Lentivirus humimdef1", common="HIV-1", pick=0, top=8):
     summary = []
     for k, (ax, phi, prob, (_, title)) in enumerate(zip(axes, phis, probs, runs)):
         colors = [POS if phi[i] > 0 else NEG for i in order]
-        ax.barh(range(top), phi[order], color=colors, height=0.68)
+        bars = ax.barh(range(top), phi[order], color=colors, height=0.68)
+        for bar, i in zip(bars, order):
+            if not phi[i] > 0:                                # hatched and outlined: the two signs differ without color
+                bar.set(hatch="//////", edgecolor=NEG_INK, linewidth=0.5, hatch_linewidth=0.5)
         for y, i in enumerate(order):
-            ax.text(limit * 0.98, y, f"#{int(ranks[k][where[int(i)]])}", ha="right", va="center", fontsize=6.3, color=INK2)
-        ax.set_yticks(range(top), [kmer_name(i) for i in order], family="DejaVu Sans Mono", fontsize=7)
+            ax.text(limit * 0.98, y, f"#{int(ranks[k][where[int(i)]])}", ha="right", va="center", fontsize=SMALL, color=INK2)
+        ax.set_yticks(range(top), [kmer_name(i) for i in order], family="DejaVu Sans Mono", fontsize=7.5)
+        ax.tick_params(axis="x", labelsize=8)
         ax.axvline(0, color=AXIS, lw=0.6)
         ax.set_xlim(-limit * 0.55, limit)
         ax.grid(axis="y", visible=False)
         rho = float(np.corrcoef(rank(phis[0][present]), rank(phi[present]))[0, 1])
         summary.append((title, rho, prob))
-        ax.set_title(("(a)  " if k == 0 else "") + title, loc="left", fontsize=7.8, fontweight="bold", pad=13)
+        ax.set_title(("(a)  " if k == 0 else "") + title, loc="left", fontsize=8.4, fontweight="bold", pad=14)
         note = "its 8 highest-ranked" if k == 0 else f"this read: {rho:.2f}"
-        ax.text(0.0, 1.03, note, transform=ax.transAxes, fontsize=6.8, color=INK2, va="bottom")
-    left, right = axes[0].get_position().x0, axes[-1].get_position().x1
-    fig.text((left + right) / 2, -0.13, "Contribution of the 5-mer to the log-probability of the true species (Shapley value, in nats);\n"
-             f"#: its rank among the read's {int(present.sum())} 5-mers", fontsize=7.4, ha="center", va="bottom", color=INK)
+        ax.text(0.0, 1.03, note, transform=ax.transAxes, fontsize=7.3, color=INK2, va="bottom")
 
     # (b) The same three agreements for every explained read: the finding, not one example of it.
     ax = fig.add_subplot(grid[0, -1])
@@ -132,15 +135,23 @@ def fig_example(species="Lentivirus humimdef1", common="HIV-1", pick=0, top=8):
         ax.plot([rhos[row, j]], [-0.6], marker="^", ms=4.5, color=color, clip_on=False, zorder=5)
     ax.set_xlim(-0.2, 1.0)
     ax.set_ylim(0, ax.get_ylim()[1] * 1.6)
-    ax.set_xlabel("Agreement with the first 32-bit model\n(▲, in the color of the curve: the read shown in (a))", fontsize=7.4)
-    ax.set_ylabel("Reads (%) per 0.03 bin", fontsize=7.4)
+    ax.set_xlabel("Agreement with the first 32-bit model\n(▲, in the color of the curve: the read shown in (a))", fontsize=7.9)
+    ax.set_ylabel("Reads (%) per 0.03 bin", fontsize=7.9)
     ax.yaxis.set_label_position("right")
     ax.yaxis.tick_right()
-    ax.set_title(f"(b)  All {len(rhos):,} reads", loc="left", fontsize=7.8, fontweight="bold", pad=13)
-    ax.legend(loc="upper left", title=f"Mean over {len(rhos):,} reads", title_fontsize=6.6, fontsize=6.6, frameon=True, facecolor="white",
+    ax.tick_params(labelsize=8)
+    ax.set_title(f"(b)  All {len(rhos):,} reads", loc="left", fontsize=8.4, fontweight="bold", pad=14)
+    ax.legend(loc="upper left", title=f"Mean over {len(rhos):,} reads", title_fontsize=SMALL, fontsize=SMALL, frameon=True, facecolor="white",
               edgecolor="none", framealpha=0.95, handlelength=1.8, borderaxespad=0.2, labelspacing=0.25)
+    # The axis title of (a), level with that of (b).
+    fig.canvas.draw()
+    level = ax.xaxis.label.get_window_extent().y1 / fig.bbox.height
+    left, right = axes[0].get_position().x0, axes[-1].get_position().x1
+    fig.text((left + right) / 2, level, "Contribution of the 5-mer to the log-probability of the true species\n"
+             f"(Shapley value, in nats); #: its rank among the read's {int(present.sum())} 5-mers",
+             fontsize=7.9, ha="center", va="top", color=INK)
     print(f"concept-example: one read of {common}, {int(present.sum())} distinct 5-mers; pooled means", np.round(means, 3), summary)
-    save(fig, "concept-example.pdf")
+    save(fig, "concept-example.pdf", exact=True)
 
 
 # ------------------------------------------------------------- agreement map
@@ -393,11 +404,15 @@ def fig_tradeoff():
     ax.set_ylim(91, 100)
     ax.tick_params(labelsize=7)
     # the tree that fits the on-chip memory: mean over five folds of the best mixed tree within 96 kB
-    # (results/compose_budgets.csv; a quarter of the reads of every specimen)
+    # (energy from results/compose_budgets.csv)
     chip = next(b for b in rows(os.path.join(ROOT, "results", "compose_budgets.csv")) if int(b["budget_kb"]) == 96)
-    cx, cy, csd = float(chip["microjoule_per_read"]), float(chip["separate_mean"]), float(chip["separate_sd"])
+    cx = float(chip["microjoule_per_read"])
+    # its accuracy over all 4,000 reads of a specimen, as for the other models of the figure
+    full = next(r for r in rows(os.path.join(ROOT, "results", "forwarding", "curve_all_reads.csv"))
+                if r["model"] == "mixed96kB" and float(r["target"]) == 0.0)
+    cy, csd = float(full["accuracy_kept"]), float(full["accuracy_kept_sd"])
     ax.errorbar(cx, cy, yerr=csd, fmt="*", color="#2e7d5b", ms=8.5, mew=0.6, mec="#2e7d5b", elinewidth=0.8, capsize=1.6, zorder=4)
-    ax.annotate("96 kB\nmixed tree", (cx, cy), textcoords="offset points", xytext=(7, 1), ha="left",
+    ax.annotate("on-chip\ntree", (cx, cy), textcoords="offset points", xytext=(7, 1), ha="left",
                 va="bottom", fontsize=6.6, color="#2e7d5b", fontweight="bold", linespacing=1.0,
                 path_effects=[pe.withStroke(linewidth=2.0, foreground="white")])
     ax.set_xlabel("Energy per read (\u00b5J)", fontsize=7.6)
@@ -417,9 +432,12 @@ def fig_forwarding():
         print("skip fig-forwarding: run src/forwarding_curve.py first")
         return
     data = rows(path)
+    # the on-chip tree votes over all 4,000 reads of a specimen, as the main model does
+    full = rows(os.path.join(ROOT, "results", "forwarding", "curve_all_reads.csv"))
+    data = [r for r in data if r["model"] != "mixed96kB"] + [r for r in full if r["model"] == "mixed96kB"]
     style = [("main@32", "main model, 32 bit", INK2, (0, (3, 2)), 0.9, None),
              ("main@4", "main model, 4 bit", COLOR[32], "-", 1.4, "s"),
-             ("mixed96kB", "96 kB mixed tree", "#2e7d5b", "-", 1.4, "*"),
+             ("mixed96kB", "on-chip tree", "#2e7d5b", "-", 1.4, "*"),
              ("main@1", "main model, 1 bit", "#d9822b", "-", 1.4, "D")]
     fig, ax = plt.subplots(figsize=(3.45, 2.35))
     handles = []
@@ -599,9 +617,9 @@ def fig_system():
     ax.text(12.4, 18.4, "reads", fontsize=6.8, color=INK2, ha="center")
     box(14.3, 5.2, 37.0, 22.0, "", "white")
     ax.text(15.4, 26.2, "Sansa RISC-V SoC, 16 nm, silicon-proven", fontsize=7, color=INK2, va="top")
-    box(15.2, 12.0, 18.3, 12.3, "Second core: classify\n96 kB tree\n0.5 µJ per read\n31,000 reads per second", core, "white", ec=core, size=6.8, spacing=1.25)
+    box(15.2, 12.0, 18.3, 12.3, "Second core: classify\non-chip tree\n0.5 µJ per read\n31,000 reads per second", core, "white", ec=core, size=6.8, spacing=1.25)
     box(34.2, 12.0, 16.2, 12.3, "First core: explain\nselected reads\n0.07 to 1.2 mJ per read", core, "white", ec=core, size=6.8, spacing=1.25)
-    box(14.8, 5.5, 36, 6.1, "Data memory of the second core: 96 kB\n96 kB tree: 95.5% of specimens correct", mem, "white", ec=mem, size=6.8, spacing=1.2)
+    box(14.8, 5.5, 36, 6.1, "Data memory of the second core: 96 kB\non-chip tree: 96.0% of specimens correct", mem, "white", ec=mem, size=6.8, spacing=1.2)
     ax.text(26.5, 4.15, "1 MB tree, larger data memory: 97.9% correct, 1.4 µJ per read", fontsize=6.8, color=INK2, ha="center", va="center")
     ax.text(26.5, 1.0, "95 of 100 specimens stay on the node", fontsize=6.9, color="#8a4b12", ha="center",
             va="center", fontweight="bold", bbox=dict(fc=ours, ec="#e3b98f", lw=0.6, boxstyle="round,pad=0.25"))
