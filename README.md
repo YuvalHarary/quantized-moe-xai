@@ -7,8 +7,9 @@
 **Yuval Harary, Yehuda Kra, Adam Teman, Leonid Yavits**  
 EnICS Labs, Faculty of Engineering, Bar-Ilan University
 
-Official code, dataset manifests, and result tables of the paper. The manuscript
-and its supplement will be added to this repository on publication.
+Official code, dataset manifests, and result tables of the paper: everything
+needed to replicate the study. The chip is not needed; it enters the study
+through one measured number, the energy per clock cycle.
 
 ## Overview
 
@@ -23,11 +24,11 @@ itself, and the energy of a read is computed for the Sansa test chip, a
 16 nm system-on-chip with two HAMSA-DI RISC-V cores.
 
 **Contents:** [Main findings](#main-findings) ·
-[Quick start](#quick-start-recompute-the-analyses-without-a-gpu) ·
+[Replicating the study](#replicating-the-study-without-the-chip) ·
 [Repository layout](#repository-layout) ·
 [Reproducing the results](#reproducing-the-results) ·
 [Result files](#where-each-result-of-the-paper-comes-from) ·
-[Citation](#citation) · [License](#license)
+[License](#license)
 
 ![The classifier as an edge node on the Sansa chip](docs/system.png)
 
@@ -56,7 +57,7 @@ in silicon for the core: 48.3 pJ, read at about 300 MHz, and 57 pJ at 850 MHz
 
 ![Accuracy against energy per read](docs/tradeoff.png)
 
-## Quick start: recompute the analyses without a GPU
+## Replicating the study without the chip
 
 Everything except the silicon can be reproduced. The chip enters the study only
 through one measured number, the energy per clock cycle, which is a constant in
@@ -113,7 +114,7 @@ src/         Model, training, evaluation, attribution and all analyses
 tests/       Checks of the quantizers, the stacked trainer and the integer-only inference
 scripts/     Batch jobs as they were run on the authors' two GPU servers, and helper scripts
 results/     Result tables and records, one folder per experiment
-paper/       Figure scripts (the manuscript and supplement are added on publication)
+paper/       Figure scripts
 docs/        Images shown on this page
 ```
 
@@ -161,7 +162,6 @@ Every record is linked instead: [data/links/](data/links/) lists the page and th
 | Gene annotations for the genome maps | `python data/fetch_annotation.py` |
 | NCBI taxonomy and Kraken2 databases | Unpack NCBI's `taxdump` (`nodes.dmp`, `names.dmp`) into `data/kraken2/taxonomy/`; `src/kraken2_baseline.py` then builds each fold's database from the same genomes |
 | Trained networks (416 MB) and per-read records (about 1.6 GB, mostly `.npz`) | Retrained and recomputed by the scripts below (a tree trains in 3 to 15 minutes on one GPU). The authors keep the networks and records behind the paper's seven-model results; `results/` in git holds the summary tables |
-| The manuscript and its supplement | Added on publication |
 | The two pictures of the chip in the platform figure | They belong to IEEE. With your copy of the article at `refs/kra2024_hamsa-di.pdf`, run `scripts/extract_hamsa_figures.sh` |
 
 ## Reproducing the results
@@ -251,26 +251,6 @@ stops learning. The step is now held at or above 1e-6 (`STEP_FLOOR` in
 `src/quant.py`). The affected trees were retrained; `tests/diagnose_step.py`
 trains a tree with and without the bound and lists the networks that differ,
 and `results/stepbug/` keeps the reports and the records that were replaced.
-
-## Citation
-
-If you use this code or these results, please cite the paper. The entry will be
-updated with the journal reference on publication.
-
-```bibtex
-@unpublished{harary2026explainable,
-  title  = {Explainable Quantized Mixture-of-Experts Classification of Viral
-            Sequencing Reads for a Silicon-Proven {RISC-V} Edge Processor},
-  author = {Harary, Yuval and Kra, Yehuda and Teman, Adam and Yavits, Leonid},
-  year   = {2026},
-  note   = {Manuscript}
-}
-```
-
-The energy per cycle of the HAMSA-DI core is taken from Kra et al., "HAMSA-DI:
-A Low-Power Dual-Issue RISC-V Core Targeting Energy-Efficient Embedded
-Systems," IEEE TCAS-I, 2024
-([doi:10.1109/TCSI.2023.3323425](https://doi.org/10.1109/TCSI.2023.3323425)).
 
 ## License
 

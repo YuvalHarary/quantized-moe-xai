@@ -11,5 +11,3 @@ python paper/make_figures.py
 The platform figure uses two pictures of the chip that belong to IEEE and are
 not stored here; `scripts/extract_hamsa_figures.sh` cuts them from your copy of
 the article, and the figure is skipped without them.
-
-The manuscript and its supplement will be added to this folder on publication.
