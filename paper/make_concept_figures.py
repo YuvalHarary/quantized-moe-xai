@@ -558,9 +558,9 @@ def fig_platform():
     inset.imshow(mpimg.imread(os.path.join(ROOT, "paper", "figs", "hamsa", "sansa-package.jpg")), interpolation="none")
     inset.axis("off")
     ax.set_title("(b) Packaged die", loc="left", fontsize=8, fontweight="bold", pad=4)
-    ax.text(0.3, 4.1, "Measured on silicon", fontsize=7.3, fontweight="bold", va="top")
+    ax.text(0.3, 4.1, "Specifications and measurements", fontsize=7.3, fontweight="bold", va="top")
     ax.text(0.3, 3.3, "16 nm, 2 mm $\\times$ 2 mm die, two cores\n1 GHz at 0.8 V; runs from 0.65 V\n"
-                      "48.3 pJ per clock cycle (CoreMark;\ncore with 64 kB + 32 kB memories);\nclock of about 300 MHz from the\npublished curve",
+                      "48.3 pJ per clock cycle at about\n300 MHz (CoreMark; core with\n64 kB + 32 kB memories)",
             fontsize=7.0, color=INK2, va="top", linespacing=1.32)
 
     # (c) one read, step by step
