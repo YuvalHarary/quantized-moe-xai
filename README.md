@@ -179,7 +179,9 @@ Every record is linked instead: [data/links/](data/links/) lists the page and th
 
 Requirements: Python 3.12 with the packages of `requirements.txt`, a GPU with
 about 16 GB of memory, and the external tools ART (`art_illumina`), the SRA
-toolkit (`fastq-dump`) and Kraken2. The figures need matplotlib.
+toolkit (`fastq-dump`), Kraken2 and, for the viral reads of the public runs, BWA. The figures need matplotlib.
+The recorded results were obtained with ART 2.5.8 (release 2016-06-05), SRA toolkit 3.4.1, Kraken2 2.17.2,
+BWA 0.7.19 and PyTorch 2.6.0, on NVIDIA L40S and H100 GPUs.
 
 ```bash
 # 1. Dataset (the manifests in data/manifests/ already fix the selection)
