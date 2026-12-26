@@ -27,7 +27,7 @@ fewer bits cost slightly more cycles here while taking less memory.
       The input is +1/-1 and sparse, so the layer adds the weight columns of
       the present 5-mers: per four weights a load, a packed add into the
       accumulators and its store, plus unpacking below 8 bit.
-  byte multiply-accumulate      8 bit: 0.4   4 bit: 0.75  2 bit: 0.7 cycle
+  byte multiply-accumulate      8 bit: 0.4   4 bit: 0.75  2 bit: 0.75 cycle
       Two loads and one four-byte dot product with accumulation per four
       products, plus unpacking below 8 bit.
   32-bit XNOR and bit count     2.5 cycles (two loads, xnor, count, add)
@@ -53,10 +53,13 @@ INPUT_BITS = 1024
 
 COST = {
     "first_add": {8: 1.0, 4: 0.9, 2: 0.8},
-    "mac": {8: 0.4, 4: 0.75, 2: 0.7},
+    "mac": {8: 0.4, 4: 0.75, 2: 0.75},
     "word": 2.5,
     "neuron": {8: 2.5, 4: 2.5, 2: 2.5, 1: 1.5},
     "class": 1.0,
+    # An evaluation inside an explanation ends with the log-probability of one class at each network on the path,
+    # a log-softmax over the classes of that network. Assumed: 10 cycles per class, added to the running maximum.
+    "logprob": 10.0,
     "encode": 4 * READ_LENGTH + 2 * PRESENT_KMERS,
 }
 

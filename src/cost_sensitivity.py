@@ -84,6 +84,7 @@ def cases():
     yield "32-bit XNOR and bit count", scale_one("word")
     yield "running maximum per class", scale_one("class")
     yield "encoding of the read", scale_one("encode")
+    yield "log-probability per class", scale_one("logprob")
 
 
 def main():

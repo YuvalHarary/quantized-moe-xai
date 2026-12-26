@@ -1,0 +1,83 @@
+tree,run,library,group,viral_share,species,voted_species,identified,vote_margin,threshold,forwarded
+"main, 4 bit",ERR14952030,WGS,at least 10% viral,0.9716,Mastadenovirus adami,Mastadenovirus adami,1,0.5098,0.0673,0
+"main, 4 bit",SRR10402294,WGS,at least 10% viral,0.1326,Mastadenovirus blackbeardi,Mastadenovirus blackbeardi,1,0.0077,0.0673,1
+"main, 4 bit",SRR26968987,WGS,at least 10% viral,0.9886,Mastadenovirus caesari,Mastadenovirus caesari,1,0.5818,0.0673,0
+"main, 4 bit",ERR16747858,AMPLICON,at least 10% viral,0.182,Norovirus norwalkense,Orthohepadnavirus rotundifolii,0,0.0373,0.0673,1
+"main, 4 bit",SRR42305442,Targeted-Capture,at least 10% viral,0.3197,Norovirus norwalkense,Norovirus norwalkense,1,0.1408,0.0673,0
+"main, 4 bit",SRR7167619,WGS,at least 10% viral,0.4281,Orthoebolavirus bundibugyoense,Orthoebolavirus bundibugyoense,1,0.3284,0.0673,0
+"main, 4 bit",SRR17429276,WGS,at least 10% viral,0.9391,Orthoebolavirus sudanense,Orthoebolavirus sudanense,1,0.765,0.0673,0
+"main, 4 bit",SRR30752807,Targeted-Capture,at least 10% viral,0.8821,Orthoebolavirus sudanense,Orthoebolavirus sudanense,1,0.7932,0.0673,0
+"main, 4 bit",SRR41170011,WGS,at least 10% viral,0.1148,Orthoflavivirus denguei,Orthoflavivirus denguei,1,0.093,0.0673,0
+"main, 4 bit",SRR40629915,AMPLICON,at least 10% viral,0.9749,Orthoflavivirus zikaense,Orthoflavivirus zikaense,1,0.0592,0.0673,1
+"main, 4 bit",ERR14114011,WGS,at least 10% viral,0.1852,Cytomegalovirus humanbeta5,Cytomegalovirus humanbeta5,1,0.1002,0.0673,0
+"main, 4 bit",ERR14661179,RNA-Seq,at least 10% viral,0.1151,Cytomegalovirus humanbeta5,Cytomegalovirus humanbeta5,1,0.0053,0.0673,1
+"main, 4 bit",SRR39681487,WGS,at least 10% viral,0.9111,Lymphocryptovirus humangamma4,Lymphocryptovirus humangamma4,1,0.2982,0.0673,0
+"main, 4 bit",SRR29731751,WGS,at least 10% viral,0.639,Rhadinovirus humangamma8,Rhadinovirus humangamma8,1,0.2004,0.0673,0
+"main, 4 bit",SRR13710312,WGS,at least 10% viral,0.4424,Orthorubulavirus hominis,Orthorubulavirus hominis,1,0.3238,0.0673,0
+"main, 4 bit",SRR24819246,OTHER,at least 10% viral,0.3429,Erythroparvovirus primate1,Erythroparvovirus primate1,1,0.2662,0.0673,0
+"main, 4 bit",SRR27135485,WGS,at least 10% viral,0.9767,Erythroparvovirus primate1,Erythroparvovirus primate1,1,0.8059,0.0673,0
+"main, 4 bit",SRR30936296,AMPLICON,at least 10% viral,0.9635,Enterovirus alphacoxsackie,Epsilonarterivirus safriver,0,0.0116,0.0673,1
+"main, 4 bit",SRR33209277,RNA-Seq,at least 10% viral,0.2373,Enterovirus betacoxsackie,Enterovirus betacoxsackie,1,0.0274,0.0673,1
+"main, 4 bit",SRR34863401,RNA-Seq,at least 10% viral,0.5508,Enterovirus betacoxsackie,Enterovirus betacoxsackie,1,0.3173,0.0673,0
+"main, 4 bit",SRR12569148,WGS,at least 10% viral,0.1143,Molluscipoxvirus molluscum,Molluscipoxvirus molluscum,1,0.0455,0.0673,1
+"main, 4 bit",SRR41793788,AMPLICON,at least 10% viral,0.837,Orthopoxvirus monkeypox,Orthopoxvirus monkeypox,1,0.059,0.0673,1
+"main, 4 bit",ERR18090991,OTHER,at least 10% viral,0.91,Orthopoxvirus monkeypox,Orthopoxvirus monkeypox,1,0.0667,0.0673,1
+"main, 4 bit",SRR40778436,AMPLICON,at least 10% viral,0.9535,Lentivirus humimdef1,Iltovirus gallidalpha1,0,0.046,0.0673,1
+"main, 4 bit",SRR5629650,AMPLICON,at least 10% viral,0.9557,Lentivirus humimdef2,Lentivirus humimdef2,1,0.5065,0.0673,0
+"main, 4 bit",SRR42305444,Targeted-Capture,at least 10% viral,0.3352,Alphavirus chikungunya,Alphavirus chikungunya,1,0.2481,0.0673,0
+"main, 4 bit",SRR8690441,WGS,at least 10% viral,0.7795,Alphavirus mayaro,Alphavirus mayaro,1,0.5611,0.0673,0
+"main, 4 bit",ERR14952025,WGS,below 10% viral,0.0499,Mastadenovirus blackbeardi,Cytomegalovirus humanbeta5,0,0.0304,0.0673,1
+"main, 4 bit",SRR40488097,WGS,below 10% viral,0.0323,Orthoflavivirus denguei,Orthomarburgvirus marburgense,0,0.007,0.0673,1
+"main, 4 bit",SRR39628756,RNA-Seq,below 10% viral,0.0113,Orthoflavivirus zikaense,Roseolovirus humanbeta6b,0,0.0007,0.0673,1
+"main, 4 bit",SRR36117009,AMPLICON,below 10% viral,0.0408,Orthohepadnavirus hominoidei,Roseolovirus humanbeta6b,0,0.0604,0.0673,1
+"main, 4 bit",SRR30714440,RNA-Seq,below 10% viral,0.0471,Orthorubulavirus laryngotracheitidis,Simplexvirus humanalpha1,0,0.1378,0.0673,0
+"main, 4 bit",SRR40573518,WGS,below 10% viral,0.005,Enterovirus alphacoxsackie,Mardivirus gallidalpha2,0,0.0017,0.0673,1
+"main, 4 bit",SRR34962868,WGS,below 10% viral,0.0101,Metapneumovirus hominis,Rhadinovirus humangamma8,0,0.9743,0.0673,0
+"main, 4 bit",SRR36992303,AMPLICON,below 10% viral,0.0122,Metapneumovirus hominis,Cytomegalovirus humanbeta5,0,0.0004,0.0673,1
+"main, 4 bit",SRR10342365,WGS,below 10% viral,0.025,Molluscipoxvirus molluscum,Molluscipoxvirus molluscum,1,0.0306,0.0673,1
+"main, 4 bit",ERR14952000,WGS,no detectable virus,0.0012,Mastadenovirus caesari,Roseolovirus humanbeta6b,0,0.0086,0.0673,1
+"main, 4 bit",SRR1570805,RNA-Seq,no detectable virus,0.0,Mamastrovirus hominis,Roseolovirus humanbeta6b,0,0.0412,0.0673,1
+"main, 4 bit",SRR4159599,AMPLICON,no detectable virus,0.0,Sapovirus sapporoense,Rhadinovirus humangamma8,0,0.0471,0.0673,1
+"main, 4 bit",SRR35276950,AMPLICON,no detectable virus,0.0,Lentivirus humimdef2,Lentivirus humimdef2,1,0.0479,0.0673,1
+"main, 4 bit",SRR37344619,AMPLICON,no detectable virus,0.0,Alphavirus chikungunya,Lymphocryptovirus humangamma4,0,0.0111,0.0673,1
+on-chip,ERR14952030,WGS,at least 10% viral,0.9716,Mastadenovirus adami,Mastadenovirus adami,1,0.1135,0.02,0
+on-chip,SRR10402294,WGS,at least 10% viral,0.1326,Mastadenovirus blackbeardi,Lentivirus humimdef2,0,0.0042,0.02,1
+on-chip,SRR26968987,WGS,at least 10% viral,0.9886,Mastadenovirus caesari,Mastadenovirus caesari,1,0.141,0.02,0
+on-chip,ERR16747858,AMPLICON,at least 10% viral,0.182,Norovirus norwalkense,Orthorubulavirus hominis,0,0.0432,0.02,0
+on-chip,SRR42305442,Targeted-Capture,at least 10% viral,0.3197,Norovirus norwalkense,Norovirus norwalkense,1,0.0415,0.02,0
+on-chip,SRR7167619,WGS,at least 10% viral,0.4281,Orthoebolavirus bundibugyoense,Orthoebolavirus bundibugyoense,1,0.0799,0.02,0
+on-chip,SRR17429276,WGS,at least 10% viral,0.9391,Orthoebolavirus sudanense,Orthoebolavirus sudanense,1,0.2012,0.02,0
+on-chip,SRR30752807,Targeted-Capture,at least 10% viral,0.8821,Orthoebolavirus sudanense,Orthoebolavirus sudanense,1,0.2544,0.02,0
+on-chip,SRR41170011,WGS,at least 10% viral,0.1148,Orthoflavivirus denguei,Orthoflavivirus denguei,1,0.0423,0.02,0
+on-chip,SRR40629915,AMPLICON,at least 10% viral,0.9749,Orthoflavivirus zikaense,Orthoflavivirus zikaense,1,0.5265,0.02,0
+on-chip,ERR14114011,WGS,at least 10% viral,0.1852,Cytomegalovirus humanbeta5,Cytomegalovirus humanbeta5,1,0.0432,0.02,0
+on-chip,ERR14661179,RNA-Seq,at least 10% viral,0.1151,Cytomegalovirus humanbeta5,Cytomegalovirus humanbeta5,1,0.0052,0.02,1
+on-chip,SRR39681487,WGS,at least 10% viral,0.9111,Lymphocryptovirus humangamma4,Lymphocryptovirus humangamma4,1,0.0828,0.02,0
+on-chip,SRR29731751,WGS,at least 10% viral,0.639,Rhadinovirus humangamma8,Rhadinovirus humangamma8,1,0.0181,0.02,1
+on-chip,SRR13710312,WGS,at least 10% viral,0.4424,Orthorubulavirus hominis,Orthorubulavirus hominis,1,0.0513,0.02,0
+on-chip,SRR24819246,OTHER,at least 10% viral,0.3429,Erythroparvovirus primate1,Erythroparvovirus primate1,1,0.1297,0.02,0
+on-chip,SRR27135485,WGS,at least 10% viral,0.9767,Erythroparvovirus primate1,Erythroparvovirus primate1,1,0.5025,0.02,0
+on-chip,SRR30936296,AMPLICON,at least 10% viral,0.9635,Enterovirus alphacoxsackie,Orthoavulavirus javaense,0,0.0098,0.02,1
+on-chip,SRR33209277,RNA-Seq,at least 10% viral,0.2373,Enterovirus betacoxsackie,Aviadenovirus gallinae,0,0.0039,0.02,1
+on-chip,SRR34863401,RNA-Seq,at least 10% viral,0.5508,Enterovirus betacoxsackie,Enterovirus betacoxsackie,1,0.0653,0.02,0
+on-chip,SRR12569148,WGS,at least 10% viral,0.1143,Molluscipoxvirus molluscum,Metapneumovirus hominis,0,0.0003,0.02,1
+on-chip,SRR41793788,AMPLICON,at least 10% viral,0.837,Orthopoxvirus monkeypox,Orthopoxvirus variola,0,0.023,0.02,0
+on-chip,ERR18090991,OTHER,at least 10% viral,0.91,Orthopoxvirus monkeypox,Orthopoxvirus vaccinia,0,0.0015,0.02,1
+on-chip,SRR40778436,AMPLICON,at least 10% viral,0.9535,Lentivirus humimdef1,Aviadenovirus hepatitidis,0,0.1672,0.02,0
+on-chip,SRR5629650,AMPLICON,at least 10% viral,0.9557,Lentivirus humimdef2,Lentivirus humimdef2,1,0.9355,0.02,0
+on-chip,SRR42305444,Targeted-Capture,at least 10% viral,0.3352,Alphavirus chikungunya,Alphavirus chikungunya,1,0.0901,0.02,0
+on-chip,SRR8690441,WGS,at least 10% viral,0.7795,Alphavirus mayaro,Alphavirus mayaro,1,0.214,0.02,0
+on-chip,ERR14952025,WGS,below 10% viral,0.0499,Mastadenovirus blackbeardi,Leporipoxvirus myxoma,0,0.0026,0.02,1
+on-chip,SRR40488097,WGS,below 10% viral,0.0323,Orthoflavivirus denguei,Orthoflavivirus denguei,1,0.0175,0.02,1
+on-chip,SRR39628756,RNA-Seq,below 10% viral,0.0113,Orthoflavivirus zikaense,Aviadenovirus anatis,0,0.0041,0.02,1
+on-chip,SRR36117009,AMPLICON,below 10% viral,0.0408,Orthohepadnavirus hominoidei,Aviadenovirus gallinae,0,0.1016,0.02,0
+on-chip,SRR30714440,RNA-Seq,below 10% viral,0.0471,Orthorubulavirus laryngotracheitidis,Iltovirus gallidalpha1,0,0.0905,0.02,0
+on-chip,SRR40573518,WGS,below 10% viral,0.005,Enterovirus alphacoxsackie,Aviadenovirus gallinae,0,0.0126,0.02,1
+on-chip,SRR34962868,WGS,below 10% viral,0.0101,Metapneumovirus hominis,Aviadenovirus gallinae,0,0.9774,0.02,0
+on-chip,SRR36992303,AMPLICON,below 10% viral,0.0122,Metapneumovirus hominis,Aviadenovirus hepatitidis,0,0.0114,0.02,1
+on-chip,SRR10342365,WGS,below 10% viral,0.025,Molluscipoxvirus molluscum,Molluscipoxvirus molluscum,1,0.0137,0.02,1
+on-chip,ERR14952000,WGS,no detectable virus,0.0012,Mastadenovirus caesari,Aviadenovirus gallinae,0,0.0048,0.02,1
+on-chip,SRR1570805,RNA-Seq,no detectable virus,0.0,Mamastrovirus hominis,Cytomegalovirus humanbeta5,0,0.0017,0.02,1
+on-chip,SRR4159599,AMPLICON,no detectable virus,0.0,Sapovirus sapporoense,Orthohepadnavirus soricicoronati,0,0.0137,0.02,1
+on-chip,SRR35276950,AMPLICON,no detectable virus,0.0,Lentivirus humimdef2,Lentivirus humimdef2,1,0.0069,0.02,1
+on-chip,SRR37344619,AMPLICON,no detectable virus,0.0,Alphavirus chikungunya,Lentivirus humimdef2,0,0.0054,0.02,1

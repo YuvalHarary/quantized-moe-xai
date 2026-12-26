@@ -332,6 +332,8 @@ def main():
         models, _ = load_tree(path, data, device)
         reject_root = load_reject_root(path, device)
         label = f"{'x'.join(map(str, train_args['hidden']))}_b{train_args['bits']}"
+        if any(f"{label}_vote_all" in row for row in run_rows):      # several models of one size and precision
+            label += f"_s{train_args.get('seed', len(tree_rows))}"
         per_run, differ = [], 0
         with torch.no_grad():
             for i, r in enumerate(runs):
@@ -376,6 +378,9 @@ def main():
 
     # ---- summaries by definition ----
     tables = {hidden: simulated(path) for hidden, path in SIMULATED.items() if os.path.exists(path)}
+    # the on-chip tree mixes sizes and precisions: its simulated accuracies are those of its own evaluation
+    onchip_table = "results/eval_c96/analysis_f0/disparity.csv"
+    onchip = simulated(onchip_table).get(2) if os.path.exists(onchip_table) else None
     mean = lambda values: float(np.mean(values)) if len(values) else None
     summary = {}
     for name in names:
@@ -398,7 +403,7 @@ def main():
         for tree in tree_rows:
             rows = tree["per_run"]
             hidden, bits = tuple(tree["hidden"]), tree["bits"]
-            sim = tables.get(hidden, {}).get(bits)
+            sim = onchip if "_c96" in os.path.basename(tree["checkpoint"]) else tables.get(hidden, {}).get(bits)
             entry = {"checkpoint": tree["checkpoint"], "bits": bits, "hidden": list(hidden),
                      "viral_species_accuracy": mean([rows[i][name]["species_accuracy"] for i in detectable]),
                      "viral_family_accuracy": mean([rows[i][name]["family_accuracy"] for i in detectable]),

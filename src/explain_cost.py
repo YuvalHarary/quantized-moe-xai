@@ -59,7 +59,7 @@ def incremental_cycles(hidden, bits, classes, networks):
         first_full, first_inc = ops["first_word"] * COST["word"], neurons * 1.0
     else:
         first_full, first_inc = ops["first_add"] * COST["first_add"][bits], neurons * COST["first_add"][bits]
-    return cycles_of(ops, bits) - COST["encode"] - first_full + first_inc
+    return cycles_of(ops, bits) - COST["encode"] - first_full + first_inc + ops["class"] * COST["logprob"]
 
 
 def mean_over_folds(pattern, getter):

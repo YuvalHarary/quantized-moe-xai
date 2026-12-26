@@ -343,7 +343,7 @@ def fig_overview():
     title(80, "(c) Prediction and precisions")
     box(80, 30.2, 20, 4.2, "4,000 reads of a specimen", fc="white", size=SMALL)
     arrow(90, 30, 90, 27.6)
-    box(80, 21.8, 20, 5.6, "majority vote:\npredicted species", fc=faint, ec=AXIS, size=SMALL)
+    box(80, 21.8, 20, 5.6, "vote of the reads:\npredicted species", fc=faint, ec=AXIS, size=SMALL)
     ax.text(80, 16.6, "Trained at five precisions", fontsize=7.4, va="center", fontweight="bold")
     sizes = {32: 8.14, 8: 2.04, 4: 1.02, 2: 0.51, 1: 0.25}          # the main model, 64 x 32 units
     for i, bits in enumerate(BITS):

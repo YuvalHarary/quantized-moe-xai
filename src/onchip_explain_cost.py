@@ -40,7 +40,7 @@ def network_cycles(tag, classes):
         first_full, first_inc = ops["first_word"] * COST["word"], first_width * 1.0
     else:
         first_full, first_inc = ops["first_add"] * COST["first_add"][bits], first_width * COST["first_add"][bits]
-    return full, full - first_full + first_inc
+    return full, full - first_full + first_inc + ops["class"] * COST["logprob"]
 
 
 def main():

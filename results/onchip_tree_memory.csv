@@ -7,7 +7,8 @@ tree,item,bytes,assumption
 64x32@2 / linear@4 / linear@2,activations of the widest layer,64,"64 neurons, one byte each"
 64x32@2 / linear@4 / linear@2,output scores,48,"12 classes, 32 bits each"
 64x32@2 / linear@4 / linear@2,working memory (last four rows),496,with 16-bit accumulators and scores: 344
-64x32@2 / linear@4 / linear@2,total,90908,"of 96,000 bytes; 5092 free"
+64x32@2 / linear@4 / linear@2,vote counters of the specimen,468,"234 species, 16 bits each (a specimen has about 4,000 reads)"
+64x32@2 / linear@4 / linear@2,total,91376,"of 96,000 bytes; 4624 free"
 64x32@1 / linear@2 / linear@2,weights,74516,as in results/compose
 64x32@1 / linear@2 / linear@2,per-neuron constants,204,"two 32-bit words per hidden neuron, 17 bits at 1 bit"
 64x32@1 / linear@2 / linear@2,per-class constants of the linear networks,516,"258 classes, 16 bits each; not counted in the paper"
@@ -16,7 +17,8 @@ tree,item,bytes,assumption
 64x32@1 / linear@2 / linear@2,activations of the widest layer,64,"64 neurons, one byte each"
 64x32@1 / linear@2 / linear@2,output scores,48,"12 classes, 32 bits each"
 64x32@1 / linear@2 / linear@2,working memory (last four rows),496,with 16-bit accumulators and scores: 344
-64x32@1 / linear@2 / linear@2,total,75732,"of 96,000 bytes; 20268 free"
+64x32@1 / linear@2 / linear@2,vote counters of the specimen,468,"234 species, 16 bits each (a specimen has about 4,000 reads)"
+64x32@1 / linear@2 / linear@2,total,76200,"of 96,000 bytes; 19800 free"
 32x32@4 / linear@4 / linear@2,weights,89168,as in results/compose
 32x32@4 / linear@4 / linear@2,per-neuron constants,512,"two 32-bit words per hidden neuron, 17 bits at 1 bit"
 32x32@4 / linear@4 / linear@2,per-class constants of the linear networks,516,"258 classes, 16 bits each; not counted in the paper"
@@ -25,4 +27,5 @@ tree,item,bytes,assumption
 32x32@4 / linear@4 / linear@2,activations of the widest layer,32,"32 neurons, one byte each"
 32x32@4 / linear@4 / linear@2,output scores,48,"12 classes, 32 bits each"
 32x32@4 / linear@4 / linear@2,working memory (last four rows),336,with 16-bit accumulators and scores: 248
-32x32@4 / linear@4 / linear@2,total,90532,"of 96,000 bytes; 5468 free"
+32x32@4 / linear@4 / linear@2,vote counters of the specimen,468,"234 species, 16 bits each (a specimen has about 4,000 reads)"
+32x32@4 / linear@4 / linear@2,total,91000,"of 96,000 bytes; 5000 free"

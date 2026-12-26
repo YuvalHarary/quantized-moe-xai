@@ -53,7 +53,12 @@ def mixed_tree(fold, budget, data, args, device):
     from explain import load_tree
 
     with open(os.path.join(args.compose, f"f{fold}.csv"), newline="") as handle:
-        pick = best(list(csv.DictReader(handle)), budget)
+        rows = list(csv.DictReader(handle))
+    if args.composition:                              # one fixed composition on every fold, instead of the best per fold
+        root, family, species = args.composition.split(",")
+        pick = next(r for r in rows if (r["root"], r["family"], r["species"]) == (root, family, species))
+    else:
+        pick = best(rows, budget)
     nodes = data.nodes()
     widths = [len(data.names[level]) for level in data.levels]
     val_fold = (fold + 1) % 5
@@ -119,7 +124,7 @@ def margins(args):
     import torch
     from tree import Dataset
     rows = []
-    for bits in args.bits:
+    for bits in ([] if args.skip_main else args.bits):
         for fold in range(5):
             rows += main_model(bits, fold, args.tag)
         print(f"main model, {bits} bit: done", flush=True)
@@ -175,6 +180,9 @@ def main():
     m.add_argument("--genome_manifest", default="data/manifests/genome_manifest.csv")
     m.add_argument("--checkpoints", default="checkpoints")
     m.add_argument("--every", type=int, default=4, help="use every n-th read of each specimen for the mixed tree")
+    m.add_argument("--composition", default=None,
+                   help="root,family,species of one mixed tree for every fold, for example 64x32@2,linear@4,linear@2")
+    m.add_argument("--skip_main", action="store_true", help="only the mixed tree")
     m.add_argument("--out", default="results/forwarding/specimens.csv")
     m.set_defaults(run=margins)
     c = sub.add_parser("curve")

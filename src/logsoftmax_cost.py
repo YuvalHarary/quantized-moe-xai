@@ -56,6 +56,9 @@ def path_classes(index, manifest):
 
 
 def main():
+    # src/energy_model.py now counts the log-probability at 10 cycles per class; this recount starts from the cost
+    # without it and adds each assumed cost in turn.
+    COST["logprob"] = 0.0
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--dir", default=DEFAULT_DIR, help="folder with f0.csv to f4.csv from compose_tree.py")
     parser.add_argument("--folds", default="0,1,2,3,4")

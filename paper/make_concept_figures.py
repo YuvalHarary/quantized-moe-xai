@@ -403,12 +403,12 @@ def fig_tradeoff():
     ax.set_xlim(0.3, 62)
     ax.set_ylim(91, 100)
     ax.tick_params(labelsize=7)
-    # the tree that fits the on-chip memory: mean over five folds of the best mixed tree within 96 kB
-    # (energy from results/compose_budgets.csv)
-    chip = next(b for b in rows(os.path.join(ROOT, "results", "compose_budgets.csv")) if int(b["budget_kb"]) == 96)
+    # the on-chip tree: the composition of fold 0 on every fold (energy from results/onchip_tree_folds.csv)
+    chip = next(b for b in rows(os.path.join(ROOT, "results", "onchip_tree_folds.csv"))
+                if b["selection"].startswith("composition") and b["fold"] == "mean")
     cx = float(chip["microjoule_per_read"])
     # its accuracy over all 4,000 reads of a specimen, as for the other models of the figure
-    full = next(r for r in rows(os.path.join(ROOT, "results", "forwarding", "curve_all_reads.csv"))
+    full = next(r for r in rows(os.path.join(ROOT, "results", "forwarding", "curve_fixed_all_reads.csv"))
                 if r["model"] == "mixed96kB" and float(r["target"]) == 0.0)
     cy, csd = float(full["accuracy_kept"]), float(full["accuracy_kept_sd"])
     ax.errorbar(cx, cy, yerr=csd, fmt="*", color="#2e7d5b", ms=8.5, mew=0.6, mec="#2e7d5b", elinewidth=0.8, capsize=1.6, zorder=4)
@@ -433,7 +433,8 @@ def fig_forwarding():
         return
     data = rows(path)
     # the on-chip tree votes over all 4,000 reads of a specimen, as the main model does
-    full = rows(os.path.join(ROOT, "results", "forwarding", "curve_all_reads.csv"))
+    # (one composition on every fold: results/forwarding/curve_fixed_all_reads.csv)
+    full = rows(os.path.join(ROOT, "results", "forwarding", "curve_fixed_all_reads.csv"))
     data = [r for r in data if r["model"] != "mixed96kB"] + [r for r in full if r["model"] == "mixed96kB"]
     style = [("main@32", "main model, 32 bit", INK2, (0, (3, 2)), 0.9, None),
              ("main@4", "main model, 4 bit", COLOR[32], "-", 1.4, "s"),
@@ -617,11 +618,11 @@ def fig_system():
     ax.text(12.4, 18.4, "reads", fontsize=6.8, color=INK2, ha="center")
     box(14.3, 5.2, 37.0, 22.0, "", "white")
     ax.text(15.4, 26.2, "Sansa RISC-V SoC, 16 nm, silicon-proven", fontsize=7, color=INK2, va="top")
-    box(15.2, 12.0, 18.3, 12.3, "Second core: classify\non-chip tree\n0.5 µJ per read\n31,000 reads per second", core, "white", ec=core, size=6.8, spacing=1.25)
-    box(34.2, 12.0, 16.2, 12.3, "First core: explain\nselected reads\n0.07 to 1.2 mJ per read", core, "white", ec=core, size=6.8, spacing=1.25)
-    box(14.8, 5.5, 36, 6.1, "Data memory of the second core: 96 kB\non-chip tree: 96.0% of specimens correct", mem, "white", ec=mem, size=6.8, spacing=1.2)
+    box(15.2, 12.0, 18.3, 12.3, "Second core: classify\non-chip tree\n0.5 µJ per read\n27,000 reads per second", core, "white", ec=core, size=6.8, spacing=1.25)
+    box(34.2, 12.0, 16.2, 12.3, "First core: explain\nselected reads\n0.11 to 1.8 mJ per read", core, "white", ec=core, size=6.8, spacing=1.25)
+    box(14.8, 5.5, 36, 6.1, "Data memory of the second core: 96 kB\non-chip tree: 96.1% of specimens correct", mem, "white", ec=mem, size=6.8, spacing=1.2)
     ax.text(26.5, 4.15, "1 MB tree, larger data memory: 97.9% correct, 1.4 µJ per read", fontsize=6.8, color=INK2, ha="center", va="center")
-    ax.text(26.5, 1.0, "95 of 100 specimens stay on the node", fontsize=6.9, color="#8a4b12", ha="center",
+    ax.text(26.5, 1.0, "94 of 100 specimens stay on the node", fontsize=6.9, color="#8a4b12", ha="center",
             va="center", fontweight="bold", bbox=dict(fc=ours, ec="#e3b98f", lw=0.6, boxstyle="round,pad=0.25"))
 
     # ---- the server ----
@@ -633,13 +634,13 @@ def fig_system():
 
     # ---- what travels ----
     arrow(54.5, 25.5, 75, 25.5)
-    ax.text(64.6, 28.6, "5 of 100 specimens, the least\nconfident: reads forwarded", fontsize=6.7, color=INK, ha="center", va="center",
+    ax.text(64.6, 28.6, "6 of 100 specimens, the least\nconfident: reads forwarded", fontsize=6.7, color=INK, ha="center", va="center",
             linespacing=1.25)
     arrow(54.5, 16.3, 75, 16.3)
-    ax.text(64.6, 21.0, "report of each specimen:\nspecies, vote share,\nhighest-ranked 5-mers,\n< 1 kB", fontsize=6.7, color=INK,
+    ax.text(64.6, 21.0, "report of each specimen:\nspecies, vote share,\nhighest-ranked 5-mers,\neight explained reads: 1.3 kB", fontsize=6.7, color=INK,
             ha="center", va="center", linespacing=1.25)
     arrow(75, 8.2, 54.5, 8.2)
-    ax.text(64.6, 10.6, "new weights, up to 1 MB", fontsize=6.7, color=INK, ha="center", va="center")
+    ax.text(64.6, 10.6, "new weights", fontsize=6.7, color=INK, ha="center", va="center")
     save(fig, "fig-system.pdf")
 
 

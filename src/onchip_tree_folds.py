@@ -65,9 +65,29 @@ INDEX = os.path.join(ROOT, "data", "encoded", "index.csv")
 MANIFEST = os.path.join(ROOT, "data", "manifests", "genome_manifest.csv")
 
 
-def specimens(index=INDEX, manifest=MANIFEST):
+SPECIES = os.path.join(ROOT, "results", "tree_species.csv")
+
+
+def specimens(index=INDEX, manifest=MANIFEST, stored=SPECIES):
     """(genome type, family, species, reads) of every specimen, with the genome types of src/tree.py; the reads
-    themselves are not loaded."""
+    themselves are not loaded. The totals per species are kept in results/tree_species.csv, and they are returned
+    instead, one entry per species, when the reads have not been generated."""
+    if not os.path.exists(index):
+        with open(stored, newline="") as handle:
+            return [(row["genome_type"], row["family"], row["species"], int(row["reads"])) for row in csv.DictReader(handle)]
+    found = count_specimens(index, manifest)
+    if index == INDEX and manifest == MANIFEST:
+        totals = {}
+        for gtype, family, species, n_reads in found:
+            totals[(gtype, family, species)] = totals.get((gtype, family, species), 0) + n_reads
+        with open(stored, "w", newline="") as handle:
+            writer = csv.writer(handle)
+            writer.writerow(["genome_type", "family", "species", "reads"])
+            writer.writerows([*key, reads] for key, reads in sorted(totals.items()))
+    return found
+
+
+def count_specimens(index=INDEX, manifest=MANIFEST):
     with open(os.path.join(HERE, "tree.py")) as handle:               # the grouping of src/tree.py, read not imported (torch)
         assign = next(n for n in ast.parse(handle.read()).body if isinstance(n, ast.Assign)
                       and getattr(n.targets[0], "id", "") == "GENOME_TYPE")
@@ -176,7 +196,9 @@ def memory_rows(row, shape):
     ]
     working = sum(size for name, size, _ in items[3:])
     items.append(("working memory (last four rows)", working, "with 16-bit accumulators and scores: %d" % (working - widest * 2 - most_classes * 2)))
-    total = sum(size for name, size, _ in items[:7])
+    species = sum(classes for classes, _ in shape[2].values())
+    items.append(("vote counters of the specimen", species * 2, f"{species} species, 16 bits each (a specimen has about 4,000 reads)"))
+    total = sum(size for name, size, _ in items[:7]) + species * 2
     items.append(("total", total, "of 96,000 bytes; %d free" % (96000 - total)))
     tree = " / ".join(row[level] for level in LEVELS)
     return [{"tree": tree, "item": name, "bytes": round(size), "assumption": note} for name, size, note in items]
@@ -189,6 +211,9 @@ def main():
     parser.add_argument("--budget", type=float, default=96, help="weights, in kB")
     parser.add_argument("--all_reads", default=os.path.join(ROOT, "results", "forwarding", "specimens_all_reads.csv"),
                         help="per-specimen records of src/forwarding_curve.py with --every 1")
+    parser.add_argument("--fixed_all_reads", default=os.path.join(ROOT, "results", "forwarding", "specimens_fixed_all_reads.csv"),
+                        help="the same records for the composition of the first fold applied to every fold "
+                             "(src/forwarding_curve.py margins --composition ... --every 1)")
     parser.add_argument("--out", default=None, help="write the table as CSV")
     parser.add_argument("--memory_out", default=None, help="write the memory of the routine as CSV")
     args = parser.parse_args()
@@ -200,12 +225,13 @@ def main():
     print("classes of the network a read meets at each level: energy model " + ", ".join(f"{v:g}" for v in LEVEL_CLASSES[234])
           + "; tree, averaged over all reads " + ", ".join(f"{v:.2f}" for v in met))
 
-    all_reads = {}
-    if os.path.exists(args.all_reads):
-        with open(args.all_reads, newline="") as handle:
-            for r in csv.DictReader(handle):
-                if r["model"] == f"mixed{args.budget:g}kB" and r["split"] == "test":
-                    all_reads.setdefault(int(r["fold"]), []).append(int(r["correct"]))
+    all_reads, fixed_all_reads = {}, {}
+    for path, record in ((args.all_reads, all_reads), (args.fixed_all_reads, fixed_all_reads)):
+        if os.path.exists(path):
+            with open(path, newline="") as handle:
+                for r in csv.DictReader(handle):
+                    if r["model"] == f"mixed{args.budget:g}kB" and r["split"] == "test":
+                        record.setdefault(int(r["fold"]), []).append(int(r["correct"]))
 
     tables = {}
     for fold in folds:
@@ -219,9 +245,11 @@ def main():
         selected.append(derive(row))
         same = [r for r in tables[fold] if all(r[level] == reference[level] for level in LEVELS)]
         row = {"selection": f"composition of fold {folds[0]}", "fold": fold, **describe(same[0], shape)}
-        # the 4,000-read vote is on record only for the selected trees
-        row["specimens_correct_4000_reads"] = selected[-1]["specimens_correct_4000_reads"] if all(
-            row[level] == selected[-1][level] for level in LEVELS) else ""
+        if fold in fixed_all_reads:
+            row["specimens_correct_4000_reads"] = 100 * statistics.mean(fixed_all_reads[fold])
+        else:  # without that file, the 4,000-read vote is on record only where the fold selects this composition
+            row["specimens_correct_4000_reads"] = selected[-1]["specimens_correct_4000_reads"] if all(
+                row[level] == selected[-1][level] for level in LEVELS) else ""
         fixed.append(derive(row))
     rows = selected + [mean_row(selected, "best on the validation fold")] + fixed + [mean_row(fixed, f"composition of fold {folds[0]}")]
 
@@ -243,15 +271,21 @@ def main():
               f"{r[f'millijoule_explanation_{PERMUTATIONS}']:6.3f} {r[f'classifications_per_explanation_{PERMUTATIONS}']:7.0f} "
               f"{r['specimens_correct_1000_reads']:6.2f} {acc4}")
 
-    mean = rows[len(selected)]
-    paper = {"cycles_per_read": (9750, 10), "microjoule_per_read": (0.47, 0.01), "cycles_per_explanation_evaluation": (1430, 10),
-             f"millijoule_explanation_{PERMUTATIONS}": (1.15, 0.01), f"classifications_per_explanation_{PERMUTATIONS}": (2400, 100),
-             "specimens_correct_1000_reads": (95.5, 0.1), "storage_kb": (86, 1), "reads_per_second_300mhz": (31000, 1000),
-             "reads_per_second_850mhz": (87000, 1000)}
-    print("mean row against the figures of the paper:")
+    # The on-chip tree of the paper is the composition of the first fold on every fold (the last row).
+    mean = rows[-1]
+    paper = {"cycles_per_read": (11200, 100), "microjoule_per_read": (0.54, 0.01),
+             "cycles_per_explanation_evaluation": (2190, 10), f"millijoule_explanation_{PERMUTATIONS}": (1.77, 0.01),
+             f"classifications_per_explanation_{PERMUTATIONS}": (3300, 100), "specimens_correct_1000_reads": (95.7, 0.1),
+             "specimens_correct_4000_reads": (96.1, 0.1), "storage_kb": (89, 1), "reads_per_second_300mhz": (27000, 1000),
+             "reads_per_second_850mhz": (76000, 1000)}
+    print("the composition of the first fold on every fold against the figures of the paper:")
     for key, (printed, unit) in paper.items():
-        agrees = round(mean[key] / unit) == round(printed / unit)
+        agrees = mean[key] != "" and round(mean[key] / unit) == round(printed / unit)
         print(f"  {key:<40} {mean[key]:>12.4f}   paper {printed:g}   {'reproduced' if agrees else 'DIFFERS'}")
+    mean = rows[len(selected)]
+    print(f"best tree of each fold, mean: {mean['storage_kb']:.0f} kB, {mean['cycles_per_read']:,.0f} cycles, "
+          f"{mean['microjoule_per_read']:.2f} uJ, {mean['specimens_correct_1000_reads']:.1f}% and "
+          f"{mean['specimens_correct_4000_reads']:.1f}% of the specimens (1,000 and 4,000 reads)")
     rates = {mhz: statistics.mean(r[f"reads_per_second_{mhz}mhz"] for r in selected) for mhz in CLOCKS_MHZ}
     ratio = statistics.mean(r[f"classifications_per_explanation_{PERMUTATIONS}"] for r in selected)
     print(f"averaging the folds' own rates instead: {rates[300]:,.0f} and {rates[850]:,.0f} reads per second, "
