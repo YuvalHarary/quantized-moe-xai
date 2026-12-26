@@ -20,8 +20,10 @@ Published figures used (Kra et al., IEEE TCAS-I 71(1), 2024):
     when the loop is arranged for it (Figs. 1 and 6)
 
 Cycle costs assumed (instructions at two per cycle). Weights are kept at their
-bit width in memory and unpacked to byte lanes as they are used, which is why
-fewer bits cost slightly more cycles here while taking less memory.
+bit width in memory and unpacked to byte lanes as they are used. Below 8 bit the
+unpacking adds cycles to the byte multiply-accumulate; in the first layer, where
+the weights are only added, a word holds more weights at fewer bits, so fewer
+loads are needed per weight and the cost per weight falls slightly.
 
   first-layer weight addition   8 bit: 1.0   4 bit: 0.9   2 bit: 0.8 cycle
       The input is +1/-1 and sparse, so the layer adds the weight columns of

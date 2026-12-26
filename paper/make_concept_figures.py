@@ -629,7 +629,7 @@ def fig_system():
     ax.add_patch(FancyBboxPatch((75, 3), 24.5, 30, boxstyle="round,pad=0.02,rounding_size=1.2", fc=pale, ec=AXIS, lw=0.9))
     ax.text(76.5, 31.9, "Server or data center", fontsize=8, fontweight="bold", va="top")
     box(76.5, 21.3, 21.5, 6.2, "Classification against an\nindex of reference genomes", "white", INK2, size=6.8)
-    box(76.5, 12.7, 21.5, 7.2, "Audit of predictions and\nexplanations of forwarded\nspecimens", "white", INK2, size=6.8)
+    box(76.5, 12.7, 21.5, 7.2, "Audit of the reported\npredictions and\nexplanations", "white", INK2, size=6.8)
     box(76.5, 5.1, 21.5, 6.2, "Retraining\non new genomes", "white", INK2, size=6.8)
 
     # ---- what travels ----

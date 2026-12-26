@@ -101,7 +101,9 @@ by more than a factor of 1.3, and the saving of 1 bit over 4 bit ranges from 0.9
 to 3.2). The per-read records and the trained networks are not in git (see below),
 so the analyses that start from them need Level 2. The throughput and latency columns of
 `energy_model.csv`, `dual_core.csv` and `compose/` are at the `CLOCK_HZ` of 1 GHz in `src/energy_model.py`; the
-paper states them at 300 and 850 MHz (the clock divided by the cycles per read).
+paper states them at 300 and 850 MHz (the clock divided by the cycles per read). The energy per cycle is 48.32 pJ at
+300 MHz, the `PJ_PER_CYCLE` of the scripts; the 57 pJ per cycle at 850 MHz (18% more energy per read) and the idle
+power of 9 mW are taken from the chip paper and enter no script.
 
 Level 2 with the defaults trains two seeds at 32 and 4 bit on fold 0 and
 explains 8 reads per species with 512 permutations; `PERMS=32` makes the
